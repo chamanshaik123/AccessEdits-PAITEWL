@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="IDg1jQ3ZfEWDn_TYx5GmlQ" Reference="J-GH-OIaQEaHiNcjAacQKw/HQSpR43drEiKHCKDQP029A" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="52e50bf5-7ab0-4980-9fa7-8c3a3fbe14fa" CvElementArea="587, 707, 41, 26" CvTextArea="598, 713, 19, 12" CvTextArgument="OK" CvType="Button" DesignTimeRectangle="588, 708, 39, 24" DesignTimeScaleFactor="1" ElementType="Button" FullSelectorArgument="&lt;webctrl id='ctlokButtonButton*' tag='BUTTON' aaname='OK' /&gt;" FuzzySelectorArgument="&lt;webctrl id='ctlokButtonButton*' tag='BUTTON' aaname='OK' type='button' class='IccButtonGradient' check:text='OK' /&gt;" Guid="791dcf62-8882-45b4-899f-06887776c3a0" ScopeSelectorArgument="&lt;html app='revenuecycle.exe' isremoteapp='1' title='RevElate' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="1">
+          <Target CVScreenId="3e21c2e3-d9a5-4a8b-b5d9-7edd0185d971" CvElementArea="635, 707, 60, 26" CvTextArea="646, 713, 38, 12" CvTextArgument="Cancel" CvType="Button" DesignTimeRectangle="636, 708, 59, 24" ElementType="Button" FullSelectorArgument="&lt;webctrl id='ctlcancelButtonButton*' tag='BUTTON' /&gt;" FuzzySelectorArgument="&lt;webctrl id='ctlcancelButtonButton__' type='button' class='IccButtonGradient' tag='BUTTON' aaname='Cancel' check:text='Cancel' /&gt;" Guid="35278db2-8d1e-4053-9e3c-9486cc11292b" SearchSteps="Selector, FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="b8a99ffdfdcc51e52f578a78dfb057ab.png" xmlns="">0gK2Q7LNvd0u5JY2MUKByPQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

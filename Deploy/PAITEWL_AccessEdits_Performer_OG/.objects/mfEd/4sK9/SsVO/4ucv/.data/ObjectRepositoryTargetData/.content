@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="ogMzMhyf-0G9OdaM1NZweQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="08fd396e-c7c7-4e3a-b08b-3201f230a4bb" CvTextArea="31, 147, 152, 12" CvTextArgument="CAMC Adolescent Medicine" CvType="Text" DesignTimeRectangle="27, 145, 266, 15" DesignTimeScaleFactor="1" ElementType="ListItem" FullSelectorArgument="&lt;ctrl name='CAMC*' role='list item' /&gt;" FuzzySelectorArgument="&lt;ctrl name='CAMC*' role='list item' check:text='CAMC Adolescent Medicine' /&gt;" Guid="aab6a3e6-10ba-4d98-ad8b-5c64b570bdd1" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmOrganization' isremoteapp='1' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="36e12e09885ba9a3c15f0de1884fd71a.png" xmlns="">09sSLUacAvESHO1e_jGEbeQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

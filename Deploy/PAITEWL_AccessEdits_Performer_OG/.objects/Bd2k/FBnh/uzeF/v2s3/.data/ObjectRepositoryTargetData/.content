@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Taenu92Ix0SuS8ku86vuZw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="ad3bf529-1745-4324-8f76-ddb796bf11c2" CvElementArea="82, 384, 55, 19" CvTextArea="92, 388, 33, 12" CvTextArgument="Submit" CvType="Button" DesignTimeRectangle="82, 384, 55, 19" DesignTimeScaleFactor="1" ElementType="Button" Guid="03c717e1-2ec7-466e-982f-83bbdf2a5994" ScopeSelectorArgument="&lt;wnd app='wfica32.exe' cls='Transparent Windows Client' title='Cerner Session Cleanup - \\Remote' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="e39b34f0d4bf8448b60efee9982db4ea.png" xmlns="">0HaSn7u9d5EKY2Eu0qNUpWQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

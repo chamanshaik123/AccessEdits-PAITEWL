@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="dHd14lhKX0mVBnfJeYUq0g" Reference="J-GH-OIaQEaHiNcjAacQKw/wVSPaVRKjkGYk0iR6lljCw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="365b0534-36cd-423b-bf16-3c53a4244074" CvElementArea="14, 186, 236, 25" CvType="InputBox" DesignTimeRectangle="15, 187, 235, 23" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;wnd ctrlname='txtTextBox' /&gt;" Guid="1943d844-d61a-434f-b32d-6cdecbeeac86" ImageBase64="" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmMain' isremoteapp='1' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="1">
+          <Target CVScreenId="365b0534-36cd-423b-bf16-3c53a4244074" CvTextArea="14, 170, 150, 14" CvTextArgument="Encounter Identifier(ex. fin):" CvType="Text" DesignTimeRectangle="12, 168, 238, 17" ElementType="Text" FullSelectorArgument="&lt;wnd ctrlname='lblLabel' aaname='Encounter Identifier*' /&gt;" FuzzySelectorArgument="&lt;wnd ctrlname='lblLabel' aaname='Encounter Identifier*' check:text='Encounter Identifier(ex. fin):' /&gt;" Guid="79589c50-0fda-4606-aa67-18032c0e26e0" ImageBase64="" SearchSteps="Selector, FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="90925c33044358eb35c92d6a3338e1ce.png" xmlns="">0LWu1h3WVXEeHXKrmBRrWRA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

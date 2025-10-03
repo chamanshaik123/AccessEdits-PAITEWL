@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Alternate Phone Number",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "z-1A-46x7UWuvXH6rUAclw",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/z-1A-46x7UWuvXH6rUAclw",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/PI30576V7kS7j8N3xTHcAw",
+  "Created": "2025-06-16T20:05:16.9818838Z",
+  "Updated": "2025-06-16T20:05:50.2482132Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

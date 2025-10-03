@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="eLjAV5qAcEqphlYAI0oYZA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="bc4417f3-d8ac-4060-9c99-61122365bf65" CvElementArea="410, 293, 134, 25" CvTextArea="415, 298, 121, 13" CvTextArgument="Guarantor Information" CvType="Button" DesignTimeRectangle="411, 295, 132, 20" DesignTimeScaleFactor="1" ElementType="TabPage" FullSelectorArgument="&lt;ctrl name='                                        ' role='page tab' /&gt;" Guid="54fa0851-3891-49d2-9fb9-ebb15a334255" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmConversation' isremoteapp='1' /&gt;" SearchSteps="Selector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="91d9fcee36332050cbcabbfd62f3cbe0.png" xmlns="">01mdJhkzu9EaAuPIt9nKHSA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

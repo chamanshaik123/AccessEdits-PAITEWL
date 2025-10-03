@@ -1,0 +1,18 @@
+﻿{
+  "Name": "Element_DischargeEncounter",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "sjLukYyQ70iOgmP4-DEjBQ",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/sjLukYyQ70iOgmP4-DEjBQ",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/27peo9Y1H0ysTD0cy3b1ZA",
+  "Created": "2025-06-12T12:44:19.9858376Z",
+  "Updated": "2025-07-18T19:35:03.0672216Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

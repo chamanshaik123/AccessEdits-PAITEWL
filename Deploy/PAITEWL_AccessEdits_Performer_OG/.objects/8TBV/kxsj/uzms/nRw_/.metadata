@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Revise Sub-Encounter De…",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "nRw_5MplokiCS0hIYEeAKg",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/nRw_5MplokiCS0hIYEeAKg",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/uzms3HdbcE2t0sx-S5mk8g",
+  "Created": "2025-06-24T12:53:25.0456325Z",
+  "Updated": "2025-06-24T12:53:25.0456325Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

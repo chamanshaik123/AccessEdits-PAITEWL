@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="_UXk3DlgdUK8cCfLtF-iVw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="8207776c-c0c8-4765-b7df-8b501e90f501" CvElementArea="14, 286, 235, 24" CvType="InputBox" DesignTimeRectangle="18, 292, 201, 14" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;wnd ctrlname='tlpl_main' /&gt;&lt;wnd ctrlname='tlpl_SubMain' /&gt;&lt;wnd ctrlname='tlpl_left' /&gt;&lt;wnd ctrlname='tlpl_Prompts' /&gt;&lt;wnd ctrlname='pnlFilters' /&gt;&lt;wnd ctrlname='tlpl_Filters' /&gt;&lt;wnd ctrlname='Prompt' /&gt;&lt;wnd ctrlname='cernerStyledTableLayoutPanel1' /&gt;&lt;wnd ctrlname='datDate' /&gt;&lt;wnd ctrlname='tlpCal' /&gt;&lt;wnd ctrlname='datePanel' /&gt;&lt;wnd ctrlname='tlpDatePanel' /&gt;&lt;wnd ctrlname='dateBoxPanel' /&gt;&lt;wnd ctrlname='dateBox' /&gt;" Guid="7499deb5-fd9c-4540-a1bd-ca53c9699f9d" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmMain' isremoteapp='1' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="8207776c-c0c8-4765-b7df-8b501e90f501" CvTextArea="14, 270, 30, 12" CvTextArgument="DOB:" CvType="Text" DesignTimeRectangle="12, 268, 238, 17" ElementType="Text" FullSelectorArgument="&lt;wnd aaname='DOB:' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='DOB:' check:text='DOB:' /&gt;" Guid="3c82ce0d-d3f9-4341-90be-14812c47f5a8" SearchSteps="Selector, FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="1bf5eaad13193365a3d420a9b0daf3c5.png" xmlns="">0mbgPe8-QeU2oHgs0EItpWQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,12 @@
+﻿{
+  "Name": "IE RevElate",
+  "Type": "App",
+  "Id": "XXqi9J7ut0K5SbFO_8a69g",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/XXqi9J7ut0K5SbFO_8a69g",
+  "Created": "2025-06-27T09:13:15.184995Z",
+  "Updated": "2025-06-27T09:13:15.184995Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

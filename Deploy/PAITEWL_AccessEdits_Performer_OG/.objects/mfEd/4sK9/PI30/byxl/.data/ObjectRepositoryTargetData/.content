@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="8tiP2itALki-2rf4SU3Mcg" Reference="J-GH-OIaQEaHiNcjAacQKw/byxl28Oe0UGQDTNVg_YjAQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="28, 357, 200, 23" DesignTimeScaleFactor="1" ElementType="DropDown" FuzzySelectorArgument="&lt;wnd cls='WindowsForms10.SysTabControl*' /&gt;&lt;wnd aaname='Insurance Primary' cls='WindowsForms10.Window.*' title='                                  ' /&gt;&lt;wnd cls='WindowsForms10.Window.*' /&gt;&lt;wnd aaname='Previous Person Comments:' cls='WindowsForms10.Window.*' /&gt;&lt;wnd ctrlname='cstlpCombo' /&gt;&lt;wnd ctrlname='cboCombo' /&gt;&lt;ctrl role='combo box' automationid='' /&gt;" Guid="1c9ebea2-7560-4f80-ac33-bd12e8517c3f" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmConversation' isremoteapp='1' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="1">
+          <Target DesignTimeRectangle="27, 340, 198, 18" ElementType="Text" FullSelectorArgument="&lt;wnd aaname='Insurance Primary' /&gt;&lt;wnd aaname='Patient*elationship*ubscriber:' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='Insurance Primary' /&gt;&lt;wnd cls='WindowsForms10.STATIC.*' aaname='Patient*elationship*ubscriber:' check:text='Patient&amp;apos;s Relationship to Subscriber:' /&gt;" Guid="a9806bd5-ce0f-438a-85ee-f308f0fcec3d" SearchSteps="Selector, FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="bb7bf1c21f2f800bab81fa536ae9d0f9.png" xmlns="">02wy1QHNDVUCxzDM3e58_-g</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

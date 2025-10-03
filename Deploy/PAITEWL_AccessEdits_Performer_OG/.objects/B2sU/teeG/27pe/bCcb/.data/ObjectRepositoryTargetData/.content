@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="gRX6cuja3U6uY9ihzjs-XQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="fde99d5d-0e53-48d2-8a4b-39d9b43bc637" CvTextArea="291, 314, 37, 12" CvTextArgument="Person" CvType="Text" DesignTimeRectangle="140, 161, 41, 15" DesignTimeScaleFactor="1" FullSelectorArgument="&lt;wnd aaname='?erson*' cls='SysLink' title='*erson*' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='?erson*' cls='SysLink' title='*erson*' check:text='&amp;lt;a&amp;gt;Person:&amp;lt;/a&amp;gt;' /&gt;" Guid="a8a92bca-7924-4103-9284-94430459e839" ScopeSelectorArgument="&lt;wnd app='javaw.exe' isremoteapp='1' title='AccessHIM*' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="bf404652c0387a058b04f18b9c7abec7.png" xmlns="">0bHDngu7HMUmSnCb-PxJjLg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

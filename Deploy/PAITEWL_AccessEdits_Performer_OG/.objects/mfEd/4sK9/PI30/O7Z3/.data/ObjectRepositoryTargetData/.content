@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="oO9XNVAX_E-R16wYo9xzVw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="4218c779-ca15-4bc4-a406-ef61c2e3019a" CvElementArea="669, 445, 203, 26" CvType="InputBox" DesignTimeRectangle="673, 448, 166, 21" DesignTimeScaleFactor="1" FullSelectorArgument="&lt;wnd aaname='Guarantor Information' /&gt;&lt;wnd ctrlname='datePanel' /&gt;&lt;wnd ctrlname='tlpDatePanel' /&gt;&lt;wnd ctrlname='dateBoxPanel' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='Guarantor Information' /&gt;&lt;wnd ctrlname='datePanel' /&gt;&lt;wnd ctrlname='tlpDatePanel' /&gt;&lt;wnd ctrlname='dateBoxPanel' /&gt;" Guid="927e06c6-669f-4fa9-97a3-ee27b2d234f3" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmConversation' isremoteapp='1' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="b9627879-a0a5-444a-8c31-53c19b6ba46c" CvTextArea="671, 431, 70, 12" CvTextArgument="Date of Birth:" CvType="Text" DesignTimeRectangle="669, 430, 198, 18" ElementType="Text" FullSelectorArgument="&lt;wnd aaname='Guarantor Information' /&gt;&lt;wnd aaname='Date of Birth:' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='Guarantor Information' /&gt;&lt;wnd aaname='Date of Birth:' check:text='Date of Birth:' /&gt;" Guid="4c3cc8ec-bcac-4179-ad1a-ac9527e33b60" SearchSteps="Selector, FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="cd12da62250a6f76deca94b1673c79c2.png" xmlns="">0fjBur3QZIk-mBqSpdSSC5A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

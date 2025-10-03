@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="JJsR1dhrgEOrgcr9-0Uliw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="1cd6f690-3663-498f-b079-8e7a5d7494b6" CvTextArea="317, 137, 70, 15" CvTextArgument="Date Range:" CvType="Text" DesignTimeRectangle="318, 136, 68, 15" DesignTimeScaleFactor="1" FullSelectorArgument="&lt;wnd aaname='Date Range:' cls='SysLink' title='*Date Range*' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='Date Range:' cls='SysLink' title='*Date Range*' check:text='&amp;lt;a&amp;gt;Date Range:&amp;lt;/a&amp;gt;' /&gt;" Guid="1ba916f1-2a7a-46fa-a119-8da73f0ea800" ScopeSelectorArgument="&lt;wnd app='javaw.exe' cls='SWT_Window0' isremoteapp='1' title='AccessHIM - Registration Services' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="3cfe60472c0bc2b2cf3912ece5faaa25.png" xmlns="">0xMXLoNyIl0Wci1cRnsyYKQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

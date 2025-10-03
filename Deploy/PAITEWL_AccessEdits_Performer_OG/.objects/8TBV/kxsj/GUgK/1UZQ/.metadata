@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Manage Employments",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "1UZQZDHb9kaTqrFhHkh2GA",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/1UZQZDHb9kaTqrFhHkh2GA",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/GUgKhyQgBEyqA1n973Jx_A",
+  "Created": "2025-06-26T08:37:21.507486Z",
+  "Updated": "2025-06-26T08:38:01.4918104Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

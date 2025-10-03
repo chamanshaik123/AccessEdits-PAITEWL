@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="E9Ta-EZ-6ka8VgIT7CybXQ" Reference="J-GH-OIaQEaHiNcjAacQKw/aJcko_dlwUmdSvqMjRy93Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="1371, 180, 20, 17" DesignTimeScaleFactor="1" ElementType="Icon" FullSelectorArgument="&lt;webctrl tag='IMG' aaname='collapse' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='IMG' aaname='collapse' type='' class='gwt-Image image-normal min-w-20 d-block' /&gt;" Guid="0f495f19-9812-4ad0-b48b-2247cbd14b2b" ImageBase64="" ScopeSelectorArgument="&lt;html app='revenuecycle.exe' htmlwindowname='saml' isremoteapp='1' title='Cerner Soarian*' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="1">
+          <Target DesignTimeRectangle="1222, 177, 93, 24" ElementType="Text" FullSelectorArgument="&lt;webctrl aaname='Change View' parentid='ctlInboundInterfaceErrorsGwtPlaceHolder' tag='DIV' class='CUI-ToolbarTextBg' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='Change View' parentid='ctlInboundInterfaceErrorsGwtPlaceHolder' tag='DIV' class='CUI-ToolbarTextBg' type='' check:text='Change View' /&gt;" Guid="14af3c67-4eb8-413c-952c-387826fd1b65" ImageBase64="" SearchSteps="Selector, FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="a503337fe8a04b3f261f32b750af78e4.png" xmlns="">0RZMAwCjp10GuimE9nTGTFA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

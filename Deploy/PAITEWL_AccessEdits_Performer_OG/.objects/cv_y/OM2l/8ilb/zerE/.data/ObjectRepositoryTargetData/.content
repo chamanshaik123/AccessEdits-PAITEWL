@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="U2F2oEOWE066XZbh5H8t4Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="4f8f96f3-2437-48c0-bc8b-f620270bdf1b" CvTextArea="62, 65, 212, 11" CvType="AnyWordGroup" DesignTimeRectangle="63, 64, 321, 15" DesignTimeScaleFactor="1" ElementType="Text" FullSelectorArgument="&lt;wnd aaname='*SSN*' cls='Static' /&gt;" Guid="17720877-dac1-4e6f-9601-f3a57f30a6d6" ImageBase64="" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' cls='#32770' isremoteapp='1' title='*SSN*' /&gt;" SearchSteps="Selector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="d30b332a989472119d6dd12620aaf5d3.png" xmlns="">05GP5dCBfVEKNy-15pEkFxQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

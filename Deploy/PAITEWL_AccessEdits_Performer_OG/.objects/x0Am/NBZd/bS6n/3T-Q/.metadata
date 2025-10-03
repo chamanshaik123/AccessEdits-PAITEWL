@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Click - Application Name",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "3T-QoTBSNE-PDmEdWPqK2w",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/3T-QoTBSNE-PDmEdWPqK2w",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/bS6nRAk07EaGygFsym0fGg",
+  "Created": "2025-06-02T11:04:17.0824182Z",
+  "Updated": "2025-06-02T11:04:47.5542385Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

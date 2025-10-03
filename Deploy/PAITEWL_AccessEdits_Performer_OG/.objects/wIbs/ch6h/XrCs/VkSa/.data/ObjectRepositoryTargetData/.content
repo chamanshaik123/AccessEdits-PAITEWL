@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="yRuQXrHwaE6KAlH0g8-iNw" Reference="J-GH-OIaQEaHiNcjAacQKw/VkSaT7dq5k2yCUod6znkHg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="312, 119, 75, 23" DesignTimeScaleFactor="1" ElementType="Button" FullSelectorArgument="&lt;wnd aaname='OK' cls='Button' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='OK' cls='Button' check:text='OK' /&gt;" Guid="99debe8c-7bbc-40b8-b7cf-33926d61612c" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' isremoteapp='1' title='*P*n*' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="45d6441c6ccc97153e18207e1dd9d8b7.png" xmlns="">0Wjyt82vjeUmdghzepib5Eg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

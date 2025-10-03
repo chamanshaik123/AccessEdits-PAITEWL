@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="u0zi-EmTcU6UMrQMvUowZQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="8020dc7b-759f-47cf-a514-bc74a681f7b6" CvElementArea="14, 236, 235, 24" CvType="InputBox" DesignTimeRectangle="15, 237, 235, 23" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;wnd ctrlname='tlpl_main' /&gt;&lt;wnd ctrlname='tlpl_SubMain' /&gt;&lt;wnd ctrlname='tlpl_left' /&gt;&lt;wnd ctrlname='tlpl_Prompts' /&gt;&lt;wnd ctrlname='pnlFilters' /&gt;&lt;wnd ctrlname='tlpl_Filters' /&gt;&lt;wnd ctrlname='Prompt' /&gt;&lt;wnd ctrlname='cernerStyledTableLayoutPanel1' /&gt;&lt;wnd ctrlname='txtTextBox' /&gt;" Guid="ae3ae33e-1b0e-4cdb-b926-f48289b43951" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmMain' isremoteapp='1' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="8020dc7b-759f-47cf-a514-bc74a681f7b6" CvTextArea="14, 220, 64, 12" CvTextArgument="First Name:" CvType="Text" DesignTimeRectangle="12, 218, 238, 17" ElementType="Text" FullSelectorArgument="&lt;wnd ctrlname='lblLabel' aaname='First Name:' /&gt;" FuzzySelectorArgument="&lt;wnd ctrlname='lblLabel' aaname='First Name:' check:text='First Name:' /&gt;" Guid="fc4a45dd-3eed-426b-a121-93cf8fdbe705" SearchSteps="Selector, FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="0ccbe9563150682240c15cb357898e02.png" xmlns="">0ZdT9OtOIzUiTio-67EsgYA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

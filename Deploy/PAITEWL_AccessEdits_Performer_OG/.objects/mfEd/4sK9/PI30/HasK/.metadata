@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Street Address 2 For PN",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "HasKifCyM0aOn7cn0Pym6Q",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/HasKifCyM0aOn7cn0Pym6Q",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/PI30576V7kS7j8N3xTHcAw",
+  "Created": "2025-06-17T18:12:37.1793105Z",
+  "Updated": "2025-06-17T18:14:22.8471949Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

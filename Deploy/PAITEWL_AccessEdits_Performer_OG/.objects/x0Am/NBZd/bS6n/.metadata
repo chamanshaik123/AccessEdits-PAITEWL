@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Chrome: Welcome to CernerWorks",
+  "Description": "Window Screen for CernerWorks",
+  "Type": "Screen",
+  "Id": "bS6nRAk07EaGygFsym0fGg",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/bS6nRAk07EaGygFsym0fGg",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/NBZdoLAB1ECIpPYfRwy_3g",
+  "Created": "2025-06-02T10:51:38.9418084Z",
+  "Updated": "2025-06-02T10:56:03.9580203Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

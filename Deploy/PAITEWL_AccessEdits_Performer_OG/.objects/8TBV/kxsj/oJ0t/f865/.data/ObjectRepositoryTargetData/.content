@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="DoEKkJFHB0KjbWwylKeFtQ" Reference="J-GH-OIaQEaHiNcjAacQKw/f865RdHpF0OrS5FttA4WvQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="ac667c81-6b44-440b-95b7-c7291634fcab" DesignTimeRectangle="395, 525, 101, 18" DesignTimeScaleFactor="1" ElementType="Text" FullSelectorArgument="[string.Format(&quot;&lt;webctrl parentid='EncounterLocatorTable*cell*icc{0}' tag='DIV' aaname='{1}' /&gt;&quot;, Cstr(Cint(System.Text.RegularExpressions.Regex.Match(str_NumberofResults,&quot;\d+&quot;).Value)-1), in_strIDnumber)]" Guid="3f2830c7-9e2f-4e93-9600-ebd4100ff8af" ScopeSelectorArgument="&lt;html app='revenuecycle.exe' isremoteapp='1' title='RevElate' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="18b464c9320e74041959160a6cb1c9d9.png" xmlns="">0I_fQQ6-Cw0CU8YWc1OlewQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

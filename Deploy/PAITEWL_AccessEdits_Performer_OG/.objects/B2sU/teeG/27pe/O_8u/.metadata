@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Extract Table Data_PersonFilterTable",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "O_8ukzdWpUWU-YzIRSY3-A",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/O_8ukzdWpUWU-YzIRSY3-A",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/27peo9Y1H0ysTD0cy3b1ZA",
+  "Created": "2025-06-11T14:03:35.5287553Z",
+  "Updated": "2025-06-11T14:05:18.5190028Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

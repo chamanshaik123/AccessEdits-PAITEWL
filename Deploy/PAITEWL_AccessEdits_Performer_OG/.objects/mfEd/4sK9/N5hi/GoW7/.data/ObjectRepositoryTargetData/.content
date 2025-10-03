@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="u5usNJ4hVEmmnQFKlRhfPw" Reference="J-GH-OIaQEaHiNcjAacQKw/GoW7NgMepk6-xsm-LQIy5g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="f75ace98-45b7-46f2-8a16-6a8fa18f3a7a" CvElementArea="433, 139, 93, 26" CvTextArea="469, 147, 19, 12" CvTextArgument="OK" CvType="Button" DesignTimeRectangle="433, 139, 93, 27" DesignTimeScaleFactor="1" ElementType="Button" FullSelectorArgument="&lt;wnd ctrlname='cmdOK' /&gt;" FuzzySelectorArgument="&lt;wnd ctrlname='cernerStyledTableLayoutPanel1' /&gt;&lt;wnd ctrlname='cernerStyledFlowLayoutPanel1' /&gt;&lt;wnd ctrlname='cmdOK' check:text='OK' /&gt;" Guid="54348148-1882-4287-b59e-c1b5aa84de9a" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmErrorMsg' isremoteapp='1' title='Coverage Summary Check' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="31ecfbdf07c2ed497f74a0989fd2b598.png" xmlns="">0Qpot4lGa00WQ8Yij_mPzbg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Click File from Header",
+  "Type": "Element",
+  "Id": "8OGISDIK2kWu8ELtVA2PMw",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/8OGISDIK2kWu8ELtVA2PMw",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/cJbwXtvmtUi0cI95ppzw5w",
+  "Created": "2025-07-14T16:25:07.0791635Z",
+  "Updated": "2025-07-14T16:25:07.0791635Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

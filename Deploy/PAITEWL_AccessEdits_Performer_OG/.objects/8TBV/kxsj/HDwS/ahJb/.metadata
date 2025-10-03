@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Restore Defaults",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "ahJbgjoLZEeFNbUZ6ilF8w",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/ahJbgjoLZEeFNbUZ6ilF8w",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/HDwS_ee9JE2z0zhSqi58Lw",
+  "Created": "2025-06-24T07:07:43.6044795Z",
+  "Updated": "2025-06-24T07:09:38.154179Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

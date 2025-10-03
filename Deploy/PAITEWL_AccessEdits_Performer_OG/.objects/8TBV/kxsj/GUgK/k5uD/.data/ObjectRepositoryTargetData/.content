@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="yJFYI7jcCUOJ2t2s3qXVwg" Reference="J-GH-OIaQEaHiNcjAacQKw/k5uDWAvcY0CmpIZdhWgnnw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="03322852-d769-4d11-8d38-f595c809d73a" CvTextArea="844, 772, 78, 12" CvTextArgument="Revise Patient" CvType="Text" DesignTimeRectangle="838, 769, 565, 20" DesignTimeScaleFactor="1" ElementType="Text" FullSelectorArgument="&lt;webctrl tag='DIV' aaname='*Secondary*Revise Patient*' /&gt;&lt;webctrl aria-role='option' tag='DIV' aaname=' Revise Patient' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='DIV' aaname='*Secondary*Revise Patient*' /&gt;&lt;webctrl aria-role='option' tag='DIV' aaname=' Revise Patient' type='' class='CUI-TableGridLinesRow quadContent linkStyle' check:text='Revise Patient' /&gt;" Guid="fe8afb62-fba9-4831-9647-30f73f04f2a4" ScopeSelectorArgument="&lt;html app='revenuecycle.exe' htmlwindowname='saml' isremoteapp='1' title='Cerner Soarian*' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="8a3a572328e33c9eecc25c08a9ee0102.png" xmlns="">07uYj2AdH5E63Qqktq5tOZA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

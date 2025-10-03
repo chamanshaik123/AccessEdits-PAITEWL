@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Invalid SSN - First Three Characters Cannot Be the Same [F-11B-RE]",
+  "Type": "App",
+  "Id": "cv_y1QgzVU2EynksW91wrQ",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/cv_y1QgzVU2EynksW91wrQ",
+  "Created": "2025-07-12T21:28:51.0970024Z",
+  "Updated": "2025-07-12T21:28:51.0970024Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

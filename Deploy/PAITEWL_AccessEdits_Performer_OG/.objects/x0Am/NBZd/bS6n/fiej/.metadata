@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Check App State --'Application Icon",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "fiej57dY80KftdYVHZAZRg",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/fiej57dY80KftdYVHZAZRg",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/bS6nRAk07EaGygFsym0fGg",
+  "Created": "2025-06-02T11:03:17.7022973Z",
+  "Updated": "2025-06-02T11:04:10.0357387Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="w2FedZqXj0iYFTcnLByrQA" Reference="J-GH-OIaQEaHiNcjAacQKw/htBuRXO3WkSfU1jXUcnngA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="63, 57, 309, 28" DesignTimeScaleFactor="1" ElementType="Text" FullSelectorArgument="&lt;wnd aaname='*' cls='Static' /&gt;" FuzzySelectorArgument="&lt;wnd cls='Static' /&gt;" Guid="95994f84-77c2-4d0b-aedd-c47468429200" ImageBase64="" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' isremoteapp='1' title='*P*n*' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="2d332f63570ab0815ff1637eff1de4a4.png" xmlns="">0tQ6hZXZWcEO9u9JJFQ1uwA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

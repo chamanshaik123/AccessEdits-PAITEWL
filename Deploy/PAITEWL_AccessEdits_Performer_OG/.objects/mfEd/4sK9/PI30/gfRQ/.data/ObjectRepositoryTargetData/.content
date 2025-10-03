@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="TimHaY7xk0-L7nmc2QLb7w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="242, 485, 200, 23" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;wnd cls='WindowsForms10.SysTabControl*' /&gt;&lt;wnd aaname='Insurance Primary' cls='WindowsForms10.Window.*' title='                                  ' /&gt;&lt;wnd cls='WindowsForms10.Window.*' /&gt;&lt;wnd cls='WindowsForms10.EDIT.*' /&gt;" Guid="eb95ad7f-abf5-4370-be10-552325d01829" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmConversation' isremoteapp='1' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="241, 468, 198, 18" ElementType="Text" FullSelectorArgument="&lt;wnd aaname='Insurance Primary' /&gt;&lt;wnd aaname='Street Address 2:' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='Insurance Primary' /&gt;&lt;wnd aaname='Street Address 2:' check:text='Street Address 2:' /&gt;" Guid="d52404bc-7a07-4f87-bfe9-6a1e1fb04867" ImageBase64="" SearchSteps="Selector, FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="8d0f167ab4a7544aa3e41ed31afdeab0.png" xmlns="">0UMAlPh2BEEuq24qWCmWJ2g</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

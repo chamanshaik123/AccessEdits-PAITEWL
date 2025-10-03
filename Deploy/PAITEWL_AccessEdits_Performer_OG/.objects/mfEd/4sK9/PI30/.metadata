@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Patient Accounting",
+  "Type": "Screen",
+  "Id": "PI30576V7kS7j8N3xTHcAw",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/PI30576V7kS7j8N3xTHcAw",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/4sK9xLjPq02V3Ja30ctv1Q",
+  "Created": "2025-06-16T10:02:39.8136662Z",
+  "Updated": "2025-06-16T10:02:39.8136662Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,18 @@
+﻿{
+  "Name": "Zipcode_Employment details Counter",
+  "Description": "Multiple street address due to Employment getting selected thus to avoid we are creating duplication to counter it.",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "XI2gAQVLv0uzvgTdSWWNsg",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/XI2gAQVLv0uzvgTdSWWNsg",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/PI30576V7kS7j8N3xTHcAw",
+  "Created": "2025-07-18T16:46:48.6452567Z",
+  "Updated": "2025-07-18T16:47:21.2765266Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

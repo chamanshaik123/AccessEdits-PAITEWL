@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Previous Person Comments",
+  "Type": "Element",
+  "Id": "P_ex_-59uUmi93wZY43SZg",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/P_ex_-59uUmi93wZY43SZg",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/PI30576V7kS7j8N3xTHcAw",
+  "Created": "2025-06-17T09:30:34.1484032Z",
+  "Updated": "2025-06-17T09:30:34.1484032Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

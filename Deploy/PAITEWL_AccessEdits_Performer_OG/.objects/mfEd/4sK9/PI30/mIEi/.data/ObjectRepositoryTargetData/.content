@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="bjE8ioNKNU2cFomN_B3GZg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="dd107003-52c1-440a-b4f7-76220aa422eb" CvElementArea="46, 162, 196, 25" CvType="InputBox" DesignTimeRectangle="47, 163, 195, 23" DesignTimeScaleFactor="1" ElementType="InputBox" FullSelectorArgument="&lt;wnd ctrlname='txtHealthPlan' /&gt;" FuzzySelectorArgument="&lt;wnd ctrlname='txtHealthPlan' /&gt;" Guid="b34ecb7d-661f-4dbe-a142-1e1de95eea75" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmHealthPlanSearch' isremoteapp='1' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="dd107003-52c1-440a-b4f7-76220aa422eb" CvTextArea="49, 145, 67, 14" CvTextArgument="Health plan:" CvType="Text" DesignTimeRectangle="47, 143, 707, 17" ElementType="Text" FullSelectorArgument="&lt;wnd ctrlname='cstlpMain' /&gt;&lt;wnd ctrlname='SSTab1' /&gt;&lt;wnd ctrlname='_SSTab1_TabPage0' /&gt;&lt;wnd ctrlname='SSTab2' /&gt;&lt;wnd ctrlname='_SSTab2_TabPage2' /&gt;&lt;wnd ctrlname='tlpPlanName' /&gt;&lt;wnd ctrlname='lblHealthPlan' /&gt;" FuzzySelectorArgument="&lt;wnd ctrlname='cstlpMain' /&gt;&lt;wnd ctrlname='SSTab1' /&gt;&lt;wnd ctrlname='_SSTab1_TabPage0' /&gt;&lt;wnd ctrlname='SSTab2' /&gt;&lt;wnd ctrlname='_SSTab2_TabPage2' /&gt;&lt;wnd ctrlname='tlpPlanName' /&gt;&lt;wnd ctrlname='lblHealthPlan' check:text='Health plan:' /&gt;" Guid="3da31436-65a5-45f9-8c42-02254dee1237" SearchSteps="Selector, FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="e021d2d3af73471c7b5ca208c3905382.png" xmlns="">0ieBmTbrHi0OrEa6FoOu4TA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

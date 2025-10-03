@@ -1,0 +1,14 @@
+﻿{
+  "Name": "&View Locks",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "KnzAEuQiDUmBGy22_4fbwg",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/KnzAEuQiDUmBGy22_4fbwg",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/eE8-36bkK02wLtJuSNLYEg",
+  "Created": "2025-08-11T20:08:39.2883409Z",
+  "Updated": "2025-08-11T20:08:39.2883409Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

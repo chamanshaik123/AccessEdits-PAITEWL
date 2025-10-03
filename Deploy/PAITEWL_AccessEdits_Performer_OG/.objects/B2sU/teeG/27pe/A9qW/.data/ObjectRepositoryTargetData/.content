@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="eBVSz_6lMk6B1WHP9c9Kng" Reference="J-GH-OIaQEaHiNcjAacQKw/A9qWM0U53U6vBsuT7uNsHg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="3046ad4a-9815-45c7-b648-06d9b0c00e9b" DesignTimeRectangle="830, 708, 19, 14" DesignTimeScaleFactor="1" ElementType="Toolbar" FullSelectorArgument="[string.Format(&quot;&lt;wnd aaname='Registration Services' cls='SWT_Window0' /&gt;&lt;wnd aaname='Transaction History' cls='SWT_Window0' /&gt;&lt;wnd aaname='Transaction History' cls='SWT_Window0' /&gt;&lt;wnd cls='ToolbarWindow32' idx='{0}' /&gt;&quot;, int_SplitterIndex)]" FuzzySelectorArgument="&lt;wnd aaname='Registration Services' cls='SWT_Window0' /&gt;&lt;wnd aaname='Transaction History' cls='SWT_Window0' /&gt;&lt;wnd aaname='Transaction History' cls='SWT_Window0' /&gt;&lt;wnd cls='ToolbarWindow32' check:fulltext='Up Splitter' /&gt;" Guid="80e1895c-a707-41fd-94ec-cefc7df7dd15" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAABcAAAASCAYAAACw50UTAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAABMSURBVDhPY/jw4cN/WuFRw7HiUcOxYqINT06dA8bY5HBhogyHGUyqBQQNRzcYhrGpRcd4DcdmKDLGpgcZD44IJQePGo4VD1XDP/wHADIBDK10nzvSAAAAAElFTkSuQmCC" ScopeSelectorArgument="&lt;wnd app='javaw.exe' cls='SWT_Window0' isremoteapp='1' title='AccessHIM - Registration Services' /&gt;" SearchSteps="Selector, FuzzySelector, Image" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="1b4f4b38fc5cce85f9c7dbbf31db9bbf.png" xmlns="">0M4O07krn00m517Lz2FwfAQ</imageRef>
+    </TargetAnchorable>
+    <scg:List x:TypeArguments="ObjectRepositoryVariableData" x:Key="Variables" Capacity="1">
+      <ObjectRepositoryVariableData IsString="False" Name="int_SplitterIndex">
+        <ObjectRepositoryVariableData.DefaultValue>
+          <x:Int32>6</x:Int32>
+        </ObjectRepositoryVariableData.DefaultValue>
+      </ObjectRepositoryVariableData>
+    </scg:List>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

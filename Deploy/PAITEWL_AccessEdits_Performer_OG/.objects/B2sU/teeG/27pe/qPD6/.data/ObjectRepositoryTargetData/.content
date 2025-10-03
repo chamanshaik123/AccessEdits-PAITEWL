@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="QHIceVwZKE6oxiaAoNOLhw" Reference="J-GH-OIaQEaHiNcjAacQKw/qPD62N3pfU-TVVxpw0dtIA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="dd45605e-afe8-4477-a5ca-81f429f981e6" DesignTimeRectangle="591, 582, 565, 19" DesignTimeScaleFactor="1" ElementType="ListItem" FullSelectorArgument="&lt;wnd cls='SysListView32' /&gt;&lt;ctrl name='Fin Nbr*' role='list item' /&gt;" FuzzySelectorArgument="&lt;wnd cls='SysListView32' /&gt;&lt;ctrl name='Fin Nbr*' role='list item' check:text='Fin Nbr:' /&gt;" Guid="eac659ff-2c73-4957-952c-1317d18c6db7" ScopeSelectorArgument="&lt;wnd app='javaw.exe' cls='SWT_Window0' isremoteapp='1' title='AccessHIM - Registration Services' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V4" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="da813bc7692c4f3f20500f317fdbe94f.png" xmlns="">0M6rnn45OOkWFm1bCkU-GRA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="gUhhOxnXZkyXCZLKs_jWxw" Reference="J-GH-OIaQEaHiNcjAacQKw/eAb2r7NrI0-Z0hD5bI9jtA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="459, 452, 166, 13" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;wnd cls='WindowsForms10.SysTabControl*' /&gt;&lt;wnd aaname='Insurance Primary' cls='WindowsForms10.Window.*' title='                                  ' /&gt;&lt;wnd cls='WindowsForms10.Window.*' /&gt;&lt;wnd cls='WindowsForms10.Window.*' /&gt;&lt;wnd ctrlname='tlpCal' /&gt;&lt;wnd ctrlname='datePanel' /&gt;&lt;wnd ctrlname='tlpDatePanel' /&gt;&lt;wnd ctrlname='dateBoxPanel' /&gt;&lt;wnd ctrlname='dateBox' /&gt;" Guid="687d86d7-297a-4ba6-86f3-06d4c76b4baa" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmConversation' isremoteapp='1' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="1">
+          <Target DesignTimeRectangle="455, 430, 198, 18" ElementType="Text" FullSelectorArgument="&lt;wnd aaname='Insurance Primary' /&gt;&lt;wnd aaname='Date of Birth:' /&gt;" FuzzySelectorArgument="&lt;wnd cls='WindowsForms10.SysTabControl*' /&gt;&lt;wnd aaname='Insurance Primary' cls='WindowsForms10.Window.*' title='                                  ' /&gt;&lt;wnd cls='WindowsForms10.Window.*' /&gt;&lt;wnd cls='WindowsForms10.STATIC.*' title='Date of Birth:' check:text='Date of Birth:' /&gt;" Guid="f4f98379-8283-48e5-be80-1abffaec9123" ImageBase64="" SearchSteps="Selector, FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="46bb7f1aeef1c08868299d81aa58d5ef.png" xmlns="">0nMlJB9KGmEyEtc3d9NIXAw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

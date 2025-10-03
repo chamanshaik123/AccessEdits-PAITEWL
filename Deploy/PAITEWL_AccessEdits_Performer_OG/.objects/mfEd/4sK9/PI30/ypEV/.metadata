@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Mailing Address For PN",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "ypEV0No9O0agIyUGnNaJFA",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/ypEV0No9O0agIyUGnNaJFA",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/PI30576V7kS7j8N3xTHcAw",
+  "Created": "2025-06-17T18:14:55.5952439Z",
+  "Updated": "2025-06-17T18:16:59.87448Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

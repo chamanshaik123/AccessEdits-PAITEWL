@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Work Phone Number",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "0l2Rhh4f-U2pzKC0kgJGxw",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/0l2Rhh4f-U2pzKC0kgJGxw",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/PI30576V7kS7j8N3xTHcAw",
+  "Created": "2025-06-16T20:01:49.0902058Z",
+  "Updated": "2025-06-16T20:01:49.0902058Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

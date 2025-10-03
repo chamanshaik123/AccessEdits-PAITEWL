@@ -1,0 +1,650 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Sequence_Test" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="Sequence_Test_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:s="clr-namespace:System;assembly=System.Private.CoreLib" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Services.RuntimeAnalyze</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.ExtractData</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Models</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+      <x:String>System.Runtime.CompilerServices</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Testing.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities.ViewModels</AssemblyReference>
+      <AssemblyReference>System.Runtime.CompilerServices.VisualC</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Sequence_Test" sap:VirtualizedContainerService.HintSize="748,1606" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="scg:List(x:String)" Default="[New List(of String) from {&quot;1&quot;,&quot;2&quot;}]" Name="list_1" />
+      <Variable x:TypeArguments="ui:Timer" Name="Timer1" />
+      <Variable x:TypeArguments="scg:Dictionary(x:String, ui:Timer)" Name="dict_Timer" />
+      <Variable x:TypeArguments="ui:Timer" Name="Timer2" />
+      <Variable x:TypeArguments="s:Tuple(ui:Timer, ui:Timer)" Name="TupleTest" />
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="450,57" sap2010:WorkflowViewState.IdRef="CommentOut_5">
+      <ui:CommentOut.Body>
+        <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="416,108" sap2010:WorkflowViewState.IdRef="Sequence_10">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Person Lock" sap:VirtualizedContainerService.HintSize="382,48" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" ScopeGuid="10d65477-479e-4d23-86dc-56d6de35d286" Version="V2">
+            <uix:NApplicationCard.Body>
+              <ActivityAction x:TypeArguments="x:Object">
+                <ActivityAction.Argument>
+                  <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                </ActivityAction.Argument>
+                <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="416,280" sap2010:WorkflowViewState.IdRef="Sequence_2">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click '&amp;View Locks'" sap:VirtualizedContainerService.HintSize="382,218" sap2010:WorkflowViewState.IdRef="NClick_1" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="10d65477-479e-4d23-86dc-56d6de35d286" Version="V4">
+                    <uix:NClick.Target>
+                      <uix:TargetAnchorable CVScreenId="26ee8944-6724-4a95-9381-dad01b182c70" ContentHash="_OdHfI3rQEmvhWNIEDEuZw" DesignTimeRectangle="279, 141, 93, 27" DesignTimeScaleFactor="1" ElementType="Button" FullSelectorArgument="&lt;wnd ctrlname='cmdViewLocks' aaname='View Locks' /&gt;" Guid="30a08eae-ca2e-424d-a79a-60aa8a256e8e" InformativeScreenshot="cc46dc7d01f70c03f096110e61977b75.png" Reference="J-GH-OIaQEaHiNcjAacQKw/KnzAEuQiDUmBGy22_4fbwg" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='PMLockMessageBox' isremoteapp='1' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive" />
+                    </uix:NClick.Target>
+                    <uix:NClick.VerifyOptions>
+                      <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                        <uix:VerifyExecutionOptions.Retry>
+                          <InArgument x:TypeArguments="x:Boolean" />
+                        </uix:VerifyExecutionOptions.Retry>
+                        <uix:VerifyExecutionOptions.Timeout>
+                          <InArgument x:TypeArguments="x:Double" />
+                        </uix:VerifyExecutionOptions.Timeout>
+                      </uix:VerifyExecutionOptions>
+                    </uix:NClick.VerifyOptions>
+                  </uix:NClick>
+                </Sequence>
+              </ActivityAction>
+            </uix:NApplicationCard.Body>
+            <uix:NApplicationCard.TargetApp>
+              <uix:TargetApp Area="477, 336, 486, 181" ContentHash="1uk870neq0uufGi9BiH0-A" FilePath="[str_glblPMofficeApplicationPath]" IconBase64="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" InformativeScreenshot="9e9dadb0ea4eeb7f60eaf412e31cfbae.png" Reference="J-GH-OIaQEaHiNcjAacQKw/eE8-36bkK02wLtJuSNLYEg" Selector="&lt;wnd app='pmoffice.exe' ctrlname='PMLockMessageBox' isremoteapp='1' /&gt;" Version="V1" />
+            </uix:NApplicationCard.TargetApp>
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+          </uix:NApplicationCard>
+        </Sequence>
+      </ui:CommentOut.Body>
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+    </ui:CommentOut>
+    <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="450,57" sap2010:WorkflowViewState.IdRef="CommentOut_4">
+      <ui:CommentOut.Body>
+        <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="416,108" sap2010:WorkflowViewState.IdRef="Sequence_11">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Person Mgmt Lock Manager" sap:VirtualizedContainerService.HintSize="382,48" sap2010:WorkflowViewState.IdRef="NApplicationCard_2" ScopeGuid="58af4ca4-a769-4ad5-adb8-0672e7a49a1b" Version="V2">
+            <uix:NApplicationCard.Body>
+              <ActivityAction x:TypeArguments="x:Object">
+                <ActivityAction.Argument>
+                  <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                </ActivityAction.Argument>
+                <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="416,988" sap2010:WorkflowViewState.IdRef="Sequence_3">
+                  <Sequence.Variables>
+                    <Variable x:TypeArguments="x:String" Name="str1" />
+                  </Sequence.Variables>
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <uix:NGetText DisplayName="Get Text 'GREEN, KENNLEY'" sap:VirtualizedContainerService.HintSize="382,189" sap2010:WorkflowViewState.IdRef="NGetText_1" ScopeIdentifier="58af4ca4-a769-4ad5-adb8-0672e7a49a1b" TextString="[str1]" Version="V4">
+                    <uix:NGetText.Target>
+                      <uix:TargetAnchorable CVScreenId="297a4ef8-ceec-4aa8-82a5-8b7f99cd7f9d" ContentHash="il--QRpfdUSa8598E-E19A" DesignTimeRectangle="16, 92, 514, 19" DesignTimeScaleFactor="1" ElementType="ListItem" FullSelectorArgument="&lt;wnd ctrlname='lvwLocks' /&gt;&lt;ctrl role='list item' /&gt;" Guid="8d9f853e-eeb5-4d52-8e98-78389442a16a" InformativeScreenshot="21bb032189556a8b54d7dbd74e26f14e.png" Reference="J-GH-OIaQEaHiNcjAacQKw/vw45jU-4iEujuszxgRuttg" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmView' isremoteapp='1' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive" />
+                    </uix:NGetText.Target>
+                  </uix:NGetText>
+                  <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="382,175" sap2010:WorkflowViewState.IdRef="LogMessage_1" Message="[str1]" />
+                  <uix:NGetAttributeGeneric x:TypeArguments="x:String" Attribute="virtualname" DisplayName="Get Attribute 'GREEN, KENNLEY'" sap:VirtualizedContainerService.HintSize="382,57" sap2010:WorkflowViewState.IdRef="NGetAttributeGeneric`1_1" Result="[str1]" ScopeIdentifier="58af4ca4-a769-4ad5-adb8-0672e7a49a1b" Version="V4">
+                    <uix:NGetAttributeGeneric.Target>
+                      <uix:TargetAnchorable CVScreenId="297a4ef8-ceec-4aa8-82a5-8b7f99cd7f9d" ContentHash="il--QRpfdUSa8598E-E19A" DesignTimeRectangle="16, 92, 514, 19" DesignTimeScaleFactor="1" ElementType="ListItem" FullSelectorArgument="&lt;wnd ctrlname='lvwLocks' /&gt;&lt;ctrl role='list item' /&gt;" Guid="8d9f853e-eeb5-4d52-8e98-78389442a16a" InformativeScreenshot="21bb032189556a8b54d7dbd74e26f14e.png" Reference="J-GH-OIaQEaHiNcjAacQKw/vw45jU-4iEujuszxgRuttg" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmView' isremoteapp='1' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive" />
+                    </uix:NGetAttributeGeneric.Target>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </uix:NGetAttributeGeneric>
+                  <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="382,175" sap2010:WorkflowViewState.IdRef="LogMessage_2" Message="[str1]" />
+                  <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'GREEN, KENNLEY'" sap:VirtualizedContainerService.HintSize="382,225" sap2010:WorkflowViewState.IdRef="NClick_3" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="58af4ca4-a769-4ad5-adb8-0672e7a49a1b" Version="V4">
+                    <uix:NClick.Target>
+                      <uix:TargetAnchorable CVScreenId="297a4ef8-ceec-4aa8-82a5-8b7f99cd7f9d" ContentHash="il--QRpfdUSa8598E-E19A" DesignTimeRectangle="16, 92, 514, 19" DesignTimeScaleFactor="1" ElementType="ListItem" FullSelectorArgument="&lt;wnd ctrlname='lvwLocks' /&gt;&lt;ctrl role='list item' /&gt;" Guid="8d9f853e-eeb5-4d52-8e98-78389442a16a" InformativeScreenshot="21bb032189556a8b54d7dbd74e26f14e.png" Reference="J-GH-OIaQEaHiNcjAacQKw/vw45jU-4iEujuszxgRuttg" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmView' isremoteapp='1' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive" />
+                    </uix:NClick.Target>
+                    <uix:NClick.VerifyOptions>
+                      <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                        <uix:VerifyExecutionOptions.Retry>
+                          <InArgument x:TypeArguments="x:Boolean" />
+                        </uix:VerifyExecutionOptions.Retry>
+                        <uix:VerifyExecutionOptions.Timeout>
+                          <InArgument x:TypeArguments="x:Double" />
+                        </uix:VerifyExecutionOptions.Timeout>
+                      </uix:VerifyExecutionOptions>
+                    </uix:NClick.VerifyOptions>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </uix:NClick>
+                  <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Unlock'" sap:VirtualizedContainerService.HintSize="382,57" sap2010:WorkflowViewState.IdRef="NClick_2" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="58af4ca4-a769-4ad5-adb8-0672e7a49a1b" Version="V4">
+                    <uix:NClick.Target>
+                      <uix:TargetAnchorable CVScreenId="269cf6fe-ddd9-4bfd-b5da-e7ebdfbad056" ContentHash="Q_BTtTmDl0mBG_4yDcoq1w" DesignTimeRectangle="359, 177, 93, 27" DesignTimeScaleFactor="1" ElementType="Button" FullSelectorArgument="&lt;wnd ctrlname='cmdUnLock' aaname='Unlock' /&gt;" Guid="c492167f-3182-468c-964d-6266c45d46dd" InformativeScreenshot="5fbc9d7cf5c4fa5172b6d5d7b2a603de.png" Reference="J-GH-OIaQEaHiNcjAacQKw/RFvsPflC8kuoGIdGfTnynw" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmView' isremoteapp='1' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive" />
+                    </uix:NClick.Target>
+                    <uix:NClick.VerifyOptions>
+                      <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                        <uix:VerifyExecutionOptions.Retry>
+                          <InArgument x:TypeArguments="x:Boolean" />
+                        </uix:VerifyExecutionOptions.Retry>
+                        <uix:VerifyExecutionOptions.Timeout>
+                          <InArgument x:TypeArguments="x:Double" />
+                        </uix:VerifyExecutionOptions.Timeout>
+                      </uix:VerifyExecutionOptions>
+                    </uix:NClick.VerifyOptions>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </uix:NClick>
+                  <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Exit'" sap:VirtualizedContainerService.HintSize="382,50" sap2010:WorkflowViewState.IdRef="NClick_4" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="58af4ca4-a769-4ad5-adb8-0672e7a49a1b" Version="V4">
+                    <uix:NClick.Target>
+                      <uix:TargetAnchorable CVScreenId="0b8fca16-b1c5-465e-ac41-1f00a68adb73" ContentHash="edz7MIkiG0CjxlWvMHlALw" DesignTimeRectangle="367, 220, 93, 27" DesignTimeScaleFactor="1" ElementType="Button" FullSelectorArgument="&lt;wnd ctrlname='tlpMain' /&gt;&lt;wnd ctrlname='cmdExit' aaname='Exit' /&gt;" Guid="8e42797f-54f6-4dac-80e8-4ada2918c740" InformativeScreenshot="0313095b80fced51b0d75c0c9a812c38.png" Reference="J-GH-OIaQEaHiNcjAacQKw/eXnagxoPJkCtrQ-wRYlSWA" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmView' isremoteapp='1' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive" />
+                    </uix:NClick.Target>
+                    <uix:NClick.VerifyOptions>
+                      <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                        <uix:VerifyExecutionOptions.Retry>
+                          <InArgument x:TypeArguments="x:Boolean" />
+                        </uix:VerifyExecutionOptions.Retry>
+                        <uix:VerifyExecutionOptions.Timeout>
+                          <InArgument x:TypeArguments="x:Double" />
+                        </uix:VerifyExecutionOptions.Timeout>
+                      </uix:VerifyExecutionOptions>
+                    </uix:NClick.VerifyOptions>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </uix:NClick>
+                </Sequence>
+              </ActivityAction>
+            </uix:NApplicationCard.Body>
+            <uix:NApplicationCard.TargetApp>
+              <uix:TargetApp Area="73, 66, 466, 273" ContentHash="vEFR8DJij0Gy-ceJIoErEw" FilePath="[str_glblPMofficeApplicationPath]" IconBase64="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" InformativeScreenshot="6dbca7f86ac3f7e6f615c2123078a051.png" Reference="J-GH-OIaQEaHiNcjAacQKw/Tfs9M6WaWUCicECnGQhpRw" Selector="&lt;wnd app='pmoffice.exe' ctrlname='frmView' isremoteapp='1' /&gt;" Version="V1" />
+            </uix:NApplicationCard.TargetApp>
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+          </uix:NApplicationCard>
+        </Sequence>
+      </ui:CommentOut.Body>
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+    </ui:CommentOut>
+    <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="450,57" sap2010:WorkflowViewState.IdRef="CommentOut_1">
+      <ui:CommentOut.Body>
+        <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="416,108" sap2010:WorkflowViewState.IdRef="Sequence_5">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Citrix Workspace" sap:VirtualizedContainerService.HintSize="382,48" sap2010:WorkflowViewState.IdRef="NApplicationCard_3" OpenMode="IfNotOpen" ScopeGuid="8683c377-3f61-40e6-b032-0ade10c72cc3" Version="V2">
+            <uix:NApplicationCard.Body>
+              <ActivityAction x:TypeArguments="x:Object">
+                <ActivityAction.Argument>
+                  <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                </ActivityAction.Argument>
+                <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="416,278" sap2010:WorkflowViewState.IdRef="Sequence_4">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click '_Yes, reset Citrix Work…'" sap:VirtualizedContainerService.HintSize="382,218" sap2010:WorkflowViewState.IdRef="NClick_5" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="8683c377-3f61-40e6-b032-0ade10c72cc3" Version="V4">
+                    <uix:NClick.Target>
+                      <uix:TargetAnchorable CVScreenId="74d5428d-40e4-4a2c-aa51-bfe975e7e109" ContentHash="g9tW3bBWbkq4MKh_1ybLKQ" DesignTimeRectangle="255, 216, 140, 16" DesignTimeScaleFactor="1" ElementType="Text" FullSelectorArgument="&lt;ctrl automationid='MessageBoxAcceptButton' /&gt;&lt;ctrl name='*Yes*reset*itrix*' role='text' /&gt;" Guid="ad36b76a-e515-43b4-a753-f845e2fa7fd7" InformativeScreenshot="047c7eafeea163d8ef4a0093ad89a46f.png" Reference="J-GH-OIaQEaHiNcjAacQKw/hufIE9vwq0KDyI95t4-w5Q" ScopeSelectorArgument="&lt;wnd aaname='Are you sure you want to reset Citrix Workspace? Resetting will *' app='cleanup.exe' cls='HwndWrapper*' title='Citrix Workspace' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive" />
+                    </uix:NClick.Target>
+                    <uix:NClick.VerifyOptions>
+                      <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                        <uix:VerifyExecutionOptions.Retry>
+                          <InArgument x:TypeArguments="x:Boolean" />
+                        </uix:VerifyExecutionOptions.Retry>
+                        <uix:VerifyExecutionOptions.Timeout>
+                          <InArgument x:TypeArguments="x:Double" />
+                        </uix:VerifyExecutionOptions.Timeout>
+                      </uix:VerifyExecutionOptions>
+                    </uix:NClick.VerifyOptions>
+                  </uix:NClick>
+                </Sequence>
+              </ActivityAction>
+            </uix:NApplicationCard.Body>
+            <uix:NApplicationCard.TargetApp>
+              <uix:TargetApp Area="470, 304, 500, 252" ContentHash="w-Ons3NAAUCZOrn4LknlTw" FilePath="C:\Program Files (x86)\Citrix\ICA Client\SelfServicePlugin\cleanup.exe" IconBase64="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" InformativeScreenshot="0c3cdf925ba341be80bdcd8501af2a90.png" Reference="J-GH-OIaQEaHiNcjAacQKw/0YP8qSb_rUiw2vw6bJygGA" Selector="&lt;wnd aaname='*Citrix*' app='cleanup.exe' cls='HwndWrapper*' title='Citrix Workspace' /&gt;" Title="Citrix Workspace" Version="V1" />
+            </uix:NApplicationCard.TargetApp>
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+          </uix:NApplicationCard>
+        </Sequence>
+      </ui:CommentOut.Body>
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+    </ui:CommentOut>
+    <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="450,57" sap2010:WorkflowViewState.IdRef="CommentOut_2">
+      <ui:CommentOut.Body>
+        <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="416,108" sap2010:WorkflowViewState.IdRef="Sequence_7">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <uix:NApplicationCard AttachMode="ByInstance" CloseMode="Always" DisplayName="PMoffice: Access Management" sap:VirtualizedContainerService.HintSize="382,48" sap2010:WorkflowViewState.IdRef="NApplicationCard_4" ScopeGuid="637d48bc-e4a6-41ff-a6a1-faae5a82c155" Version="V2">
+            <uix:NApplicationCard.Body>
+              <ActivityAction x:TypeArguments="x:Object">
+                <ActivityAction.Argument>
+                  <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                </ActivityAction.Argument>
+                <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="416,89" sap2010:WorkflowViewState.IdRef="Sequence_6">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                </Sequence>
+              </ActivityAction>
+            </uix:NApplicationCard.Body>
+            <uix:NApplicationCard.TargetApp>
+              <uix:TargetApp Area="0, 0, 1440, 860" FilePath="[str_glblPMofficeApplicationPath]" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAF6SURBVFhHxZQLboNAEEM5OkfjZi0ma9U4nmUXkGrpSWQ+9hBFWUb107Rt28G6ridYB1Bbey6GVmGOzjw6xIM1ZJTbh2i4GtLsSr4DH6jZ90WDu+Eq3wctJotLb4RTyafFncXhFM46Sf2KtBOP4LAOEohG1UxFNd9iP2JAGgR+QG9W6c1CLb7/9gCimZJmycjsEU7zNECqA2aofP/1AND9+nWZz3dxb3Ic4HBpaeAZ0s+s9cQ5kHLA7vfdRE3DUp29UdRf2X1y0w0A30qPSPgeSBlgn6+b6Lkx6lpLMFRxb7LPzx0w8i2g7yR/EH+ESjL3OmpJrxyAZQ/zOp6TUCfuSy7/hgH6fgQDtK59J/lCQ/+EwANSXfuOepHjACg1HZh4AKR17yvJ8wiHaJSGFMx4AOp3DoBa/Ec+kICRB0CszxzQYv8EIx9KVMZ4Hj0AarFn3TmiqjucKcOp2SNSr+IynBo9YobhcOrNI6bDVU8OeRTsGj2EamsXWpZfgLYUisCf9T8AAAAASUVORK5CYII=" InformativeScreenshot="8700f093b900e63c135d1e7e39a6c28c.png" Selector="&lt;wnd app='pmoffice.exe' ctrlname='frmMain' isremoteapp='1' idx='2' /&gt;" Version="V1" />
+            </uix:NApplicationCard.TargetApp>
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+          </uix:NApplicationCard>
+        </Sequence>
+      </ui:CommentOut.Body>
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+    </ui:CommentOut>
+    <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="450,57" sap2010:WorkflowViewState.IdRef="CommentOut_3">
+      <ui:CommentOut.Body>
+        <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="416,108" sap2010:WorkflowViewState.IdRef="Sequence_9">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <uix:NApplicationCard AttachMode="ByInstance" CloseMode="Always" DisplayName="IE RevElate" sap:VirtualizedContainerService.HintSize="382,48" sap2010:WorkflowViewState.IdRef="NApplicationCard_5" ScopeGuid="b5978eff-03d8-4beb-a57f-7c49881ccb06" Version="V2">
+            <uix:NApplicationCard.Body>
+              <ActivityAction x:TypeArguments="x:Object">
+                <ActivityAction.Argument>
+                  <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                </ActivityAction.Argument>
+                <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="416,91" sap2010:WorkflowViewState.IdRef="Sequence_8">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                </Sequence>
+              </ActivityAction>
+            </uix:NApplicationCard.Body>
+            <uix:NApplicationCard.TargetApp>
+              <uix:TargetApp Area="212, 93, 1032, 747" BrowserType="IE" FilePath="[Nothing]" IconBase64="iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAEhSURBVDhPlZDBSoRgFIV9pF6gR+gVatNmNkHLnE1EuIuECILyDXQhIjimKJEb30EmCnsDhUad21zvcZqpkfn74IL853yXixqTpintmyRJ2qqqLnrhN1zYR57nFIZh915+TKD9sNqO2jhZllFd17zkqyiKE6hCHMeojbMSKQiCfvgbqhBFEWpEV48Bnd+HdHob0/HN9uLPsqS3+fzvAn4YWC679YzBV0AV+GHg+img6cOMzu6e+wuOjJQOL1/oYPqKxo4Fvu8jIuq6dj2b12xexH2ogud5iNQu4D5UwXVdRGpwH6rgOA4itQu4D1WwbRsRUbNYUNPItG2z9T8GuA9VsCwLkdoF3IcqmKaJSA3uQxUMw0CkBvehCrqu039HTE37BhzbyIyO/xSmAAAAAElFTkSuQmCC" InformativeScreenshot="9f32a6502983bf05e26b6ab8f87ed46f.png" Selector="&lt;html app='revenuecycle.exe' isremoteapp='1' idx='2' /&gt;" Title="RevElate" Version="V1" />
+            </uix:NApplicationCard.TargetApp>
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+          </uix:NApplicationCard>
+        </Sequence>
+      </ui:CommentOut.Body>
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+    </ui:CommentOut>
+    <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="450,57" sap2010:WorkflowViewState.IdRef="CommentOut_6">
+      <ui:CommentOut.Body>
+        <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="416,108" sap2010:WorkflowViewState.IdRef="Sequence_13">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <ui:ForEach x:TypeArguments="x:Object" CurrentIndex="{x:Null}" DisplayName="For Each" sap:VirtualizedContainerService.HintSize="382,48" sap2010:WorkflowViewState.IdRef="ForEach`1_1">
+            <ui:ForEach.Body>
+              <ActivityAction x:TypeArguments="x:Object">
+                <ActivityAction.Argument>
+                  <DelegateInArgument x:TypeArguments="x:Object" Name="currentItem" />
+                </ActivityAction.Argument>
+                <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="416,89" sap2010:WorkflowViewState.IdRef="Sequence_12">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                </Sequence>
+              </ActivityAction>
+            </ui:ForEach.Body>
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+          </ui:ForEach>
+        </Sequence>
+      </ui:CommentOut.Body>
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+    </ui:CommentOut>
+    <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="450,57" sap2010:WorkflowViewState.IdRef="CommentOut_7">
+      <ui:CommentOut.Body>
+        <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="416,173" sap2010:WorkflowViewState.IdRef="Sequence_17">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <WriteLine DisplayName="Write Line" sap:VirtualizedContainerService.HintSize="382,113" sap2010:WorkflowViewState.IdRef="WriteLine_1" Text="[Timer1.Elapsed.ToString(&quot;HHmmss&quot;)]" />
+        </Sequence>
+      </ui:CommentOut.Body>
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+    </ui:CommentOut>
+    <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="450,57" sap2010:WorkflowViewState.IdRef="CommentOut_8">
+      <ui:CommentOut.Body>
+        <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="484,1469" sap2010:WorkflowViewState.IdRef="Sequence_18">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <ui:StartTimer DisplayName="Private: Start Timer" sap:VirtualizedContainerService.HintSize="450,113" sap2010:WorkflowViewState.IdRef="StartTimer_1" Timer="[Timer1]" />
+          <WriteLine DisplayName="Write Line" sap:VirtualizedContainerService.HintSize="450,57" sap2010:WorkflowViewState.IdRef="WriteLine_2" Text="[Timer1.Elapsed.ToString(&quot;hh\H\o\u\r\smm\M\i\n\u\t\e\sss\S\e\c\o\n\d\s&quot;)]">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+          </WriteLine>
+          <Sequence DisplayName="Sequence" sap:VirtualizedContainerService.HintSize="450,57" sap2010:WorkflowViewState.IdRef="Sequence_14">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <Delay DisplayName=" Delay 3 seconds" Duration="00:00:03" sap:VirtualizedContainerService.HintSize="416,113" sap2010:WorkflowViewState.IdRef="Delay_1" />
+          </Sequence>
+          <WriteLine DisplayName="Write Line" sap:VirtualizedContainerService.HintSize="450,123" sap2010:WorkflowViewState.IdRef="WriteLine_3" Text="[Timer1.Elapsed.ToString(&quot;hh\H\o\u\r\smm\M\i\n\u\t\e\sss\S\e\c\o\n\d\s&quot;)]" />
+          <ui:StopTimer DisplayName="Stop Timer" sap:VirtualizedContainerService.HintSize="450,113" sap2010:WorkflowViewState.IdRef="StopTimer_1" Timer="[Timer1]" />
+          <WriteLine DisplayName="Write Line" sap:VirtualizedContainerService.HintSize="450,123" sap2010:WorkflowViewState.IdRef="WriteLine_4" Text="[Timer1.Elapsed.ToString(&quot;hh\H\o\u\r\smm\M\i\n\u\t\e\sss\S\e\c\o\n\d\s&quot;)]" />
+          <Sequence DisplayName="Sequence" sap:VirtualizedContainerService.HintSize="450,57" sap2010:WorkflowViewState.IdRef="Sequence_15">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <Delay DisplayName=" Delay 5 seconds" Duration="00:00:05" sap:VirtualizedContainerService.HintSize="416,114" sap2010:WorkflowViewState.IdRef="Delay_2" />
+          </Sequence>
+          <WriteLine DisplayName="Write Line" sap:VirtualizedContainerService.HintSize="450,123" sap2010:WorkflowViewState.IdRef="WriteLine_5" Text="[Timer1.Elapsed.ToString(&quot;hh\H\o\u\r\smm\M\i\n\u\t\e\sss\S\e\c\o\n\d\s&quot;)]" />
+          <ui:ResumeTimer DisplayName="Resume Timer" sap:VirtualizedContainerService.HintSize="450,113" sap2010:WorkflowViewState.IdRef="ResumeTimer_1" Timer="[Timer1]" />
+          <WriteLine DisplayName="Write Line" sap:VirtualizedContainerService.HintSize="450,123" sap2010:WorkflowViewState.IdRef="WriteLine_6" Text="[Timer1.Elapsed.ToString(&quot;hh\H\o\u\r\smm\M\i\n\u\t\e\sss\S\e\c\o\n\d\s&quot;)]" />
+          <Sequence DisplayName="Sequence" sap:VirtualizedContainerService.HintSize="450,57" sap2010:WorkflowViewState.IdRef="Sequence_16">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <Delay DisplayName=" Delay 5 seconds" Duration="00:00:05" sap:VirtualizedContainerService.HintSize="416,114" sap2010:WorkflowViewState.IdRef="Delay_3" />
+          </Sequence>
+          <WriteLine DisplayName="Write Line" sap:VirtualizedContainerService.HintSize="450,123" sap2010:WorkflowViewState.IdRef="WriteLine_7" Text="[Timer1.Elapsed.ToString(&quot;hh\H\o\u\r\smm\M\i\n\u\t\e\sss\S\e\c\o\n\d\s&quot;)]" />
+          <ui:StopTimer DisplayName="Stop Timer" sap:VirtualizedContainerService.HintSize="450,113" sap2010:WorkflowViewState.IdRef="StopTimer_2" Timer="[Timer1]" />
+          <WriteLine DisplayName="Write Line" sap:VirtualizedContainerService.HintSize="450,114" sap2010:WorkflowViewState.IdRef="WriteLine_8" Text="[Timer1.Elapsed.ToString(&quot;hh\H\o\u\r\smm\M\i\n\u\t\e\sss\S\e\c\o\n\d\s&quot;)]" />
+        </Sequence>
+      </ui:CommentOut.Body>
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+    </ui:CommentOut>
+    <Assign sap:VirtualizedContainerService.HintSize="450,114" sap2010:WorkflowViewState.IdRef="Assign_1">
+      <Assign.To>
+        <OutArgument x:TypeArguments="scg:Dictionary(x:String, ui:Timer)">[dict_Timer]</OutArgument>
+      </Assign.To>
+      <Assign.Value>
+        <InArgument x:TypeArguments="scg:Dictionary(x:String, ui:Timer)">[New Dictionary(of String, UiPath.Core.Timer)]</InArgument>
+      </Assign.Value>
+    </Assign>
+    <ui:StartTimer DisplayName="Start Timer" sap:VirtualizedContainerService.HintSize="450,112" sap2010:WorkflowViewState.IdRef="StartTimer_5" Timer="[dict_Timer(list_1(0))]" />
+    <Sequence DisplayName="Sequence" sap:VirtualizedContainerService.HintSize="450,57" sap2010:WorkflowViewState.IdRef="Sequence_26">
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+      <Delay DisplayName=" Delay 3 seconds" Duration="00:00:03" sap:VirtualizedContainerService.HintSize="416,113" sap2010:WorkflowViewState.IdRef="Delay_7" />
+    </Sequence>
+    <ui:StopTimer DisplayName="Stop Timer" sap:VirtualizedContainerService.HintSize="450,112" sap2010:WorkflowViewState.IdRef="StopTimer_5" Timer="[dict_Timer(list_1(0))]">
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+    </ui:StopTimer>
+    <ui:StartTimer DisplayName="Start Timer" sap:VirtualizedContainerService.HintSize="450,112" sap2010:WorkflowViewState.IdRef="StartTimer_6" Timer="[dict_Timer(list_1(1))]" />
+    <Sequence DisplayName="Sequence" sap:VirtualizedContainerService.HintSize="450,57" sap2010:WorkflowViewState.IdRef="Sequence_27">
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+      <Delay DisplayName=" Delay 3 seconds" Duration="00:00:03" sap:VirtualizedContainerService.HintSize="416,113" sap2010:WorkflowViewState.IdRef="Delay_8" />
+    </Sequence>
+    <ui:StopTimer DisplayName="Stop Timer" sap:VirtualizedContainerService.HintSize="450,112" sap2010:WorkflowViewState.IdRef="StopTimer_9" Timer="[dict_Timer(list_1(1))]">
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+    </ui:StopTimer>
+    <ui:ResumeTimer DisplayName="Resume Timer" sap:VirtualizedContainerService.HintSize="450,112" sap2010:WorkflowViewState.IdRef="ResumeTimer_3" Timer="[dict_Timer(&quot;1&quot;)]" />
+    <Sequence DisplayName="Sequence" sap:VirtualizedContainerService.HintSize="450,57" sap2010:WorkflowViewState.IdRef="Sequence_28">
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+      <Delay DisplayName=" Delay 3 seconds" Duration="00:00:03" sap:VirtualizedContainerService.HintSize="416,114" sap2010:WorkflowViewState.IdRef="Delay_9" />
+    </Sequence>
+    <ui:StopTimer DisplayName="Stop Timer" sap:VirtualizedContainerService.HintSize="450,112" sap2010:WorkflowViewState.IdRef="StopTimer_7" Timer="[dict_Timer(&quot;1&quot;)]">
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+    </ui:StopTimer>
+    <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="450,57" sap2010:WorkflowViewState.IdRef="CommentOut_13">
+      <ui:CommentOut.Body>
+        <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="416,163" sap2010:WorkflowViewState.IdRef="Sequence_31">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <ui:StopTimer DisplayName="Stop Timer" sap:VirtualizedContainerService.HintSize="382,103" sap2010:WorkflowViewState.IdRef="StopTimer_6" Timer="[dict_Timer(&quot;2&quot;)]" />
+        </Sequence>
+      </ui:CommentOut.Body>
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+    </ui:CommentOut>
+    <WriteLine DisplayName="Write Line" sap:VirtualizedContainerService.HintSize="450,113" sap2010:WorkflowViewState.IdRef="WriteLine_12" Text="Here" />
+  </Sequence>
+</Activity>

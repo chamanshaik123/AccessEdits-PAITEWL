@@ -1,0 +1,16 @@
+﻿{
+  "Name": "IE RevElate Add New Organziation",
+  "Type": "Screen",
+  "Id": "0HOLKfio2UeNZxtU89Mihw",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/0HOLKfio2UeNZxtU89Mihw",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/kxsjbC1RGEu4c5cQfzK8Pw",
+  "Created": "2025-07-03T03:29:23.6902575Z",
+  "Updated": "2025-07-03T04:30:39.7694848Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,16 @@
+﻿{
+  "Name": "IE RevElate_LastPopUpEmploymentChange",
+  "Type": "Screen",
+  "Id": "FE9NqC7YSU62WnYXxi6kUQ",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/FE9NqC7YSU62WnYXxi6kUQ",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/8LlFqT1YFEif0b1K4aAjfg",
+  "Created": "2025-07-08T12:29:51.7315439Z",
+  "Updated": "2025-07-08T12:30:07.6414594Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

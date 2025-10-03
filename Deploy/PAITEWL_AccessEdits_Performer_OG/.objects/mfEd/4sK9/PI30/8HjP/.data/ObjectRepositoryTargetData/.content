@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="4vWOG1ydXkGdyvYR93N2yQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="28, 431, 200, 23" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;wnd cls='WindowsForms10.SysTabControl*' /&gt;&lt;wnd aaname='Insurance Primary' cls='WindowsForms10.Window.*' title='                                  ' /&gt;&lt;wnd cls='WindowsForms10.Window.*' /&gt;&lt;wnd cls='WindowsForms10.EDIT.*' /&gt;" Guid="6ba796f2-7b7c-4461-9377-e8e3a056aa20" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmConversation' isremoteapp='1' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="27, 414, 198, 18" ElementType="Text" FullSelectorArgument="&lt;wnd aaname='Insurance Primary' /&gt;&lt;wnd aaname='Health Plan Financial Class:' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='Insurance Primary' /&gt;&lt;wnd aaname='Health Plan Financial Class:' check:text='Health Plan Financial Class:' /&gt;" Guid="7bd95bcf-d968-4c61-ae9c-d7a7db38261f" ImageBase64="" SearchSteps="Selector, FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="ee4063e1e14907f2200ed1e31f16514d.png" xmlns="">0w1amDdf2w0ClbxoIiG2pfA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

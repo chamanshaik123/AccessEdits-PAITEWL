@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Patient Accounting",
+  "Type": "App",
+  "Id": "fWjUO_8k4UmkYT5yqVvQpw",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/fWjUO_8k4UmkYT5yqVvQpw",
+  "Created": "2025-07-18T22:00:06.1995918Z",
+  "Updated": "2025-07-18T22:00:06.1995918Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

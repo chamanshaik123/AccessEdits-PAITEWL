@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="GVoKVpIQukmVeTQkAj0uCg" Reference="J-GH-OIaQEaHiNcjAacQKw/OEXsvjrzpE6cnXXNiyEaWw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="fc07cbc9-2767-4f06-8765-9142a312f5e3" CvElementArea="206, 79, 91, 22" CvTextArea="211, 84, 80, 14" CvTextArgument="By Plan Name" CvType="Button" DesignTimeRectangle="206, 79, 90, 20" DesignTimeScaleFactor="1" ElementType="TabPage" FullSelectorArgument="&lt;ctrl name='                           ' role='page tab' /&gt;" Guid="4166b2ef-3a80-4805-a7f2-39dcb1a4a4f2" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmHealthPlanSearch' isremoteapp='1' /&gt;" SearchSteps="Selector, CV" Version="V4" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="746efc7a3facd5ca5045eb582df1564a.png" xmlns="">0-Y6o-JnwVUCd60pn6IgRvA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

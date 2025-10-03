@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="pJog2Md5_06CNuHr-qbQyg" Reference="J-GH-OIaQEaHiNcjAacQKw/nhdrBQxyq0SH3xJECOoaKw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="14, 339, 1395, 451" DesignTimeScaleFactor="1" FullSelectorArgument="&lt;wnd aaname='Insurance Primary' /&gt;&lt;ctrl name='Name Viewer:' role='client' /&gt;" Guid="04542bf6-0c58-4c47-b104-532ed3b2ab61" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmConversation' isremoteapp='1' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="f6a1678e7bb69f81463932c70e23aea1.png" xmlns="">01Vw3FsVl6U2N4SntPuqPFw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

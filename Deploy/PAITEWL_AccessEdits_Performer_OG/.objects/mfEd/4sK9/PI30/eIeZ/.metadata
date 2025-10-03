@@ -1,0 +1,17 @@
+﻿{
+  "Name": "page tab Guarantor Information",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "eIeZh4loWECvhHS7DICI3g",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/eIeZh4loWECvhHS7DICI3g",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/PI30576V7kS7j8N3xTHcAw",
+  "Created": "2025-07-12T11:51:24.3754802Z",
+  "Updated": "2025-07-12T11:51:45.1299009Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

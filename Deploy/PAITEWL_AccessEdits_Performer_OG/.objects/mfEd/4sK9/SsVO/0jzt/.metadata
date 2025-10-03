@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Search Button Facility Search",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "0jztAbMiQkS18tGrkrCsvA",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/0jztAbMiQkS18tGrkrCsvA",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/SsVOdY0UM0y47p9aKEwSpQ",
+  "Created": "2025-06-02T19:59:56.7086006Z",
+  "Updated": "2025-07-23T04:45:29.6202301Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

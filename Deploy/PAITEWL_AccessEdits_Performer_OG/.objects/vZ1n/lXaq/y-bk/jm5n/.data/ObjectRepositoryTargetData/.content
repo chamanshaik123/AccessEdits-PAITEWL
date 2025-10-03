@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="CPkTR_XE10iewd-Xo2QrPQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="34f24eb8-0ebc-4d73-8ae4-dea3c50891d7" CvElementArea="227, 359, 93, 27" CvTextArea="252, 367, 40, 12" CvTextArgument="Cancel" CvType="Button" DesignTimeRectangle="227, 359, 93, 27" DesignTimeScaleFactor="1" ElementType="Button" FullSelectorArgument="&lt;wnd ctrlname='cmdCancel' /&gt;" FuzzySelectorArgument="&lt;wnd ctrlname='cmdCancel' check:text='&amp;amp;Cancel' /&gt;" Guid="12384368-eb39-4aa5-8226-6ca9b1ef9ec2" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmFlexForm' isremoteapp='1' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="1ce311a55222ab18e1ca7f621e7832c3.png" xmlns="">0yVABMBjJokmLYC6fsqvSrQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

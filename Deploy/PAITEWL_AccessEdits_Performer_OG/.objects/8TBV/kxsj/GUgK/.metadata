@@ -1,0 +1,16 @@
+﻿{
+  "Name": "IE Cerner Soarian Manage Employment",
+  "Type": "Screen",
+  "Id": "GUgKhyQgBEyqA1n973Jx_A",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/GUgKhyQgBEyqA1n973Jx_A",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/kxsjbC1RGEu4c5cQfzK8Pw",
+  "Created": "2025-06-26T08:28:22.9074534Z",
+  "Updated": "2025-07-08T21:06:48.5440814Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

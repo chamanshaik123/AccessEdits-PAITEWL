@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="97AkrvfcGU6HPQG28ztaEw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="ed527bd6-97d1-4df9-8d52-d325a906928d" CvElementArea="14, 368, 93, 27" CvTextArea="39, 376, 40, 12" CvTextArgument="Search" CvType="Button" DesignTimeRectangle="14, 368, 93, 27" DesignTimeScaleFactor="1" ElementType="Button" FullSelectorArgument="&lt;wnd ctrlname='cmdSearch' /&gt;" FuzzySelectorArgument="&lt;wnd ctrlname='cmdSearch' check:text='&amp;amp;Search' /&gt;" Guid="d6400c31-6f64-4276-be05-6b0d8c9c9ec3" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmMain' isremoteapp='1' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="ed527bd6-97d1-4df9-8d52-d325a906928d" CvElementArea="112, 368, 93, 27" CvTextArea="141, 376, 34, 12" CvTextArgument="Reset" CvType="Button" DesignTimeRectangle="112, 368, 93, 27" ElementType="Button" FullSelectorArgument="&lt;wnd ctrlname='cmdReset' /&gt;" FuzzySelectorArgument="&lt;wnd ctrlname='cmdReset' check:text='&amp;amp;Reset' /&gt;" Guid="04a0db1f-182c-41a1-83db-3d79819869f5" SearchSteps="Selector, FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="f00d067a16c2eaf50f530db01a8044fa.png" xmlns="">0C0CwCU9yk0q4Z5hWbePPMA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

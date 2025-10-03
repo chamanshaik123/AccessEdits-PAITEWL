@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="ryBpSrYWH0-4K7TbL-WcPw" Reference="J-GH-OIaQEaHiNcjAacQKw/mCENbhRv3ki8UwfeLiV9EA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="395, 423, 12, 12" DesignTimeScaleFactor="1" ElementType="Icon" FullSelectorArgument="&lt;webctrl parentid='gwt-uid-*' tag='IMG' rowName='Select ' colName='Select ' /&gt;" FuzzySelectorArgument="&lt;webctrl parentid='gwt-uid-762' tag='IMG' rowName='Select ' colName='Select ' type='' class='' aaname='' /&gt;" Guid="02b7da66-153a-4e56-bdd4-977900c8b69f" ScopeSelectorArgument="&lt;html app='revenuecycle.exe' htmlwindowname='saml' isremoteapp='1' title='Cerner Soarian*' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="864822cc2cb0fed6b95053840c547796.png" xmlns="">0epQvPDfX_0iAwFrc6DLIDg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

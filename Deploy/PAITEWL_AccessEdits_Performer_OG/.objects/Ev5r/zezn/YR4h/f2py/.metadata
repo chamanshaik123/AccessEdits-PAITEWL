@@ -1,0 +1,14 @@
+﻿{
+  "Name": "WARNING This alias is …",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "f2pyztQOOkCLrXWAxcfQ1Q",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/f2pyztQOOkCLrXWAxcfQ1Q",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/YR4hssmiCEed4CoLfjtnMw",
+  "Created": "2025-07-12T21:28:05.9097489Z",
+  "Updated": "2025-07-12T21:28:05.9097489Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

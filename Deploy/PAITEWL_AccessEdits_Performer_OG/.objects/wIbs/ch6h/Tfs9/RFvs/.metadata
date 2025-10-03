@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Unlock",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "RFvsPflC8kuoGIdGfTnynw",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/RFvsPflC8kuoGIdGfTnynw",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/Tfs9M6WaWUCicECnGQhpRw",
+  "Created": "2025-08-11T20:11:12.2386104Z",
+  "Updated": "2025-08-11T20:11:12.2386104Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

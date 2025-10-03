@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Exact Match",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "-bXUoOB6XEe2_gcv0ZdCew",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/-bXUoOB6XEe2_gcv0ZdCew",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/k5QsGJ7ivEm4k2XHiyQELg",
+  "Created": "2025-08-01T16:37:15.6498835Z",
+  "Updated": "2025-08-01T16:37:15.6498835Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

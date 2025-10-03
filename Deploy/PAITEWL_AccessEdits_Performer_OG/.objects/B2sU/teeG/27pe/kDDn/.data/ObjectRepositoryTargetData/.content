@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="0_Oeoem6kkqS1UhWNB-BVw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="5d532dcb-650d-435f-a772-7c68faadf195" CvTextArea="34, 7, 109, 15" CvTextArgument="Registration Services" CvType="Text" DesignTimeRectangle="3, 3, 186, 22" DesignTimeScaleFactor="1" FullSelectorArgument="&lt;ctrl name='Open Perspective' role='popup menu' /&gt;&lt;ctrl name='*egistration*ervice*' role='menu item' /&gt;" FuzzySelectorArgument="&lt;ctrl name='Open Perspective' role='popup menu' /&gt;&lt;ctrl name='*egistration*ervice*' role='menu item' check:text='Registration Services' /&gt;" Guid="1c98d4d4-28d4-4b14-af79-334d239932df" ScopeSelectorArgument="&lt;wnd app='javaw.exe' cls='#32768' isremoteapp='1' idx='*' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="a34b05fb13f12d033590bfe592e25fd2.png" xmlns="">0pYOvaiJtbUK9ApR9z56jCQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="bk0aOGTK4Eqy_j2577aTCg" Reference="J-GH-OIaQEaHiNcjAacQKw/8TX7sCpkHEmN6tH7qQ9jxw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="94acd922-ff2a-4369-ad02-11a703b4ceb6" DesignTimeRectangle="29, 519, 1378, 19" DesignTimeScaleFactor="1" ElementType="ListItem" FullSelectorArgument="[string.Format(&quot;&lt;wnd aaname='Insurance Summary' /&gt;&lt;wnd ctrlname='ctlListView' /&gt;&lt;ctrl name='1' role='list item' idx='{0}' /&gt;&quot;, currentNumber)]" Guid="b69fb680-28cf-4bcf-928f-079bbd39dad6" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmConversation' isremoteapp='1' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="d2296d5e103c0d04bb5c41e9e51ac5ec.png" xmlns="">04tleQz48DkmP_RglDJnAqA</imageRef>
+    </TargetAnchorable>
+    <scg:List x:TypeArguments="ObjectRepositoryVariableData" x:Key="Variables" Capacity="1">
+      <ObjectRepositoryVariableData IsString="False" Name="currentNumber">
+        <ObjectRepositoryVariableData.DefaultValue>
+          <x:Int32>0</x:Int32>
+        </ObjectRepositoryVariableData.DefaultValue>
+      </ObjectRepositoryVariableData>
+    </scg:List>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

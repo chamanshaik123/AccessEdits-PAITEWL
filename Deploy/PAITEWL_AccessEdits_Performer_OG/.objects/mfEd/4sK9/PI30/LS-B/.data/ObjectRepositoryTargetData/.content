@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="8yL0G8v8HkKMEYjK_pyXXg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="16dfda5d-723b-4233-ab15-5fd814b9ad1f" CvElementArea="729, 574, 92, 26" CvTextArea="755, 582, 39, 12" CvTextArgument="Cancel" CvType="Button" DesignTimeRectangle="729, 574, 93, 27" DesignTimeScaleFactor="1" ElementType="Button" FullSelectorArgument="&lt;wnd ctrlname='cmdCancel' aaname='Cancel' /&gt;" FuzzySelectorArgument="&lt;wnd ctrlname='cmdCancel' aaname='Cancel' check:text='Cancel' /&gt;" Guid="b56e8684-d90a-446b-b60c-62e95f91535f" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmHealthPlanSearch' isremoteapp='1' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="7cc24291a565354bc20ab6c275f5a8af.png" xmlns="">0X7PMyK7NhUivXca5VML_Og</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

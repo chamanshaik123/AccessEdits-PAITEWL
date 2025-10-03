@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Extract Table Data Patient Headers",
+  "Type": "Element",
+  "TaxonomyType": "Table",
+  "Id": "LQQPLrbuM0SAz20r_xGIqA",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/LQQPLrbuM0SAz20r_xGIqA",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/F2XSecHMqkqjCzdplJdEhQ",
+  "Created": "2025-06-25T10:45:36.9383053Z",
+  "Updated": "2025-06-25T10:45:36.9383053Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="PRA43qwczEeGAIC29zgcTQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="443206df-81f8-493e-a2a0-fe205c5fc079" CvElementArea="27, 578, 202, 25" CvType="InputBox" DesignTimeRectangle="28, 579, 200, 23" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;wnd aaname='Insurance Primary' /&gt;&lt;wnd ctrlname='cstlpMain' /&gt;&lt;wnd ctrlname='txtTextBox' /&gt;" Guid="5bd85132-488e-46e5-b414-b6161ebf72b6" ImageBase64="" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmConversation' isremoteapp='1' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="443206df-81f8-493e-a2a0-fe205c5fc079" CvTextArea="29, 565, 133, 12" CvTextArgument="Business Phone Number:" CvType="Text" DesignTimeRectangle="27, 564, 198, 18" ElementType="Text" FullSelectorArgument="&lt;wnd aaname='Insurance Primary' /&gt;&lt;wnd aaname='Business Phone Number:' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='Insurance Primary' /&gt;&lt;wnd aaname='Business Phone Number:' check:text='Business Phone Number:' /&gt;" Guid="2f05f8ee-30e0-4143-af4d-409d29646d23" SearchSteps="Selector, FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="6252f09a0533c08ce053247f113a87ed.png" xmlns="">0QrMHU1VTcU-gUiQatP5ktQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="7-LJlk9630a-cqYdg0odeA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="8f686de9-e400-4db8-986b-3d4f10f838ef" CvTextArea="359, 813, 93, 14" CvTextArgument="Pt Demographics" CvType="Text" DesignTimeRectangle="351, 813, 110, 14" DesignTimeScaleFactor="1" ElementType="Text" FullSelectorArgument="&lt;webctrl tag='SPAN' aaname='Pt*Demographics' class='pageOptions*' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='SPAN' aaname='Pt Demographics' class='pageOptions*' type='' check:text='Pt Demographics' /&gt;" Guid="d3280279-b37f-458e-a0df-02416364f78b" ScopeSelectorArgument="&lt;html app='revenuecycle.exe' htmlwindowname='saml' isremoteapp='1' title='Cerner Soarian*' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="8f686de9-e400-4db8-986b-3d4f10f838ef" CvTextArea="359, 813, 93, 14" CvTextArgument="Pt Demographics" CvType="Text" DesignTimeRectangle="351, 805, 110, 27" ElementType="Button" FuzzySelectorArgument="&lt;webctrl type='button' class='pageOptions2Graphic' tag='BUTTON' aaname='Pt Demographics' check:text='Pt Demographics' /&gt;" Guid="ef45db84-8c22-43e0-b877-3410cb59e886" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="62ea2ba60099a77e281105b44faab610.png" xmlns="">0nUhv8CH7WEuI3DjqmoDG7w</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

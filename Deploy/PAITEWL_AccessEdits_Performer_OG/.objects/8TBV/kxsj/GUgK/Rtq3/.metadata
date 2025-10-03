@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Pt Demographics",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "Rtq3qgL-bEyWnRLqqru2SA",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/Rtq3qgL-bEyWnRLqqru2SA",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/GUgKhyQgBEyqA1n973Jx_A",
+  "Created": "2025-06-26T08:31:14.4150357Z",
+  "Updated": "2025-06-26T08:31:14.4150357Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

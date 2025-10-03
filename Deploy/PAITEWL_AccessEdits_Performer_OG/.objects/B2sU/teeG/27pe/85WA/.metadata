@@ -1,0 +1,13 @@
+﻿{
+  "Name": "aDate Rangea",
+  "Type": "Element",
+  "Id": "85WA2527_Eq5zQGiv-3iTQ",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/85WA2527_Eq5zQGiv-3iTQ",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/27peo9Y1H0ysTD0cy3b1ZA",
+  "Created": "2025-06-10T12:19:26.4761334Z",
+  "Updated": "2025-06-10T12:19:26.4761334Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

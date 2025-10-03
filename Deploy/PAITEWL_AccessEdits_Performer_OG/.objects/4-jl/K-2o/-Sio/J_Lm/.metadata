@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Close_RecieverPopUp",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "J_LmOHupqUyvPZJYICdxXg",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/J_LmOHupqUyvPZJYICdxXg",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/-SioVFPW2k-WD35YVqqrsg",
+  "Created": "2025-07-20T06:19:02.8035079Z",
+  "Updated": "2025-07-20T06:19:31.0588224Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

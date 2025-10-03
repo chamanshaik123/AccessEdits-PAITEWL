@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Subscriber First Relationship",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "cr8KyS85V0CKMDS5IjGe3g",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/cr8KyS85V0CKMDS5IjGe3g",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/WzBxhmMCx0uXnbaXAlslQw",
+  "Created": "2025-07-01T08:55:14.594518Z",
+  "Updated": "2025-07-01T11:23:59.8599944Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

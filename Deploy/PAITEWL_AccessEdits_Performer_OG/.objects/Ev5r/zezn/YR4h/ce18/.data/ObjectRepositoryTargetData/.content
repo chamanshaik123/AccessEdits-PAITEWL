@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="IZFyKrZz2EKXhz-CbJp6xw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="68dabe34-cc88-487e-b86c-727041deb445" CvElementArea="282, 119, 75, 22" CvTextArea="311, 125, 17, 11" CvTextArgument="OK" CvType="Button" DesignTimeRectangle="282, 119, 75, 23" DesignTimeScaleFactor="1" ElementType="Button" FullSelectorArgument="&lt;wnd aaname='OK' cls='Button' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='OK' cls='Button' check:text='OK' /&gt;" Guid="af561625-2606-4af3-a6dc-1bce77ca040b" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' cls='#32770' isremoteapp='1' title='Duplicate Alias' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="f241272aa87e5c2c717f5bd5e3bc0c2e.png" xmlns="">0zzCa3n8uTUW8mULc40IeZg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

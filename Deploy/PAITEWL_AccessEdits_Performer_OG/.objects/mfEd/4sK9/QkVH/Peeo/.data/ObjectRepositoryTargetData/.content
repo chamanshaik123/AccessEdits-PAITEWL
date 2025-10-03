@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="dJ_SFhgGiU2b69GeVSisWw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="b8f8bf27-4533-4135-860c-6d033fc3ecb5" CvElementArea="325, 311, 113, 25" CvTextArea="332, 316, 99, 14" CvTextArgument="Insurance Tertiary" CvType="Button" DesignTimeRectangle="327, 313, 111, 20" DesignTimeScaleFactor="1" ElementType="TabPage" FullSelectorArgument="&lt;ctrl name='Preferred Location:' role='page tab list' /&gt;&lt;ctrl name='                                 ' role='page tab' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='Preferred Location:' cls='WindowsForms10.SysTabControl*' /&gt;&lt;ctrl name='Preferred Location:' role='page tab list' /&gt;&lt;ctrl name='                                 ' role='page tab' automationid='' /&gt;" Guid="bbb1a1d8-42b0-4168-b10f-48f75f9efc27" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmConversation' isremoteapp='1' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="7d1b4365cbfb5418569fd35cd9cc420a.png" xmlns="">049Q0JpZIqEOfFX1l8rZ9jA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="RnNZ72jIWU6zcP0CqC-pAw" Reference="J-GH-OIaQEaHiNcjAacQKw/HsIrcQaYUEOzkjlN7SFHMA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="6a0635e3-53ee-4e31-bbd8-ef28986fb3ba" CvElementArea="246, 326, 15, 15" CvType="RadioButton" DesignTimeRectangle="248, 327, 12, 12" DesignTimeScaleFactor="1" ElementType="RadioButton" FullSelectorArgument="&lt;webctrl id='gwt-uid-8' tag='INPUT' type='radio' /&gt;" FuzzySelectorArgument="&lt;webctrl id='gwt-uid-8' tag='INPUT' type='radio' class='' aaname='' /&gt;" Guid="aed47f4d-6a16-4daa-b944-1d8bb112a740" ScopeSelectorArgument="&lt;html app='revenuecycle.exe' isremoteapp='1' title='RevElate' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="e0b09a95-a08c-4022-acd3-5977180635ac" CvTextArea="93, 305, 146, 14" CvTextArgument="Secondary Status Codes:" CvType="Text" DesignTimeRectangle="20, 306, 218, 13" ElementType="Text" FullSelectorArgument="&lt;webctrl aaname='Secondary Status Codes:' tag='DIV' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='Secondary Status Codes:' parentid='ctlHeaderControlGroup' type='' class='gwt-Label' tag='DIV' check:text='Secondary Status Codes:' /&gt;" Guid="d1843d95-9aa3-4e49-a473-e63dd1eeead2" SearchSteps="Selector, FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="2b228c0e663cf320eab4f393a184917b.png" xmlns="">0tQejPdlBuEaGkI3CXu06aA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

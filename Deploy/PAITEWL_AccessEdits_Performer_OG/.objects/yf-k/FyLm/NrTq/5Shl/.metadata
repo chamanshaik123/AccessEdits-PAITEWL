@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Patient Access Inbound …",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "5Shlx8uq1k6F1Z7lG7FVDg",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/5Shlx8uq1k6F1Z7lG7FVDg",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/NrTq5PlOZU-mABhcMOhl8w",
+  "Created": "2025-07-21T10:54:42.7910332Z",
+  "Updated": "2025-07-21T10:54:42.7910332Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="edz7MIkiG0CjxlWvMHlALw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="0b8fca16-b1c5-465e-ac41-1f00a68adb73" DesignTimeRectangle="367, 220, 93, 27" DesignTimeScaleFactor="1" ElementType="Button" FullSelectorArgument="&lt;wnd ctrlname='tlpMain' /&gt;&lt;wnd ctrlname='cmdExit' aaname='Exit' /&gt;" Guid="8e42797f-54f6-4dac-80e8-4ada2918c740" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmView' isremoteapp='1' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="0313095b80fced51b0d75c0c9a812c38.png" xmlns="">02EKRCF3C4UCapbAY2hAG9w</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

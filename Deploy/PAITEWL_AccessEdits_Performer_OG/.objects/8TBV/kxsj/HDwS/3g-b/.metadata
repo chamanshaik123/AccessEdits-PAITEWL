@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Employment Status",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "3g-b8hu80UeJKC-h7yxSYA",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/3g-b8hu80UeJKC-h7yxSYA",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/HDwS_ee9JE2z0zhSqi58Lw",
+  "Created": "2025-07-03T02:33:24.5856225Z",
+  "Updated": "2025-07-03T05:13:15.5005917Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

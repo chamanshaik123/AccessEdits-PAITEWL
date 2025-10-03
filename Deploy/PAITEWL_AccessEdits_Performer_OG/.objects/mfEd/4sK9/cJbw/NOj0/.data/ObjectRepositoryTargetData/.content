@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="alRy4ex3TUaK9Eg3Kn8X6g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="fc43ec82-aac3-4b76-8326-3f01d4dabe87" CvTextArea="34, 6, 106, 15" CvTextArgument="Add/Modify Person" CvType="Text" DesignTimeRectangle="0, 2, 246, 22" DesignTimeScaleFactor="1" FullSelectorArgument="&lt;wnd ctrlname='tbMenu' /&gt;&lt;ctrl name='Groups' role='menu item' /&gt;&lt;ctrl name='Conversation' role='menu item' /&gt;&lt;ctrl name='Add/Modify Person' role='menu item' /&gt;" FuzzySelectorArgument="&lt;wnd ctrlname='tbMenu' /&gt;&lt;ctrl name='Groups' role='menu item' /&gt;&lt;ctrl name='Conversation' role='menu item' /&gt;&lt;ctrl name='Add/Modify Person' role='menu item' automationid='' check:fulltext='Add/Modify Person' /&gt;" Guid="f1107a70-c40c-461e-8b4e-feb71ba6f727" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmMain' isremoteapp='1' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="97d2ef2d7c40b51874f4c837fc243756.png" xmlns="">08WiqnoQY00638WjxL0-oqQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

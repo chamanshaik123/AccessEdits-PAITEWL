@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="bDKt1cFMRUyCvUybvEiU7A" Reference="J-GH-OIaQEaHiNcjAacQKw/EUqsKEv510Osket77qKCnA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="5f03514c-1ae0-4f41-a0d7-6d6b1d8a7a57" DesignTimeRectangle="215, 339, 40, 22" DesignTimeScaleFactor="1" ElementType="Button" FullSelectorArgument="&lt;webctrl tag='TR' aaname='OK  Cancel ' /&gt;&lt;webctrl tag='BUTTON' aaname='OK' type='button' /&gt;" Guid="1cc85538-7abf-45a8-a184-e8a5bcf0cb89" ScopeSelectorArgument="&lt;html app='revenuecycle.exe' isremoteapp='1' title='RevElate' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="7da50850d8d5680b6ea3074b2c62112f.png" xmlns="">0xu6HKjQQZUmH5ozwt8HLGQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

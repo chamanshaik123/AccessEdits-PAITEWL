@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="fqAzwpo-IEOK05Fgc6Uiaw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="53ce3114-840b-4359-89c1-0818ae86256f" DesignTimeRectangle="582, 311, 95, 24" DesignTimeScaleFactor="1" ElementType="InputBox" FullSelectorArgument="&lt;wnd cls='SysDateTimePick32' /&gt;" FuzzySelectorArgument="&lt;wnd cls='SysDateTimePick32' /&gt;" Guid="ee1cef5f-427b-4213-8e9b-b0bdd1fc66d7" ScopeSelectorArgument="&lt;wnd app='javaw.exe' cls='SWT_Window0' isremoteapp='1' title='AccessHIM - Registration Services' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="fe718ae3c2bfaafb23bb0191796b4462.png" xmlns="">0FfN3IfxAukCMTSLcaqwARg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

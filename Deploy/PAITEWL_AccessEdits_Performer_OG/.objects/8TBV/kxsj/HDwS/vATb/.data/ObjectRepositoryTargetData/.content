@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="dKZWbTbJ-UWqE64PJXP0tg" Reference="J-GH-OIaQEaHiNcjAacQKw/vATbt1-U_06GsrE8xYLRLg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="ab1167a4-a976-4356-8968-c71579ddc345" CvElementArea="548, 249, 15, 14" CvTextArea="564, 249, 42, 14" CvTextArgument="Primary" CvType="CheckBox" DesignTimeRectangle="545, 247, 61, 20" DesignTimeScaleFactor="1" ElementType="Text" FullSelectorArgument="&lt;webctrl aria-role='checkbox' tag='SPAN' aaname='Primary' /&gt;" FuzzySelectorArgument="&lt;webctrl aria-role='checkbox' tag='SPAN' aaname='Primary' type='' class='IccMCChecked' check:text='Primary' /&gt;" Guid="e9ee4069-e53d-4249-a230-e5fabcb6c3b0" ScopeSelectorArgument="&lt;html app='revenuecycle.exe' isremoteapp='1' title='RevElate' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="841a723a6728e6855862e5e17a0d92d1.png" xmlns="">0ImN28sNROUO-UVUlj7pYzA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetAttributeGeneric</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

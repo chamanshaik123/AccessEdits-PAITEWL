@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Patient Accountin_ChangeSubscriber",
+  "Type": "Screen",
+  "Id": "VZCZ0__R7Uq-vBV1pLqm9g",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/VZCZ0__R7Uq-vBV1pLqm9g",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/4sK9xLjPq02V3Ja30ctv1Q",
+  "Created": "2025-06-17T11:46:18.4116028Z",
+  "Updated": "2025-08-11T21:42:23.4361596Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

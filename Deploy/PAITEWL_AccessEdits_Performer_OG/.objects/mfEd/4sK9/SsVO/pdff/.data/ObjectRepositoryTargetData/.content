@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="uCMc-uTUYUiD65jHlxwNiA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="f3cab518-cb4b-4a00-812b-31f68f0085d8" CvElementArea="26, 114, 286, 25" CvType="InputBox" DesignTimeRectangle="26, 115, 285, 23" DesignTimeScaleFactor="1" ElementType="InputBox" FullSelectorArgument="&lt;wnd ctrlname='txtFacility' /&gt;" FuzzySelectorArgument="&lt;wnd ctrlname='txtFacility' /&gt;" Guid="f16d1a0a-294a-48ee-b8be-168f51d7978b" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmOrganization' isremoteapp='1' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="7f2106e79a4e2c58b1f4a0223daa32f3.png" xmlns="">0YJ_3kLjJy0acJ5iCUlqyBg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

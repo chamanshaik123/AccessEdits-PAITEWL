@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Social Security Number",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "kFmKJN8f0EmWKRXck61rNQ",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/kFmKJN8f0EmWKRXck61rNQ",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/PI30576V7kS7j8N3xTHcAw",
+  "Created": "2025-06-16T19:50:01.2631266Z",
+  "Updated": "2025-06-16T19:50:01.2631266Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

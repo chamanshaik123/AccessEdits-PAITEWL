@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="i-gEmdpLkU-ufunubEoHuA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="e267abf2-9c4d-466c-8233-208b565167cc" CvElementArea="6, 310, 77, 25" CvTextArea="13, 315, 62, 12" CvTextArgument="Patient Info" CvType="Button" DesignTimeRectangle="8, 313, 73, 20" DesignTimeScaleFactor="1" ElementType="TabPage" FullSelectorArgument="&lt;ctrl name='*atient*nfo*' role='page tab' /&gt;" Guid="98ef0788-00be-4adc-a029-6304782042fe" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmConversation' isremoteapp='1' /&gt;" SearchSteps="Selector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="13f737df7d55b1e7e4977a5623e12038.png" xmlns="">0FYfA4wpUiUifvW1SaHbBUA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

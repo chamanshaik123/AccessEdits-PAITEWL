@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="iGchBTWHpkCzOV1D5TDD5A" Reference="J-GH-OIaQEaHiNcjAacQKw/w8cdRqR2VEmbrIsUplUalg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="04c144b3-0971-4a8b-8265-6562a9d945e7" CvTextArea="703, 179, 77, 14" CvType="AnyWordGroup" DesignTimeRectangle="704, 179, 156, 14" DesignTimeScaleFactor="1" ElementType="Text" FullSelectorArgument="&lt;webctrl tag='LABEL' rowName='Status: ' id='ctlDisplayStatus' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='LABEL' rowName='Status: ' id='ctlDisplayStatus' type='' class='truncated-label readonly-field' aaname='' /&gt;" Guid="202d384d-95ae-43de-b200-e135b9c898df" ImageBase64="" ScopeSelectorArgument="&lt;html app='revenuecycle.exe' isremoteapp='1' title='RevElate' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="1">
+          <Target CVScreenId="04c144b3-0971-4a8b-8265-6562a9d945e7" CvTextArea="544, 179, 38, 12" CvTextArgument="Status:" CvType="Text" DesignTimeRectangle="545, 179, 155, 14" ElementType="Text" FullSelectorArgument="&lt;webctrl tag='LABEL' id='Label_ctlDisplayStatus' rowName='Status*' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='LABEL' id='Label_ctlDisplayStatus' rowName='Status*' type='' class='readonly-field-label' aaname='' check:text='Status:' /&gt;" Guid="f3de53c7-0313-4cad-affb-bedf1fa8993f" SearchSteps="Selector, FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="ee8a100e6fe2aacf28cf9acdfa8926fd.png" xmlns="">0E0azIoWsZEyzi-qovjgHGg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

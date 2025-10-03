@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Person Encounter Info",
+  "Type": "Element",
+  "Id": "10lHSGmn8EqoNlvykZVbGA",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/10lHSGmn8EqoNlvykZVbGA",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/QkVHpiFG00KBqbs5VvBuFA",
+  "Created": "2025-07-17T23:24:10.6920741Z",
+  "Updated": "2025-07-17T23:24:10.6920741Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

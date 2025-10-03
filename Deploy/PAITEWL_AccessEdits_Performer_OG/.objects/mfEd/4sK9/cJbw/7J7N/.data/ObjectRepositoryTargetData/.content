@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="6hwWSUVc5U62DElUmQ4Q5w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="0, 464, 246, 22" DesignTimeScaleFactor="1" FullSelectorArgument="&lt;wnd ctrlname='tbMenu' /&gt;&lt;ctrl name='Groups' role='menu item' /&gt;&lt;ctrl name='Conversation' role='menu item' /&gt;&lt;ctrl name='Patient Accounting' role='menu item' /&gt;" FuzzySelectorArgument="&lt;wnd ctrlname='tbMenu' /&gt;&lt;ctrl name='Groups' role='menu item' /&gt;&lt;ctrl name='Conversation' role='menu item' /&gt;&lt;ctrl name='Patient Accounting' role='menu item' automationid='' check:fulltext='Patient Accounting' /&gt;" Guid="4449d473-ff18-4c27-849e-68d4105a6cb9" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmMain' isremoteapp='1' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="1ec27139ee35817b609e78c9e62ac9e0.png" xmlns="">0PWz9rdpEGUCgt6z9ESrXeg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

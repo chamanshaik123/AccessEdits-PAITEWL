@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Remain in Soarian",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "bPFnfyOvXkWGB6jLDGCNEA",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/bPFnfyOvXkWGB6jLDGCNEA",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/oJ0tcwztNkizksNj8Sll1Q",
+  "Created": "2025-06-24T13:07:12.6049368Z",
+  "Updated": "2025-06-26T07:41:49.7510034Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

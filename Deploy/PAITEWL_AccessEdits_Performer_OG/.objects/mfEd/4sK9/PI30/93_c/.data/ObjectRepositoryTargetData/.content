@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="47ueUETa5Ey4oG2Hav183w" Reference="J-GH-OIaQEaHiNcjAacQKw/93_cpel8TEO782GdNsw-AQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="47, 393, 737, 125" DesignTimeScaleFactor="1" FullSelectorArgument="&lt;wnd ctrlname='tlpPlanName' /&gt;&lt;wnd ctrlname='*lsvAddresses*' /&gt;" FuzzySelectorArgument="&lt;wnd ctrlname='tlpPlanName' /&gt;&lt;wnd ctrlname='*lsvAddresses*' /&gt;" Guid="0f377fc5-932d-4e77-adb3-8ab7f7ad11f4" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmHealthPlanSearch' isremoteapp='1' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="7947bd158a071c636c8ee50dd5a1f52b.png" xmlns="">0OSokzgPtskmzGYJZi6W-zw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

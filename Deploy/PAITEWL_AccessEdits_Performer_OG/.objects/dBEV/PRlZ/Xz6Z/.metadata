@@ -1,0 +1,13 @@
+﻿{
+  "Name": "AccessHIM",
+  "Type": "Screen",
+  "Id": "Xz6Z7JzIdESeFSdNuPPngw",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/Xz6Z7JzIdESeFSdNuPPngw",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/PRlZAO_xbUKe9p_sWIeTtA",
+  "Created": "2025-08-12T12:13:43.6186253Z",
+  "Updated": "2025-08-12T12:13:43.6186253Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

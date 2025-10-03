@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="qCl73TrMFUSBOvHYBlX0jQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="76c0c281-423f-43f3-8643-971d58f0924c" CvElementArea="27, 356, 201, 25" CvType="InputBox" DesignTimeRectangle="31, 360, 177, 17" DesignTimeScaleFactor="1" ElementType="InputBox" FullSelectorArgument="&lt;wnd aaname='Guarantor Information' /&gt;&lt;wnd cls='Edit' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='Guarantor Information' /&gt;&lt;wnd cls='Edit' /&gt;" Guid="5a6bfd2b-7149-4381-a0df-b7f66d9933a0" ImageBase64="" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmConversation' isremoteapp='1' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="76c0c281-423f-43f3-8643-971d58f0924c" CvTextArea="27, 341, 190, 12" CvTextArgument="* Patient's Relationship to Guarant..." CvType="Text" DesignTimeRectangle="27, 340, 198, 18" ElementType="Text" FullSelectorArgument="&lt;wnd aaname='Guarantor Information' /&gt;&lt;wnd aaname='Patient*elationshi*uarantor:' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='Guarantor Information' /&gt;&lt;wnd aaname='Patient*elationshi*uarantor:' check:text='Patient&amp;apos;s Relationship to Guarantor:' /&gt;" Guid="e3209b48-70b2-4de2-95e6-4667ae0b3b04" SearchSteps="Selector, FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="a26102b67fa028770852ccc623073264.png" xmlns="">0xHUBIc0cWEyKgbkjBW-yZA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,17 @@
+﻿{
+  "Name": "IMG Select Worklist",
+  "Type": "Element",
+  "TaxonomyType": "Icon",
+  "Id": "mCENbhRv3ki8UwfeLiV9EA",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/mCENbhRv3ki8UwfeLiV9EA",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/uzms3HdbcE2t0sx-S5mk8g",
+  "Created": "2025-06-24T12:41:50.8153011Z",
+  "Updated": "2025-06-24T12:42:16.2095105Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

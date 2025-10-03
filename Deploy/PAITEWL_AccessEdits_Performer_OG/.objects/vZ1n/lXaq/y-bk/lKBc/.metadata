@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Street Address GT MA",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "lKBcrOgM7kqG7ewnKVZFEg",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/lKBcrOgM7kqG7ewnKVZFEg",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/y-bkU4X6-ku0JqN9sVUqTA",
+  "Created": "2025-07-13T20:09:26.1260211Z",
+  "Updated": "2025-07-13T20:09:42.0138191Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

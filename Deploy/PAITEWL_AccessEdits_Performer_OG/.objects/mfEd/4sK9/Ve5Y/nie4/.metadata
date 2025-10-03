@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Birth Date",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "nie4lT8IhUa3GW-GGOTNQA",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/nie4lT8IhUa3GW-GGOTNQA",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/Ve5YkTmd20-rjXMFON9lbw",
+  "Created": "2025-07-01T09:07:50.6131079Z",
+  "Updated": "2025-07-01T09:10:35.7875145Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

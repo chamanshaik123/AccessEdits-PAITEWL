@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Occupation Industry",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "uLPDhdN_vk6Q0mjfWIjnvg",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/uLPDhdN_vk6Q0mjfWIjnvg",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/PI30576V7kS7j8N3xTHcAw",
+  "Created": "2025-08-24T17:29:15.5129598Z",
+  "Updated": "2025-08-24T17:29:15.5129598Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Cancel_PMOMajorScreens",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "ya8cQ4FLwEmRYQHsFcBerg",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/ya8cQ4FLwEmRYQHsFcBerg",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/PI30576V7kS7j8N3xTHcAw",
+  "Created": "2025-06-17T11:49:45.001414Z",
+  "Updated": "2025-07-17T21:31:31.0692854Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

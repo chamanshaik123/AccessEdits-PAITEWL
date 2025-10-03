@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Discharge Time",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "JwaMPGAawkaGwu1pMReRCA",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/JwaMPGAawkaGwu1pMReRCA",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/QkVHpiFG00KBqbs5VvBuFA",
+  "Created": "2025-07-17T23:09:53.0202111Z",
+  "Updated": "2025-07-17T23:09:53.0202111Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

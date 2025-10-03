@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Employer",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "Ic9xd4vbC0iGQ2z9pj3S8g",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/Ic9xd4vbC0iGQ2z9pj3S8g",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/HDwS_ee9JE2z0zhSqi58Lw",
+  "Created": "2025-06-26T11:29:52.8263597Z",
+  "Updated": "2025-06-26T11:31:05.04013Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

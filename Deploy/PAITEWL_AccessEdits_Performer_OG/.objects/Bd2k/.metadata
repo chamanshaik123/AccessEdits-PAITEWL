@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Cerner Session Cleanup - Remote",
+  "Type": "App",
+  "Id": "Bd2kjcP9aE6mnuJaEDI5ng",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/Bd2kjcP9aE6mnuJaEDI5ng",
+  "Created": "2025-07-15T19:32:30.1254992Z",
+  "Updated": "2025-07-15T19:32:30.1254992Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

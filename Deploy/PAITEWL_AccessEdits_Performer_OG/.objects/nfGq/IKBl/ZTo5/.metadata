@@ -1,0 +1,13 @@
+﻿{
+  "Name": "receiver.exe Close Failed Citrix PopUp",
+  "Type": "Screen",
+  "Id": "ZTo5kVHukE6AJL2W8H7vEA",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/ZTo5kVHukE6AJL2W8H7vEA",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/IKBliwk_RUOyHrssvC-YDA",
+  "Created": "2025-07-22T06:32:43.4229521Z",
+  "Updated": "2025-07-22T06:32:43.4229521Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

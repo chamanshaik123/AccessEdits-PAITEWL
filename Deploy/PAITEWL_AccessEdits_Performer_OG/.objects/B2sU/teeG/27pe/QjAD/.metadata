@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Down Splitter_PersonFilter",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "QjADsfrdHE2j0pMoir6Qlg",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/QjADsfrdHE2j0pMoir6Qlg",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/27peo9Y1H0ysTD0cy3b1ZA",
+  "Created": "2025-06-11T19:57:47.2013682Z",
+  "Updated": "2025-06-11T20:31:50.9476651Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

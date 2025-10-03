@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="styFQt4Zl0mMHVO_8iM-NA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="245, 765, 166, 13" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;wnd cls='WindowsForms10.SysTabControl*' /&gt;&lt;wnd cls='WindowsForms10.Window.*' title='Patient Info' /&gt;&lt;wnd cls='WindowsForms10.Window.*' /&gt;&lt;wnd cls='WindowsForms10.Window.*' /&gt;&lt;wnd ctrlname='tlpCal' /&gt;&lt;wnd ctrlname='datePanel' /&gt;&lt;wnd ctrlname='tlpDatePanel' /&gt;&lt;wnd ctrlname='dateBoxPanel' /&gt;&lt;wnd ctrlname='dateBox' /&gt;" Guid="21f7cd89-d601-457d-b849-cd52b3ab32d8" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmConversation' isremoteapp='1' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="241, 743, 198, 18" ElementType="Text" FullSelectorArgument="&lt;wnd cls='WindowsForms10.Window.*' title='Patient Info' /&gt;&lt;wnd cls='WindowsForms10.STATIC.*' aaname='*Deceased Date*' /&gt;" FuzzySelectorArgument="&lt;wnd cls='WindowsForms10.Window.*' title='Patient Info' /&gt;&lt;wnd cls='WindowsForms10.STATIC.*' aaname='*Deceased Date*' check:text='Deceased Date:' /&gt;" Guid="dca2aa5d-847f-41d7-9977-9fea1eff151b" ImageBase64="" SearchSteps="Selector, FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="62ee64a33edc27dc73278cae29094cc8.png" xmlns="">05WS8tzvUzEyxY02NgpduAQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

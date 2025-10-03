@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Generic Text",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "aPW4oK8gQ0OvUBrlpgsUfw",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/aPW4oK8gQ0OvUBrlpgsUfw",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/karhh6an40yLiAFBFHwgTA",
+  "Created": "2025-07-20T08:55:55.1002889Z",
+  "Updated": "2025-07-20T08:56:12.9851372Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

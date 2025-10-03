@@ -1,0 +1,15 @@
+﻿{
+  "Name": "IE RevElate_SetEmployment",
+  "Type": "App",
+  "Id": "oy-OpNL7eE-CS-M2azctrw",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/oy-OpNL7eE-CS-M2azctrw",
+  "Created": "2025-07-08T12:19:13.4172176Z",
+  "Updated": "2025-07-24T00:49:23.9842263Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

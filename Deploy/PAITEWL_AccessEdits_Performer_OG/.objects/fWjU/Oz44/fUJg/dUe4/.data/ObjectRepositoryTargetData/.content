@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="n9bled7ZdkmqLmlyhEaGgg" Reference="J-GH-OIaQEaHiNcjAacQKw/dUe4DMwg-Eij1eZ3C7BmQw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="81512fae-7c3e-426a-b282-9365c04a1d43" CvElementArea="322, 151, 75, 22" CvTextArea="351, 157, 17, 11" CvTextArgument="OK" CvType="Button" DesignTimeRectangle="322, 151, 75, 23" DesignTimeScaleFactor="1" ElementType="Button" FullSelectorArgument="&lt;wnd aaname='OK' cls='Button' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='OK' cls='Button' check:text='OK' /&gt;" Guid="d19a8784-7a1b-4064-a8ce-f61e5bbf0f01" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' isremoteapp='1' title='Patient Accounting|HIM|Add.*Modify.*' matching:title='regex' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="5dee369b3655489a884f6b4a3ef9bdd0.png" xmlns="">0sMf773ciokmOBqXFMH6Evg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

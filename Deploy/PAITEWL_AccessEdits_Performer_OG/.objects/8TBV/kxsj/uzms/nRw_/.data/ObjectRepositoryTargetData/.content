@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="sWMf9JWnMkyerTKJtouSxw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="92985441-1994-4512-97cc-ecdac055ca48" CvTextArea="348, 466, 161, 12" CvTextArgument="Revise Sub-Encounter Details" CvType="Text" DesignTimeRectangle="344, 463, 170, 20" DesignTimeScaleFactor="1" ElementType="Text" FullSelectorArgument="&lt;webctrl tag='TD' aaname='*Revise*Sub*Encounter*Detail*' id='gwt-uid-760' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='TD' aaname='*Revise*Sub*Encounter*Detail*' id='gwt-uid-760' type='' class='gwt-MenuItem' check:text='Revise Sub-Encounter Details' /&gt;" Guid="b26bf777-b691-404f-b67b-e834da689b60" ScopeSelectorArgument="&lt;html app='revenuecycle.exe' htmlwindowname='saml' isremoteapp='1' title='Cerner Soarian [PROD 2025.01]' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="fd51f925530900d456a547cb9592b258.png" xmlns="">05fNckhFcDUyi-q27aQ9lIw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

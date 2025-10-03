@@ -1,0 +1,14 @@
+﻿{
+  "Name": "The patient is younger …",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "U4DhX3OBGUqajYMlPLcsIg",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/U4DhX3OBGUqajYMlPLcsIg",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/H8QzI75z8Ui9QLI9sTQOsg",
+  "Created": "2025-07-01T09:29:08.6105143Z",
+  "Updated": "2025-07-01T09:29:08.6105143Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

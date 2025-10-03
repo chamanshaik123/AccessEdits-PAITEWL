@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="g9tW3bBWbkq4MKh_1ybLKQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="74d5428d-40e4-4a2c-aa51-bfe975e7e109" DesignTimeRectangle="255, 216, 140, 16" DesignTimeScaleFactor="1" ElementType="Text" FullSelectorArgument="&lt;ctrl automationid='MessageBoxAcceptButton' /&gt;&lt;ctrl name='*Yes*reset*itrix*' role='text' /&gt;" Guid="ad36b76a-e515-43b4-a753-f845e2fa7fd7" ScopeSelectorArgument="&lt;wnd aaname='Are you sure you want to reset Citrix Workspace? Resetting will *' app='cleanup.exe' cls='HwndWrapper*' title='Citrix Workspace' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="047c7eafeea163d8ef4a0093ad89a46f.png" xmlns="">0LRo2UecyWES_kgfI9RNMqQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

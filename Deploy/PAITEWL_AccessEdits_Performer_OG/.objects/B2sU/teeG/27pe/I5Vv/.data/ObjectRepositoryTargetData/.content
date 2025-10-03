@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="riDQOkDC40-I0ctn4Npgjw" Reference="J-GH-OIaQEaHiNcjAacQKw/I5VvtCb4_kK_96omhq6cNA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="fd1cb6fe-7a64-407a-b717-1e97fbf18609" DesignTimeRectangle="90, 280, 2554, 19" DesignTimeScaleFactor="1" ElementType="ListItem" FuzzySelectorArgument="&lt;wnd cls='SysListView32' /&gt;&lt;ctrl name='*Back to Search Filter*' role='list' /&gt;&lt;ctrl role='list item' virtualname='*Discharge Encounter*' /&gt;" Guid="d3d29e32-6646-477f-b0dc-e5898762278f" ScopeSelectorArgument="&lt;wnd app='javaw.exe' cls='SWT_Window0' isremoteapp='1' title='AccessHIM - Registration Services' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.PointOffset>
+        <PointOffset Position="TopLeft" />
+      </TargetAnchorable.PointOffset>
+      <imageRef attrName="InformativeScreenshot" originalValue="587fd4719df8dccc0eee14e0e5b9fed7.png" xmlns="">0P-bHlrLSl0SSRzzvkKJ7nA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

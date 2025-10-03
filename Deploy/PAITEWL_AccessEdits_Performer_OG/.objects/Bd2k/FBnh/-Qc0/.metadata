@@ -1,0 +1,13 @@
+﻿{
+  "Name": "CSC - Remote",
+  "Type": "Screen",
+  "Id": "-Qc0K7MfPk2RUBsxir8iJA",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/-Qc0K7MfPk2RUBsxir8iJA",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/FBnhXacV3Ei4gIQE2tki1Q",
+  "Created": "2025-07-15T19:35:55.9078228Z",
+  "Updated": "2025-07-15T19:35:55.9078228Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="7Fyzm4bliE6gAzmlbntuBw" Reference="J-GH-OIaQEaHiNcjAacQKw/1vGJq_iaAkatmSpwszRouA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="6212d78e-1ad5-4b21-ad81-9e4df354e32f" CvElementArea="303, 199, 45, 25" CvTextArea="313, 205, 23, 12" CvTextArgument="Yes" CvType="Button" DesignTimeRectangle="830, 529, 45, 26" DesignTimeScaleFactor="1" ElementType="Button" FullSelectorArgument="&lt;webctrl tag='BUTTON' aaname='Yes' class='IccButtonGradient' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='BUTTON' aaname='Yes' class='IccButtonGradient' type='button' check:text='Yes' /&gt;" Guid="326f901a-a17e-4b26-b1d2-be2fb1588df4" ScopeSelectorArgument="&lt;html app='revenuecycle.exe' isremoteapp='1' title='RevElate' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="4d6803ad-6a52-4263-a9f2-49bd1422a7a3" CvTextArea="54, 89, 306, 12" CvTextArgument="All changes will be lost. Are you sure you want to cancel?" CvType="Text" DesignTimeRectangle="55, 89, 321, 14" ElementType="Text" FuzzySelectorArgument="&lt;webctrl type='' class='readonly-field' tag='LABEL' aaname='' check:text='All changes will be lost. Are you sure you want to cancel?' /&gt;" Guid="8f93b6c5-de9e-488c-89e0-4b95ca582eaa" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="e781838b00b56edac4e798a0bf8ba347.png" xmlns="">0acxm4aGvJ0uqutdI8HakOQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

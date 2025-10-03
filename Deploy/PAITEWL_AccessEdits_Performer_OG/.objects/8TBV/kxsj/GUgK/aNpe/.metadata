@@ -1,0 +1,17 @@
+﻿{
+  "Name": "First Row of PN Searched",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "aNpeoCqev0SbEA6FccpQow",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/aNpeoCqev0SbEA6FccpQow",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/GUgKhyQgBEyqA1n973Jx_A",
+  "Created": "2025-06-26T18:04:09.2604097Z",
+  "Updated": "2025-06-26T18:04:40.1069808Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

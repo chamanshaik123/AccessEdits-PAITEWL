@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="QR_SZl1vGEy4rK75zYFgRg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="5f0d45d6-6f76-4104-93e5-95abe6697752" CvElementArea="14, 336, 236, 25" CvType="InputBox" DesignTimeRectangle="15, 337, 235, 23" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;wnd ctrlname='tlpl_main' /&gt;&lt;wnd ctrlname='tlpl_SubMain' /&gt;&lt;wnd ctrlname='tlpl_left' /&gt;&lt;wnd ctrlname='tlpl_Prompts' /&gt;&lt;wnd ctrlname='pnlFilters' /&gt;&lt;wnd ctrlname='tlpl_Filters' /&gt;&lt;wnd ctrlname='Prompt' /&gt;&lt;wnd ctrlname='cernerStyledTableLayoutPanel1' /&gt;&lt;wnd ctrlname='txtTextBox' /&gt;" Guid="49de9e27-0d76-42cb-ac59-2afff115c7ed" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmMain' isremoteapp='1' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="5f0d45d6-6f76-4104-93e5-95abe6697752" CvTextArea="14, 320, 88, 12" CvTextArgument="Phone Number:" CvType="Text" DesignTimeRectangle="12, 318, 238, 17" ElementType="Text" FullSelectorArgument="&lt;wnd aaname='Phone Number:' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='Phone Number:' check:text='Phone Number:' /&gt;" Guid="2601432a-4722-414f-9990-117aa821e3e8" SearchSteps="Selector, FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="6c76ca2d33d39549fd1c9b49efa90440.png" xmlns="">0w_wCHF4i3ECP0Sw-s0v1Lw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="q7ec8k60R0yOLFrft6qAvA" Reference="J-GH-OIaQEaHiNcjAacQKw/kuUAA17_8kGjZJJrNBlDDg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="12, 54, 354, 28" DesignTimeScaleFactor="1" ElementType="Text" FullSelectorArgument="&lt;wnd aaname='*setting*deceased*date*person*' cls='Static' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='*setting*deceased*date*person*like*continue*' cls='Static' /&gt;" Guid="d6b12e30-9269-4ae6-9fef-809a14a9fce1" ImageBase64="" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' cls='#32770' isremoteapp='1' title='*' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="cd3045be300154fb182b21e6ca64fb65.png" xmlns="">0sg1_IECTUESfkub5l0BY-g</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

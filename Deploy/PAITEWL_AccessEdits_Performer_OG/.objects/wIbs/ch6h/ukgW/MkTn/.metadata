@@ -1,0 +1,17 @@
+﻿{
+  "Name": "DeceasedPerson_Yes",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "MkTnCPGb6ECAT8A4KIqxuw",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/MkTnCPGb6ECAT8A4KIqxuw",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/ukgWqz5djUut1BmZOdTYIQ",
+  "Created": "2025-07-17T23:16:16.9550516Z",
+  "Updated": "2025-07-17T23:19:51.5737171Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

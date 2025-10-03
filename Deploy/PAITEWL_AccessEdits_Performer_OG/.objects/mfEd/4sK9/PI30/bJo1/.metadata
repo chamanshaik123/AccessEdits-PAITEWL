@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Last Name Guarantor",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "bJo16T27sUqXRXNJ6gJmVA",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/bJo16T27sUqXRXNJ6gJmVA",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/PI30576V7kS7j8N3xTHcAw",
+  "Created": "2025-07-12T15:42:09.5178897Z",
+  "Updated": "2025-07-13T19:49:27.3118049Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

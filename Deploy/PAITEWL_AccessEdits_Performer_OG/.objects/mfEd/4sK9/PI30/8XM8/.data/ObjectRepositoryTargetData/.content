@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="GMaaMmbRaUu4ZGKtNZ8Jtw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="bc41cd78-5fb0-4b19-9566-5f55c3a04acf" CvElementArea="27, 674, 201, 25" CvType="InputBox" DesignTimeRectangle="28, 675, 200, 23" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;wnd aaname='Guarantor Information' /&gt;&lt;wnd cls='WindowsForms1?.EDIT.*' /&gt;" Guid="0a8d1640-ae5b-4629-9af6-a7d2ea6ff81c" ImageBase64="" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmConversation' isremoteapp='1' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="bc41cd78-5fb0-4b19-9566-5f55c3a04acf" CvTextArea="29, 661, 121, 12" CvTextArgument="Home Phone Number:" CvType="Text" DesignTimeRectangle="27, 660, 198, 18" ElementType="Text" FullSelectorArgument="&lt;wnd aaname='Guarantor Information' /&gt;&lt;wnd aaname='Home Phone Number:' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='Guarantor Information' /&gt;&lt;wnd aaname='Home Phone Number:' check:text='Home Phone Number:' /&gt;" Guid="2632baf9-d514-4ce3-ad3d-252ce52a80f3" SearchSteps="Selector, FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="f9faaf876d87a9adbafa7cd357c63398.png" xmlns="">0XEDTLu9c-EKZmBMewOe-HQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

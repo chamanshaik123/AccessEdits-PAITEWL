@@ -1,0 +1,17 @@
+﻿{
+  "Name": "GetUserLockBy",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "vw45jU-4iEujuszxgRuttg",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/vw45jU-4iEujuszxgRuttg",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/Tfs9M6WaWUCicECnGQhpRw",
+  "Created": "2025-08-11T20:14:23.2438263Z",
+  "Updated": "2025-08-11T20:57:27.4541252Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

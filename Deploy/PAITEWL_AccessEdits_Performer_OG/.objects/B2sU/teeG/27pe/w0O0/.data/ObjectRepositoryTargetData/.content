@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="kH_qadS_x02WhkDgE6KMZA" Reference="J-GH-OIaQEaHiNcjAacQKw/w0O03IbLrk28iccrC-xrYQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="7a7b9d49-38a6-42bb-81e1-39d57985281c" DesignTimeRectangle="755, 311, 95, 24" DesignTimeScaleFactor="1" ElementType="InputBox" FullSelectorArgument="&lt;wnd aaname='and' cls='SysDateTimePick32' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='and' cls='SysDateTimePick32' /&gt;" Guid="b5de0fc7-8bb8-4e1a-aaaa-5c197cd73526" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='javaw.exe' cls='SWT_Window0' isremoteapp='1' title='AccessHIM - Registration Services' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="1">
+          <Target CVScreenId="7a7b9d49-38a6-42bb-81e1-39d57985281c" CvTextArea="731, 312, 21, 12" CvTextArgument="and" CvType="Text" DesignTimeRectangle="732, 311, 20, 15" ElementType="Text" FullSelectorArgument="&lt;wnd aaname='Registration Services' cls='SWT_Window0' /&gt;&lt;wnd aaname='Transaction History' cls='SWT_Window0' /&gt;&lt;wnd aaname='Transaction History' cls='SWT_Window0' /&gt;&lt;wnd cls='Static' title='and' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='Registration Services' cls='SWT_Window0' /&gt;&lt;wnd aaname='Transaction History' cls='SWT_Window0' /&gt;&lt;wnd aaname='Transaction History' cls='SWT_Window0' /&gt;&lt;wnd cls='Static' title='and' check:text='and' /&gt;" Guid="7fc699f6-40d5-4f3a-9730-bf23863491a4" SearchSteps="Selector, FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <TargetAnchorable.PointOffset>
+        <PointOffset />
+      </TargetAnchorable.PointOffset>
+      <imageRef attrName="InformativeScreenshot" originalValue="fb1eebce944e8454c30ef1c767a8176b.png" xmlns="">0b3vks1bdU02IHXwnUlZiLg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

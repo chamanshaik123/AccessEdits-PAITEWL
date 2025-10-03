@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Person Mgmt Conversation",
+  "Type": "Screen",
+  "Id": "nqBx7ktJbkim6A5dLGFtIw",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/nqBx7ktJbkim6A5dLGFtIw",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/4sK9xLjPq02V3Ja30ctv1Q",
+  "Created": "2025-07-01T09:54:04.9698232Z",
+  "Updated": "2025-07-01T09:54:04.9698232Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

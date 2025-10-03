@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Person Mgmt Lock Manager",
+  "Type": "Screen",
+  "Id": "Tfs9M6WaWUCicECnGQhpRw",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/Tfs9M6WaWUCicECnGQhpRw",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/ch6haOxmt0WZDMBe3LaGPg",
+  "Created": "2025-08-11T20:09:40.1245496Z",
+  "Updated": "2025-08-11T20:09:40.1245496Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

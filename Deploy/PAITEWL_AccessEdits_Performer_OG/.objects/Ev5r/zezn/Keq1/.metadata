@@ -1,0 +1,16 @@
+﻿{
+  "Name": "MenuOptionAfterRightClick",
+  "Type": "Screen",
+  "Id": "Keq1TpBsAkapZv04VLfL5Q",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/Keq1TpBsAkapZv04VLfL5Q",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/zeznP8LfFE-XbKV19ygl9w",
+  "Created": "2025-07-03T01:23:03.3127941Z",
+  "Updated": "2025-07-03T01:24:14.7843877Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

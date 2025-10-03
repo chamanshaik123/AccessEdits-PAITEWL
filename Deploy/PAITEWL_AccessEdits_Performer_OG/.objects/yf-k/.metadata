@@ -1,0 +1,12 @@
+﻿{
+  "Name": "IE Cerner Soarian [TRAIN 2025.01]",
+  "Type": "App",
+  "Id": "yf-kl8VYvkKD9gXRT5Tpug",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/yf-kl8VYvkKD9gXRT5Tpug",
+  "Created": "2025-07-21T03:12:25.2389989Z",
+  "Updated": "2025-07-21T03:12:25.2389989Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

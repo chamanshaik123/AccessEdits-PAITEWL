@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Run Query",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "rQqhXEDEGUCa6xbm5QsTAg",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/rQqhXEDEGUCa6xbm5QsTAg",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/27peo9Y1H0ysTD0cy3b1ZA",
+  "Created": "2025-06-10T20:41:14.4290209Z",
+  "Updated": "2025-06-10T20:41:14.4290209Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

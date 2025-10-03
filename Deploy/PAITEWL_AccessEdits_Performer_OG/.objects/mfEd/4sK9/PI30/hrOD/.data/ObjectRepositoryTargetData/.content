@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="RSr3wGFHXkaewFJbDCnz1w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="5206b6a1-3c12-4f29-b536-303db235f4cc" CvElementArea="1090, 203, 201, 26" CvType="InputBox" DesignTimeRectangle="1094, 207, 177, 17" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;wnd ctrlname='cstlpCombo' /&gt;&lt;wnd ctrlname='cboCombo' /&gt;&lt;wnd cls='Edit' /&gt;" Guid="853012cb-3577-436e-9acd-175e8f2e38f3" ImageBase64="" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmConversation' isremoteapp='1' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="5206b6a1-3c12-4f29-b536-303db235f4cc" CvTextArea="1092, 188, 105, 12" CvTextArgument="Reason For No SSN:" CvType="Text" DesignTimeRectangle="1090, 187, 198, 18" ElementType="Text" FullSelectorArgument="&lt;wnd aaname='Reason For No SSN:' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='Reason For No SSN:' check:text='Reason For No SSN:' /&gt;" Guid="3f132385-cfd0-4f43-af67-fa397d4009ac" SearchSteps="Selector, FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="31b1dd8e6be7334f3ad0f9e50cc1313a.png" xmlns="">0HlAcSEYxnkyGZIb41MELgw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

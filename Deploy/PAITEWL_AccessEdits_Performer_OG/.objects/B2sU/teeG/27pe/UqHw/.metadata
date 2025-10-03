@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Extract Table Data Deceased Date",
+  "Type": "Element",
+  "TaxonomyType": "Table",
+  "Id": "UqHw7FAT-k-Si4nliyjJXw",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/UqHw7FAT-k-Si4nliyjJXw",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/27peo9Y1H0ysTD0cy3b1ZA",
+  "Created": "2025-06-12T10:03:48.493941Z",
+  "Updated": "2025-06-12T10:05:17.3500585Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

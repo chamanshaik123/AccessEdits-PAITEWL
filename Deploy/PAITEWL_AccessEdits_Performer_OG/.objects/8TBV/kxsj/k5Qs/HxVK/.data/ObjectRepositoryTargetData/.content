@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="vwd_-64hkUKMMo7Cai8qZw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="eddf7ad9-30db-4273-80c7-624267495769" DesignTimeRectangle="18, 238, 269, 18" DesignTimeScaleFactor="1" ElementType="Text" FullSelectorArgument="&lt;webctrl parentid='LocatorGrid-cell-ctlOrganizationName-icc0' tableCol='1' tag='DIV' /&gt;" Guid="00d1e73c-8286-4078-937c-b7921cc49605" ScopeSelectorArgument="&lt;html app='revenuecycle.exe' isremoteapp='1' title='RevElate' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="00ca7cb8aafa62236e8951c54e8715f9.png" xmlns="">0Xszld8uWwUu9ZXYM0s5BqQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

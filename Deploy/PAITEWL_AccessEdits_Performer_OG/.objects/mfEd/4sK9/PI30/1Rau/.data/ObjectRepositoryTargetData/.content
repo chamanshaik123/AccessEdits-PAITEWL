@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="S9k6vxoUvUK2mS_gUs8XLg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="bd9d2f6f-4e74-481a-a186-a7897956fc4a" CvElementArea="26, 504, 19, 19" CvTextArea="31, 508, 9, 9" CvType="Icon" DesignTimeRectangle="28, 505, 16, 16" DesignTimeScaleFactor="1" FullSelectorArgument="&lt;wnd aaname='Insurance Primary' /&gt;&lt;wnd ctrlname='*IMG' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='Insurance Primary' /&gt;&lt;wnd ctrlname='*IMG' check:text='1376 FRY AVE&amp;#xD;&amp;#xA;  LAKEWOOD, OH 44107-2917&amp;#xD;&amp;#xA; Cuyahoga US' /&gt;" Guid="ad6513a8-0688-4911-a382-97dded826cc1" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAHjSURBVDhP1ZQhSENRGIVvMLxgWDAYDBsYNlhQMExYmbCgYFAwKBhkGEQWRAx2MYiYxtKS8IqwIsw2y2C2ZxBWBs94g+HCDDcYjue/zxfe3JyIQS8cfrh799t/zn/fU4PBAL+pfw4M79sIV3PQpQxCqlfOub1Rz8YaCzTlDHBRAW4ugatD4HQNqC7DrhOcT408IxoJtBs54LYG1AnaXwYOqD3ubfBPih5Q8hCm1adzok9ALZ3dEXayhrC6A32wSegisEtgOQU8dYEjdruk0E17ibOiBFDywQW7qh/Dbkd56VcLWyKIXcFouMXfBChdDmeaAErouD5zWYlMdRPmDbD3LaDfi2CS54Jy0gQ285nxQF2cjQYh9sRmQcE8h7CEutVpRjB2J1U6bM4kbSctFwhkdthijrRoT3dgjIG1NgL2A2CV9rMKNq8QzE4ABkV2JhPlJPV1zeVnJMOXj+xkCby64uy2Uwp+9gvLbii8Zy7wxwChIbDD/Iq0+MAar/MKAsJa0xOGIgqytESguanBysQlL9pz2cndPFpBj1YF5k9PuDaxenMfEGYl1bIaSnM/7syf+ubFjtWei94GyUqqDEAya3kKjRGdxRoLFEk+ErrPSfopD415fiSGMhvWl8Cf6K8DB3gHM2VDMVnjB9wAAAAASUVORK5CYII=" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmConversation' isremoteapp='1' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="b53feb9a-4c01-49ff-b736-7a80023623ac" CvTextArea="29, 485, 89, 15" CvTextArgument="Mailing Address:" CvType="Text" DesignTimeRectangle="27, 484, 193, 18" ElementType="Text" FullSelectorArgument="&lt;wnd aaname='Insurance Primary' /&gt;&lt;wnd aaname='Mailing Address:' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='Insurance Primary' /&gt;&lt;wnd aaname='Mailing Address:' check:text='Mailing Address:' /&gt;" Guid="00d0d86f-632b-4c43-a95c-607a20cdacc1" SearchSteps="Selector, FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="e9daf31302e9aaf17bbf7f93f3a628b7.png" xmlns="">0aXPEaAzZc0Kr-sU8eWbtWQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

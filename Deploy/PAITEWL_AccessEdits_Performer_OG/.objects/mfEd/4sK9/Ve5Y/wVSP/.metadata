@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Encounter Identifier(ex…",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "wVSPaVRKjkGYk0iR6lljCw",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/wVSPaVRKjkGYk0iR6lljCw",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/Ve5YkTmd20-rjXMFON9lbw",
+  "Created": "2025-06-13T20:52:03.3920639Z",
+  "Updated": "2025-07-17T22:47:11.8431692Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

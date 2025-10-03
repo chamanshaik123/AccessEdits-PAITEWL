@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="8f0LM3_psUCJqwzQXSLlRQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="48, 585, 129, 52" DesignTimeScaleFactor="1" FuzzySelectorArgument="&lt;wnd aaname='Guarantor Information' /&gt;&lt;wnd cls='WindowsForms1?.EDIT.*' /&gt;" Guid="d3621787-a875-4b09-b963-eec1307431af" ImageBase64="" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmConversation' isremoteapp='1' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="b5534cb3-1faf-4359-a80d-9add4fbfc8d4" CvTextArea="29, 565, 107, 12" CvTextArgument="GT Mailing Address:" CvType="Text" DesignTimeRectangle="27, 564, 150, 18" ElementType="Text" FullSelectorArgument="&lt;wnd aaname='Guarantor Information' /&gt;&lt;wnd aaname='GT Mailing Address:' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='Guarantor Information' /&gt;&lt;wnd aaname='GT Mailing Address:' check:text='GT Mailing Address:' /&gt;" Guid="e227cbd6-98ab-4ba0-b362-2d84bfc4be6a" SearchSteps="Selector, FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="8dc6dbba33f5262bcfc013fe5551cf8a.png" xmlns="">0yfHmJx-jpECxc3JTK3F6tw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Patient's Relationship …",
+  "Type": "Element",
+  "TaxonomyType": "Dropdown",
+  "Id": "byxl28Oe0UGQDTNVg_YjAQ",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/byxl28Oe0UGQDTNVg_YjAQ",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/PI30576V7kS7j8N3xTHcAw",
+  "Created": "2025-06-16T11:25:23.8063977Z",
+  "Updated": "2025-06-16T11:25:23.8063977Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

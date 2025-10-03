@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Work Extension",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "EcO-Jv81oECXw1FqEUK8Jw",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/EcO-Jv81oECXw1FqEUK8Jw",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/PI30576V7kS7j8N3xTHcAw",
+  "Created": "2025-06-16T20:03:16.034046Z",
+  "Updated": "2025-06-16T20:03:16.034046Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

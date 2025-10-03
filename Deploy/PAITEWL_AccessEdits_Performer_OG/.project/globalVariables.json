@@ -1,0 +1,42 @@
+[
+  {
+    "Constant": false,
+    "Name": "str_glblPMofficeApplicationPath",
+    "TypeFullyQualifiedName": "System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e",
+    "UnresolvedTypeFullyQualifiedName": null,
+    "Expression": "\"C:\\Program Files\\Cerner\\pmoffice.exe\"",
+    "IsLiteral": false
+  },
+  {
+    "Constant": false,
+    "Name": "str_glblRevenueCycleApplicationPath",
+    "TypeFullyQualifiedName": "System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e",
+    "UnresolvedTypeFullyQualifiedName": null,
+    "Expression": "\"C:\\Program Files\\Cerner\\RevenueCycle\\revenuecycle.exe\"",
+    "IsLiteral": false
+  },
+  {
+    "Constant": false,
+    "Name": "str_glblScreenshotPath",
+    "TypeFullyQualifiedName": "System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e",
+    "UnresolvedTypeFullyQualifiedName": null,
+    "Expression": "Nothing",
+    "IsLiteral": false
+  },
+  {
+    "Constant": false,
+    "Name": "str_glblAccessHimApplicationPath",
+    "TypeFullyQualifiedName": "System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e",
+    "UnresolvedTypeFullyQualifiedName": null,
+    "Expression": "\"C:\\Program Files\\Java\\jdk11\\bin\\javaw.exe\"",
+    "IsLiteral": false
+  },
+  {
+    "Constant": false,
+    "Name": "str_glblCernerApplicationPath",
+    "TypeFullyQualifiedName": "System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e",
+    "UnresolvedTypeFullyQualifiedName": null,
+    "Expression": "\"C:\\Program Files\\Cerner\\cernserver.exe\"",
+    "IsLiteral": false
+  }
+]

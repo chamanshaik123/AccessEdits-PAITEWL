@@ -1,0 +1,15 @@
+﻿{
+  "Name": "PMOffice: Access Management",
+  "Type": "App",
+  "Id": "mfEdb7vJTU2vYK3hNh0MVg",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/mfEdb7vJTU2vYK3hNh0MVg",
+  "Created": "2025-06-02T15:10:32.7649172Z",
+  "Updated": "2025-06-02T15:13:45.5943502Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

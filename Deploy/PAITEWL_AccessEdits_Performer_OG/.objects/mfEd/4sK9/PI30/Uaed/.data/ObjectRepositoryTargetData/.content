@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="rz5yX6GQQ0KSluX5WjcZQQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="df37accf-9434-411d-8136-0a1cb0279679" CvElementArea="107, 139, 93, 27" CvTextArea="141, 148, 22, 11" CvTextArgument="Yes" CvType="Button" DesignTimeRectangle="107, 139, 93, 27" DesignTimeScaleFactor="1" ElementType="Button" FullSelectorArgument="&lt;wnd ctrlname='cernerStyledTableLayoutPanel1' /&gt;&lt;wnd ctrlname='cernerStyledFlowLayoutPanel1' /&gt;&lt;wnd ctrlname='cmdYes' /&gt;" FuzzySelectorArgument="&lt;wnd ctrlname='cernerStyledTableLayoutPanel1' /&gt;&lt;wnd ctrlname='cernerStyledFlowLayoutPanel1' /&gt;&lt;wnd ctrlname='cmdYes' check:text='Yes' /&gt;" Guid="89e8be17-4f49-470d-81e1-2385a78a066b" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmErrorMsg' isremoteapp='1' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="e1128a0c345f449a7cdbf9bbbf967a14.png" xmlns="">0hhQJs8qlY0SPSK_MyAToAA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

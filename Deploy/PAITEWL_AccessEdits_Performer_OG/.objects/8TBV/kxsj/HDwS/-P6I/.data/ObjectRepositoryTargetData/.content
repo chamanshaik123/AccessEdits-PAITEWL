@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="V7ywFg6AYke2nUIFyp2sYw" Reference="J-GH-OIaQEaHiNcjAacQKw/-P6IOoSKR0WI3zpzr-mpUg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="90ad7ba4-eca1-40d1-9317-daacba57118f" CvElementArea="405, 461, 93, 24" CvType="InputBox" DesignTimeRectangle="406, 461, 82, 24" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl class='IccMaskedEdit' aaname='' tag='INPUT' type='text' /&gt;" Guid="302a51b8-4280-4919-bdd4-06ee4d0b3d3c" ImageBase64="" IsResponsive="True" ScopeSelectorArgument="&lt;html app='revenuecycle.exe' isremoteapp='1' title='RevElate' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="1">
+          <Target CVScreenId="fbb4217f-d1ed-4d6d-a519-738483a9cb4b" CvTextArea="82, 466, 156, 12" CvTextArgument="Sub-Encounter Begin Date:" CvType="Text" DesignTimeRectangle="18, 459, 222, 28" ElementType="Cell" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='' class='' tag='TD' aaname='Sub-Encounter Begin Date: ' /&gt;" Guid="d4187422-aba6-49ce-bc84-cc756aef928f" ImageBase64="" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="b236928d285ecd66617202483d710470.png" xmlns="">0WRmqEIMC2UazQ9bWRmDzsg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

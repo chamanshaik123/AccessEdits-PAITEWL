@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Mw3cF8TlZ0ui54714ONymA" Reference="J-GH-OIaQEaHiNcjAacQKw/6zbmPFP5o02Kmz8xMuwAwg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="fc86acb5-69cd-4b99-b921-3ff51e92d007" CvElementArea="168, 6, 13, 15" CvTextArea="34, 7, 94, 15" CvTextArgument="Open Perspective" CvType="ArrowButton" DesignTimeRectangle="3, 3, 183, 22" DesignTimeScaleFactor="1" FullSelectorArgument="&lt;ctrl name='View' role='popup menu' /&gt;&lt;ctrl name='Open Perspective' role='menu item' /&gt;" FuzzySelectorArgument="&lt;ctrl name='View' role='popup menu' /&gt;&lt;ctrl name='Open Perspective' role='menu item' automationid='' check:text='Open Perspective' /&gt;" Guid="03eb5fd3-d8a8-4218-94d9-3bee3b8b750f" ScopeSelectorArgument="&lt;wnd app='javaw.exe' cls='#32768' isremoteapp='1' idx='*' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="427e6958a7efe647c4cb40a49f8d116a.png" xmlns="">0U6HAPFu8VEmuOKJIonYrAg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

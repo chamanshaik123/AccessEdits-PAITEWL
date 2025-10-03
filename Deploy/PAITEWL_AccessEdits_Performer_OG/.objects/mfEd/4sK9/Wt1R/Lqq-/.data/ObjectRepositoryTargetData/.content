@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Fpai-ptlZEK3RiRliYwKIw" Reference="J-GH-OIaQEaHiNcjAacQKw/Lqq-zlcrhU6OxcKdar7Qnw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="78d8dc75-0be4-4ac1-8859-d40b248607c7" DesignTimeRectangle="315, 106, 88, 19" DesignTimeScaleFactor="1" ElementType="ListItem" FullSelectorArgument="[string.Format(&quot;&lt;uia automationid='lvwPersonList' cls='WindowsForms*.SysListView*' /&gt;&lt;uia automationid='ListViewSubItem*' tableCol='1' tableRow='{0}' /&gt;&quot;, CurrentSubscriberIndex)]" Guid="15ad819a-fca5-412d-b961-d83f27900010" ImageBase64="" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmMain' isremoteapp='1' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="5d7d5bb0739e5c0e4faa0e31c85d0ada.png" xmlns="">0e0kQ3UQtm0W8RQa2PIyktA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+    <scg:List x:TypeArguments="ObjectRepositoryVariableData" x:Key="Variables" Capacity="1">
+      <ObjectRepositoryVariableData DefaultValue="1" Name="CurrentSubscriberIndex" />
+    </scg:List>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Person Identifiers",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "ntGfUKC7rEObMk9jmnULJA",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/ntGfUKC7rEObMk9jmnULJA",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/27peo9Y1H0ysTD0cy3b1ZA",
+  "Created": "2025-06-10T11:07:32.4523538Z",
+  "Updated": "2025-06-10T11:07:32.4523538Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

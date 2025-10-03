@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="8ag41TIQj0q9kejjFer9Wg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="b9914236-8c9e-42ad-80f8-d20b0268e363" CvElementArea="454, 580, 202, 25" CvType="InputBox" DesignTimeRectangle="456, 581, 200, 23" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;wnd aaname='Insurance Primary' /&gt;&lt;wnd cls='Windows*EDIT*' casesensitive:cls='false' /&gt;" Guid="7744e87f-f86a-44b1-9815-043c77f2e699" ImageBase64="" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmConversation' isremoteapp='1' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="b9914236-8c9e-42ad-80f8-d20b0268e363" CvTextArea="457, 565, 66, 14" CvTextArgument="Occupation:" CvType="Text" DesignTimeRectangle="455, 564, 198, 18" ElementType="Text" FullSelectorArgument="&lt;wnd aaname='Insurance Primary' /&gt;&lt;wnd aaname='Occupation:' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='Insurance Primary' /&gt;&lt;wnd aaname='Occupation:' check:text='Occupation:' /&gt;" Guid="f3bda89a-b93e-4dc2-964f-8b9c94904afe" SearchSteps="Selector, FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="5d8cadb84b840770f7a9d11e066fd227.png" xmlns="">0YxFhlfIE806pKyocVn_CaQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

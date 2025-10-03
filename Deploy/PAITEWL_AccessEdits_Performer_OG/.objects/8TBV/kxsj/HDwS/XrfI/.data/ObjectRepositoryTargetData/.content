@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="u0GHnYkiEkC9meMbgbZbAQ" Reference="J-GH-OIaQEaHiNcjAacQKw/XrfIZWAylkKcZzLRQbbzeQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="a32c7f57-6dbd-40fd-9cd1-d9eb3b2a8b2d" DesignTimeRectangle="826, 73, 36, 22" DesignTimeScaleFactor="1" ElementType="Button" FullSelectorArgument="&lt;webctrl tag='BUTTON' aaname='*Find*Employer*' rowName='Employer:*' /&gt;" Guid="38098c74-e9b5-4035-b162-b28d9bbca7fe" ImageBase64="" ScopeSelectorArgument="&lt;html app='revenuecycle.exe' isremoteapp='1' title='RevElate' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="2b29f6cdc5b6ecf401f4abd4930ea8bf.png" xmlns="">0FOiJD173Ekm-xSf_LcDCdA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

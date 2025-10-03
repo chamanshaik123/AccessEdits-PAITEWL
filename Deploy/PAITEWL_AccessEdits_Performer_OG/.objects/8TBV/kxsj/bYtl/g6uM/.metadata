@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Click File from Header_CheckAppState",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "g6uMGd0cwEGcZ7xNjfotCA",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/g6uMGd0cwEGcZ7xNjfotCA",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/bYtle0nd80K9uRyek1mdng",
+  "Created": "2025-07-21T05:45:38.0981374Z",
+  "Updated": "2025-07-22T04:00:13.1013369Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

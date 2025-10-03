@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Coverage Summary Check",
+  "Type": "Screen",
+  "Id": "N5hior_MHEWIs3MsUbdrAg",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/N5hior_MHEWIs3MsUbdrAg",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/4sK9xLjPq02V3Ja30ctv1Q",
+  "Created": "2025-07-01T09:57:28.8378443Z",
+  "Updated": "2025-07-01T09:57:28.8378443Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Sex",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "NkLDSnrgbk-t0hfxO-z0lA",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/NkLDSnrgbk-t0hfxO-z0lA",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/PI30576V7kS7j8N3xTHcAw",
+  "Created": "2025-06-17T19:00:44.3112872Z",
+  "Updated": "2025-06-17T19:00:44.3112872Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

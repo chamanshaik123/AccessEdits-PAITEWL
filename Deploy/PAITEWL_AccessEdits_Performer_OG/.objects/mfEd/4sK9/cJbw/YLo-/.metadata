@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Conversation AddModify…",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "YLo-A12FBE67o4rlGNFYrA",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/YLo-A12FBE67o4rlGNFYrA",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/cJbwXtvmtUi0cI95ppzw5w",
+  "Created": "2025-06-02T17:32:21.6045009Z",
+  "Updated": "2025-06-02T17:33:44.4353723Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

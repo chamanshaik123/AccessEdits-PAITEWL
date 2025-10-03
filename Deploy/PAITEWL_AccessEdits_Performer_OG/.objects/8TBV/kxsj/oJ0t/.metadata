@@ -1,0 +1,16 @@
+﻿{
+  "Name": "RevElate -- Webpage Dialog Revise Encounter",
+  "Type": "Screen",
+  "Id": "oJ0tcwztNkizksNj8Sll1Q",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/oJ0tcwztNkizksNj8Sll1Q",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/kxsjbC1RGEu4c5cQfzK8Pw",
+  "Created": "2025-06-24T12:54:16.3000582Z",
+  "Updated": "2025-07-08T07:05:52.7303936Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

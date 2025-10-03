@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="cMVLDCpTUk6DVCEO4ZBnqg" Reference="J-GH-OIaQEaHiNcjAacQKw/B2kQQ16-FUygtp0VNQlolg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="45, 122, 194, 18" DesignTimeScaleFactor="1" FullSelectorArgument="[&quot;&lt;webctrl parentid='EmpHistGrid*cell*Employer*&quot;+int_EmployementRowCounter.ToString+&quot;' tableCol='1' tag='DIV' /&gt;&quot;]" Guid="9f410acd-f89d-4a8a-8e1b-e55ba24a78aa" ScopeSelectorArgument="&lt;html app='revenuecycle.exe' isremoteapp='1' title='RevElate' /&gt;" SearchSteps="Selector" Version="V4" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="3d9f39d32ce697202646872ada9ac90e.png" xmlns="">0xyywkP0KM0O3qFmzojB5iw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

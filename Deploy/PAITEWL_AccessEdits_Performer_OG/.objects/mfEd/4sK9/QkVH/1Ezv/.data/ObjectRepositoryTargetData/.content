@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="VBdWSMXmQEeFmCIrinfr-A" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="1409, 674, 17, 84" DesignTimeScaleFactor="1" FullSelectorArgument="&lt;wnd title='*atient*nf*' aaname='*atient*nf*' /&gt;&lt;wnd cls='*indowsForm*Window*' /&gt;&lt;ctrl automationid='*on*lient*ertical*crollBa*' name='*ertical*' /&gt;&lt;ctrl automationid='*croll*ar*humb*' name='*ositio*' /&gt;" FuzzySelectorArgument="&lt;wnd title='*atient*nf*' aaname='*atient*nf*' /&gt;&lt;wnd cls='*indowsForm*Window*' /&gt;&lt;ctrl automationid='*on*lient*ertical*crollBa*' name='*ertical*' /&gt;&lt;ctrl automationid='*croll*ar*humb*' name='*ositio*' role='indicator' check:text='Position' /&gt;" Guid="52442863-9e1d-42c3-b691-baff62d98752" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmConversation' isremoteapp='1' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="65ff714dd98ab6830ebb14ad9b970f39.png" xmlns="">0bPfseIoUYki8GDf-Kp1KtA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">MouseScroll</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,17 @@
+﻿{
+  "Name": "HealthPlan Name Click By Plan Name",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "Z2d0ThnB_0KiKMGNnb5EbQ",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/Z2d0ThnB_0KiKMGNnb5EbQ",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/PI30576V7kS7j8N3xTHcAw",
+  "Created": "2025-06-18T18:11:05.1482691Z",
+  "Updated": "2025-06-18T18:11:28.3164634Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

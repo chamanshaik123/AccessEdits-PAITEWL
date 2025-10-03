@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Date of Birth Patient PN number",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "l0Uk2-nk9UWDI3_hVvLE2A",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/l0Uk2-nk9UWDI3_hVvLE2A",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/PI30576V7kS7j8N3xTHcAw",
+  "Created": "2025-06-17T13:55:43.8136983Z",
+  "Updated": "2025-06-17T14:00:44.9975457Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Change View to RevElate Dialog box",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "RAlbEat-u0CxEfY3si5ISg",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/RAlbEat-u0CxEfY3si5ISg",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/hUH3V7jZaEeHMzy45_qEPg",
+  "Created": "2025-06-23T12:11:56.1661538Z",
+  "Updated": "2025-06-23T21:10:19.8959042Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

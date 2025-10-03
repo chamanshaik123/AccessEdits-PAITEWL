@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="yCeS7KiUhUCMgp89lKEOUg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="a1a093ca-5240-4a11-905a-6080d8039e03" CvTextArea="35, 72, 111, 12" CvTextArgument="Remove Expired Plan" CvType="Text" DesignTimeRectangle="0, 68, 350, 22" DesignTimeScaleFactor="1" FullSelectorArgument="&lt;ctrl name='DropDown' role='popup menu' /&gt;&lt;ctrl name='Remove Expired Plan' role='menu item' /&gt;" FuzzySelectorArgument="&lt;ctrl name='DropDown' role='popup menu' /&gt;&lt;ctrl name='Remove Expired Plan' role='menu item' automationid='' check:fulltext='Remove Expired Plan' /&gt;" Guid="9acce864-685c-4045-911d-0e83bc4630a7" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='mnuCOB' isremoteapp='1' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="35db8dd1f4e69e5b731f8a7d4a77870e.png" xmlns="">0yv9BPlvbD06l9L-s_wlPeA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

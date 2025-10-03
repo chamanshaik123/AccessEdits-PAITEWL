@@ -1,0 +1,14 @@
+﻿{
+  "Name": "RetirementDisability D…",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "-KymkOL7tE-9E0BmMVuHEg",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/-KymkOL7tE-9E0BmMVuHEg",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/PI30576V7kS7j8N3xTHcAw",
+  "Created": "2025-08-24T14:15:42.453817Z",
+  "Updated": "2025-08-24T14:15:42.453817Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="oOUXfJ6_LEqgoNX3zRAPLg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="82193aef-621f-413f-b138-69ad2ecfeccb" CvElementArea="403, 288, 172, 23" CvType="InputBox" DesignTimeRectangle="404, 289, 170, 21" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;wnd cls='Edit' /&gt;" Guid="dd2451c0-c547-46a0-b8f3-69a90a6017f3" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='javaw.exe' cls='SWT_Window0' isremoteapp='1' title='AccessHIM - Registration Services' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="82193aef-621f-413f-b138-69ad2ecfeccb" CvTextArea="403, 270, 93, 12" CvTextArgument="Person Identifiers" CvType="Text" DesignTimeRectangle="404, 269, 170, 15" ElementType="Text" FullSelectorArgument="&lt;wnd cls='Static' title='?erson*dentifiers' /&gt;" FuzzySelectorArgument="&lt;wnd cls='Static' title='?erson*dentifiers' check:text='Person Identifiers' /&gt;" Guid="9e0b972f-8ff5-43dc-8b10-51bf216e9364" SearchSteps="Selector, FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="5725320cb1086fcb9a87a30be9f2e79d.png" xmlns="">0ySwtAmJCmEuvX4K_dtNNsg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

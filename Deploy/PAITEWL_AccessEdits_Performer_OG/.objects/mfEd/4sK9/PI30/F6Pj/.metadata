@@ -1,0 +1,14 @@
+﻿{
+  "Name": "GT Addr - Same (s) or C…",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "F6PjO1axYkqeK53H5YF6xw",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/F6PjO1axYkqeK53H5YF6xw",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/PI30576V7kS7j8N3xTHcAw",
+  "Created": "2025-07-12T15:55:33.2149606Z",
+  "Updated": "2025-07-12T15:55:33.2149606Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

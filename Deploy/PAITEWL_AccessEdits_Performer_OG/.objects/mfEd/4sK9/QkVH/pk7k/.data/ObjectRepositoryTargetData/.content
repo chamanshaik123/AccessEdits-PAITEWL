@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="SMRgYSXGb0yMlmPW8hJ9Kg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="60af017c-ff7d-47de-b62b-9096a41f2e7f" CvElementArea="27, 756, 201, 25" CvType="InputBox" DesignTimeRectangle="28, 757, 200, 23" DesignTimeScaleFactor="1" ElementType="DropDown" FuzzySelectorArgument="&lt;wnd aaname='Person  Encounter Info' /&gt;&lt;wnd ctrlname='cstlpCombo' /&gt;&lt;wnd ctrlname='cboCombo' /&gt;&lt;ctrl role='combo box' automationid='' /&gt;" Guid="57422fd8-fae7-46b0-b984-97626e483c86" ImageBase64="" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmConversation' isremoteapp='1' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="60af017c-ff7d-47de-b62b-9096a41f2e7f" CvTextArea="29, 741, 118, 15" CvTextArgument="Discharge Disposition:" CvType="Text" DesignTimeRectangle="27, 740, 198, 18" ElementType="Text" FullSelectorArgument="&lt;wnd aaname='Person  Encounter Info' /&gt;&lt;wnd aaname='Discharge Disposition:' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='Person  Encounter Info' /&gt;&lt;wnd aaname='Discharge Disposition:' check:text='Discharge Disposition:' /&gt;" Guid="b8996f1f-c80a-4507-954b-3850b889d016" SearchSteps="Selector, FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="8d745b72389868d907b3aa0267158abb.png" xmlns="">0bsEIVlgNvkK6kAO66tom5A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">SelectItem</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

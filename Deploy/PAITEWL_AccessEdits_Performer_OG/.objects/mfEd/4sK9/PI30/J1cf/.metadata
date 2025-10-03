@@ -1,0 +1,14 @@
+﻿{
+  "Name": "MobilePager Number",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "J1cf7mvg_EydTBUuxq7LNw",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/J1cf7mvg_EydTBUuxq7LNw",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/PI30576V7kS7j8N3xTHcAw",
+  "Created": "2025-06-16T19:59:36.6042908Z",
+  "Updated": "2025-06-16T19:59:36.6042908Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

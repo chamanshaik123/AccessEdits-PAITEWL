@@ -1,0 +1,297 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="PMOffice_GetAddress" this:PMOffice_GetAddress.in_strPrefix="Test" this:PMOffice_GetAddress.in_dictBasicDetails="[New Dictionary(Of String, String) From { { &quot;TestStreetAddress&quot;,&quot;165 DICKSON LN&quot;},{&quot;TestStreetAddress2&quot;,&quot;&quot;},{&quot;TestZipCode&quot;,&quot;25312-6245&quot;},{&quot;TestCity&quot;,&quot;CHARLESTON&quot;},{&quot;TestState&quot;,&quot;WV&quot;},{&quot;TestCounty&quot;,&quot;Kanawha&quot;},&#xD;&#xA;  {&#xD;&#xA;    &quot;TestCountry&quot;,&#xD;&#xA;    &quot;US&quot; &#xD;&#xA;  }&#xD;&#xA;}]" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:this="clr-namespace:" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <x:Members>
+    <x:Property Name="in_strPrefix" Type="InArgument(x:String)" />
+    <x:Property Name="in_dictBasicDetails" Type="InArgument(scg:Dictionary(x:String, x:String))" />
+  </x:Members>
+  <sap2010:WorkflowViewState.IdRef>ActivityBuilder_1</sap2010:WorkflowViewState.IdRef>
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Services.RuntimeAnalyze</x:String>
+      <x:String>System.Activities.Runtime.Collections</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Models</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>UiPath.Platform.ResourceHandling</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Testing.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Linq.Parallel</AssemblyReference>
+      <AssemblyReference>System.Collections.Immutable</AssemblyReference>
+      <AssemblyReference>System.Linq.Queryable</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization</AssemblyReference>
+      <AssemblyReference>System.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.ServiceModel.Activities</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence sap:VirtualizedContainerService.HintSize="1060,2244" sap2010:WorkflowViewState.IdRef="Sequence_53">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Formatted Address Form" sap:VirtualizedContainerService.HintSize="450,2221" sap2010:WorkflowViewState.IdRef="NApplicationCard_7" ScopeGuid="b0be04d3-eb87-432a-8fb2-bbed0b7c5936" Version="V2">
+      <uix:NApplicationCard.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="416,1907" sap2010:WorkflowViewState.IdRef="Sequence_52">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <uix:NSetText DisplayName="Set Text 'Street Address GT MA'" sap:VirtualizedContainerService.HintSize="382,194" sap2010:WorkflowViewState.IdRef="NSetText_1" ScopeIdentifier="b0be04d3-eb87-432a-8fb2-bbed0b7c5936" Text="[in_dictBasicDetails(in_strPrefix+&quot;StreetAddress&quot;)]" Version="V4">
+              <uix:NSetText.Target>
+                <uix:TargetAnchorable CVScreenId="5ff9b157-bc82-40eb-8186-9267f5ef5851" ContentHash="2vI_UnP_zESoGPHKYAavJA" CvElementArea="22, 117, 277, 24" CvType="InputBox" DesignTimeRectangle="22, 117, 277, 23" DesignTimeScaleFactor="1" ElementType="InputBox" FullSelectorArgument="&lt;wnd cls='WindowsForms1?.EDIT.*' /&gt;" FuzzySelectorArgument="&lt;wnd cls='WindowsForms1?.EDIT.*' /&gt;" Guid="d2e16d4b-eb5a-492b-95c7-336b52d6ca67" InformativeScreenshot="fcc844ce8494e693321f7c033bb02cb0.png" IsResponsive="True" Reference="J-GH-OIaQEaHiNcjAacQKw/lKBcrOgM7kqG7ewnKVZFEg" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmFlexForm' isremoteapp='1' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target CVScreenId="5ff9b157-bc82-40eb-8186-9267f5ef5851" CvTextArea="19, 102, 91, 12" CvTextArgument="* Street Address:" CvType="Text" DesignTimeRectangle="19, 100, 277, 17" ElementType="Text" FullSelectorArgument="&lt;wnd aaname='Street Address:' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='Street Address:' check:text='Street Address:' /&gt;" Guid="699a3ef6-a1ff-408f-8841-f7735c308fbb" SearchSteps="Selector, FuzzySelector, CV" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NSetText.Target>
+            </uix:NSetText>
+            <uix:NSetText DisplayName="Set Text 'Street Address2Appt Nu…'" sap:VirtualizedContainerService.HintSize="382,194" sap2010:WorkflowViewState.IdRef="NSetText_2" ScopeIdentifier="b0be04d3-eb87-432a-8fb2-bbed0b7c5936" Text="[in_dictBasicDetails(in_strPrefix+&quot;StreetAddress2&quot;)]" Version="V4">
+              <uix:NSetText.Target>
+                <uix:TargetAnchorable CVScreenId="dd4ae91c-069d-4606-84c1-09fe85de9d93" ContentHash="sywIYH5fE0C-pFTC3hWcKg" CvElementArea="21, 166, 278, 25" CvType="InputBox" DesignTimeRectangle="22, 167, 277, 23" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;wnd cls='WindowsForms1?.EDIT.*' /&gt;" Guid="b1c0d57e-c040-46fb-ab60-3b559cc37cb0" ImageBase64="" InformativeScreenshot="b1c5fa2c5cb1ae9875b644bcfdf81945.png" IsResponsive="True" Reference="J-GH-OIaQEaHiNcjAacQKw/Fy7XtcOXLEOe5twVrRIswg" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmFlexForm' isremoteapp='1' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target CVScreenId="dd4ae91c-069d-4606-84c1-09fe85de9d93" CvTextArea="21, 152, 165, 12" CvTextArgument="Street Address2/Appt Number:" CvType="Text" DesignTimeRectangle="19, 150, 277, 17" ElementType="Text" FullSelectorArgument="&lt;wnd aaname='Street Address2?Appt Number:' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='Street Address2?Appt Number:' check:text='Street Address2/Appt Number:' /&gt;" Guid="8b4b8754-4638-47d8-bf02-32db2a324fd6" SearchSteps="Selector, FuzzySelector, CV" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NSetText.Target>
+            </uix:NSetText>
+            <uix:NSetText DisplayName="Set Text 'Zipcode'" sap:VirtualizedContainerService.HintSize="382,194" sap2010:WorkflowViewState.IdRef="NSetText_3" ScopeIdentifier="b0be04d3-eb87-432a-8fb2-bbed0b7c5936" Text="[in_dictBasicDetails(in_strPrefix+&quot;ZipCode&quot;)]" Version="V4">
+              <uix:NSetText.Target>
+                <uix:TargetAnchorable CVScreenId="352a4ce4-f423-4b9e-ab34-8597ec6c3216" ContentHash="5DJ0lAOuJEGDkiLZD4cFKg" CvElementArea="22, 216, 277, 24" CvType="InputBox" DesignTimeRectangle="22, 217, 277, 23" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;wnd cls='WindowsForms1?.EDIT.*' /&gt;" Guid="2567fbd1-7b2b-48a6-819c-b6151d06f570" ImageBase64="" InformativeScreenshot="7b405ecf389dee2c8ebdbbcb1d008014.png" IsResponsive="True" Reference="J-GH-OIaQEaHiNcjAacQKw/Y9_RreUxK0uSCwvQynR0ng" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmFlexForm' isremoteapp='1' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target CVScreenId="352a4ce4-f423-4b9e-ab34-8597ec6c3216" CvTextArea="21, 202, 48, 14" CvTextArgument="Zipcode:" CvType="Text" DesignTimeRectangle="19, 200, 277, 17" ElementType="Text" FullSelectorArgument="&lt;wnd aaname='Zipcode:' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='Zipcode:' check:text='Zipcode:' /&gt;" Guid="fb38cb1f-173b-4a97-8875-921b8844a247" SearchSteps="Selector, FuzzySelector, CV" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NSetText.Target>
+            </uix:NSetText>
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'Zipcode'" EmptyFieldMode="None" sap:VirtualizedContainerService.HintSize="382,250" sap2010:WorkflowViewState.IdRef="NTypeInto_1" ScopeIdentifier="b0be04d3-eb87-432a-8fb2-bbed0b7c5936" Text="%[k(Enter)]" Version="V4">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable CVScreenId="352a4ce4-f423-4b9e-ab34-8597ec6c3216" ContentHash="5DJ0lAOuJEGDkiLZD4cFKg" CvElementArea="22, 216, 277, 24" CvType="InputBox" DesignTimeRectangle="22, 217, 277, 23" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;wnd cls='WindowsForms1?.EDIT.*' /&gt;" Guid="2567fbd1-7b2b-48a6-819c-b6151d06f570" ImageBase64="" InformativeScreenshot="7b405ecf389dee2c8ebdbbcb1d008014.png" IsResponsive="True" Reference="J-GH-OIaQEaHiNcjAacQKw/Y9_RreUxK0uSCwvQynR0ng" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmFlexForm' isremoteapp='1' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target CVScreenId="352a4ce4-f423-4b9e-ab34-8597ec6c3216" CvTextArea="21, 202, 48, 14" CvTextArgument="Zipcode:" CvType="Text" DesignTimeRectangle="19, 200, 277, 17" ElementType="Text" FullSelectorArgument="&lt;wnd aaname='Zipcode:' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='Zipcode:' check:text='Zipcode:' /&gt;" Guid="fb38cb1f-173b-4a97-8875-921b8844a247" SearchSteps="Selector, FuzzySelector, CV" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NTypeInto.Target>
+            </uix:NTypeInto>
+            <uix:NSetText DisplayName="Set Text 'City'" sap:VirtualizedContainerService.HintSize="382,194" sap2010:WorkflowViewState.IdRef="NSetText_4" ScopeIdentifier="b0be04d3-eb87-432a-8fb2-bbed0b7c5936" Text="[in_dictBasicDetails(in_strPrefix+&quot;City&quot;)]" Version="V4">
+              <uix:NSetText.Target>
+                <uix:TargetAnchorable CVScreenId="4e31e7d4-52ce-4f11-a2c0-cb5510092972" ContentHash="XQGknfHQL0GbsgACrA8Vlw" CvElementArea="22, 266, 276, 24" CvType="InputBox" DesignTimeRectangle="22, 267, 277, 23" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;wnd cls='WindowsForms1?.EDIT.*' /&gt;" Guid="3cccd707-27bb-498e-bfc0-846b72f58de3" ImageBase64="" InformativeScreenshot="1b2a20c212c1f801e7aa75c3c391cc32.png" IsResponsive="True" Reference="J-GH-OIaQEaHiNcjAacQKw/rpqffvRvAkq2vWgZ8Hg7Qw" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmFlexForm' isremoteapp='1' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target CVScreenId="4e31e7d4-52ce-4f11-a2c0-cb5510092972" CvTextArea="21, 252, 23, 14" CvTextArgument="City:" CvType="Text" DesignTimeRectangle="19, 250, 277, 17" ElementType="Text" FullSelectorArgument="&lt;wnd aaname='City:' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='City:' check:text='City:' /&gt;" Guid="199c5bb1-5ef9-47ec-bd17-e64bd7150775" SearchSteps="Selector, FuzzySelector, CV" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NSetText.Target>
+            </uix:NSetText>
+            <uix:NSetText DisplayName="Set Text 'State (C)'" sap:VirtualizedContainerService.HintSize="382,194" sap2010:WorkflowViewState.IdRef="NSetText_5" ScopeIdentifier="b0be04d3-eb87-432a-8fb2-bbed0b7c5936" Text="[in_dictBasicDetails(in_strPrefix+&quot;State&quot;)]" Version="V4">
+              <uix:NSetText.Target>
+                <uix:TargetAnchorable CVScreenId="e5c81a71-9a39-4acb-be62-70cf99c319ea" ContentHash="xfzibv1_B0qUY2bHPCKiEg" CvElementArea="22, 316, 276, 23" CvType="InputBox" DesignTimeRectangle="25, 320, 254, 16" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;wnd cls='Edit' /&gt;" Guid="22b63e31-5a4e-4909-b9d9-905568269cc6" ImageBase64="" InformativeScreenshot="495c5fb7caef1b5f13094e60442ec9dd.png" IsResponsive="True" Reference="J-GH-OIaQEaHiNcjAacQKw/58pOVhTDIkOI_4Q_OuVoxw" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmFlexForm' isremoteapp='1' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target CVScreenId="e5c81a71-9a39-4acb-be62-70cf99c319ea" CvTextArea="21, 302, 51, 14" CvTextArgument="State (C):" CvType="Text" DesignTimeRectangle="19, 300, 277, 17" ElementType="Text" FullSelectorArgument="&lt;wnd aaname='State*C?:' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='State*C?:' check:text='State (C):' /&gt;" Guid="5a6a900e-05fc-48f0-9da7-92f14a701448" SearchSteps="Selector, FuzzySelector, CV" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NSetText.Target>
+            </uix:NSetText>
+            <uix:NSetText DisplayName="Set Text 'County (C)'" sap:VirtualizedContainerService.HintSize="382,194" sap2010:WorkflowViewState.IdRef="NSetText_6" ScopeIdentifier="b0be04d3-eb87-432a-8fb2-bbed0b7c5936" Text="[in_dictBasicDetails(in_strPrefix+&quot;County&quot;)]" Version="V4">
+              <uix:NSetText.Target>
+                <uix:TargetAnchorable CVScreenId="7c272e41-2b40-4529-b842-1f26c1377cc0" ContentHash="EbuL1nL2g0Kl0adIPWI66A" CvElementArea="22, 295, 277, 23" CvType="InputBox" DesignTimeRectangle="25, 298, 254, 16" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;wnd cls='Edit' /&gt;" Guid="dbc32994-f795-4d49-8413-5182bdce2854" ImageBase64="" InformativeScreenshot="8910d0c03405fbb7d5b6d3727d391252.png" IsResponsive="True" Reference="J-GH-OIaQEaHiNcjAacQKw/FkLG-iCQCUKyuQmmjMbJwg" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmFlexForm' isremoteapp='1' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target CVScreenId="7c272e41-2b40-4529-b842-1f26c1377cc0" CvTextArea="21, 280, 60, 14" CvTextArgument="County (C):" CvType="Text" DesignTimeRectangle="19, 278, 277, 17" ElementType="Text" FullSelectorArgument="&lt;wnd aaname='County*C?:' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='County*C?:' check:text='County (C):' /&gt;" Guid="53745226-23a5-44ef-b4fa-628549116fdd" SearchSteps="Selector, FuzzySelector, CV" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NSetText.Target>
+            </uix:NSetText>
+            <uix:NSetText DisplayName="Set Text 'Country (C)'" sap:VirtualizedContainerService.HintSize="382,194" sap2010:WorkflowViewState.IdRef="NSetText_7" ScopeIdentifier="b0be04d3-eb87-432a-8fb2-bbed0b7c5936" Text="[in_dictBasicDetails(in_strPrefix+&quot;Country&quot;)]" Version="V4">
+              <uix:NSetText.Target>
+                <uix:TargetAnchorable CVScreenId="3deb8f3a-5252-4e06-87b6-14fb21891021" ContentHash="i9BBLtKEdEyNf_b5WwGX7Q" CvElementArea="22, 319, 277, 23" CvType="InputBox" DesignTimeRectangle="25, 323, 254, 16" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;wnd cls='Edit' /&gt;" Guid="b7105470-7c6b-4687-9a0c-34f74f74af0b" ImageBase64="" InformativeScreenshot="a61577c2ffc0f3c2643d66e89d7b9fbc.png" IsResponsive="True" Reference="J-GH-OIaQEaHiNcjAacQKw/bxfIabH2vEmB-qjnBOkKtg" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmFlexForm' isremoteapp='1' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target CVScreenId="3deb8f3a-5252-4e06-87b6-14fb21891021" CvTextArea="21, 305, 64, 14" CvTextArgument="Country (C):" CvType="Text" DesignTimeRectangle="19, 303, 277, 17" ElementType="Text" FullSelectorArgument="&lt;wnd aaname='Country*C?:' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='Country*C?:' check:text='Country (C):' /&gt;" Guid="31b517b0-70ba-4390-9a80-2c309332e1f2" SearchSteps="Selector, FuzzySelector, CV" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NSetText.Target>
+            </uix:NSetText>
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'OK'" sap:VirtualizedContainerService.HintSize="382,189" sap2010:WorkflowViewState.IdRef="NClick_2" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="b0be04d3-eb87-432a-8fb2-bbed0b7c5936" Version="V4">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable CVScreenId="3dacf0a7-8812-4150-a2cc-d0910f13947b" ContentHash="cLNF0xwQs0msqa9IlnssTQ" CvElementArea="129, 359, 93, 27" CvTextArea="165, 367, 19, 12" CvTextArgument="OK" CvType="Button" DesignTimeRectangle="129, 359, 93, 27" DesignTimeScaleFactor="1" ElementType="Button" FullSelectorArgument="&lt;ctrl name='OK' role='push button' /&gt;" FuzzySelectorArgument="&lt;ctrl name='OK' role='push button' automationid='' check:text='OK' /&gt;" Guid="0fbc50c9-e09a-4691-aa55-f0b26feb4c30" InformativeScreenshot="28818576614bb7ed3c287be048b2b5da.png" Reference="J-GH-OIaQEaHiNcjAacQKw/Q3FGvJ0XbkOjge4Bpd7gPw" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmFlexForm' isremoteapp='1' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive" />
+              </uix:NClick.Target>
+            </uix:NClick>
+            <uix:NCheckState DisplayName="Check App State '&amp;Yes'" sap:VirtualizedContainerService.HintSize="382,50" sap2010:WorkflowViewState.IdRef="NCheckState_1" ScopeIdentifier="b0be04d3-eb87-432a-8fb2-bbed0b7c5936" Version="V4">
+              <uix:NCheckState.IfExists>
+                <Sequence DisplayName="Target appears" sap:VirtualizedContainerService.HintSize="450,110" sap2010:WorkflowViewState.IdRef="Sequence_57">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Address Validation" sap:VirtualizedContainerService.HintSize="416,50" sap2010:WorkflowViewState.IdRef="NApplicationCard_8" ScopeGuid="7f6abbab-4f29-49d5-b63b-872aa17d2d9a" Version="V2">
+                    <uix:NApplicationCard.Body>
+                      <ActivityAction x:TypeArguments="x:Object">
+                        <ActivityAction.Argument>
+                          <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                        </ActivityAction.Argument>
+                        <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="416,242" sap2010:WorkflowViewState.IdRef="Sequence_56">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click '&amp;Yes'" sap:VirtualizedContainerService.HintSize="382,182" sap2010:WorkflowViewState.IdRef="NClick_3" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="7f6abbab-4f29-49d5-b63b-872aa17d2d9a" Version="V4">
+                            <uix:NClick.Target>
+                              <uix:TargetAnchorable CVScreenId="afc20d6e-a9a0-4f89-b5ff-cf1e8976ed2e" ContentHash="6D8sgmbbGEOGHYQUe_4VDQ" CvElementArea="204, 113, 76, 23" CvTextArea="232, 118, 17, 11" CvTextArgument="Yes" CvType="Button" DesignTimeRectangle="204, 112, 75, 23" DesignTimeScaleFactor="1" ElementType="Button" FullSelectorArgument="&lt;wnd aaname='Yes' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='Yes' check:text='&amp;amp;Yes' /&gt;" Guid="98582191-ae91-4e0c-a596-e89cf03c63bc" InformativeScreenshot="82b78c7e97dd99cb64e8af8934ebc79e.png" Reference="J-GH-OIaQEaHiNcjAacQKw/AlHvE_U7NE2x943QxwWyyQ" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' cls='#32770' isremoteapp='1' title='Address*' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive" />
+                            </uix:NClick.Target>
+                          </uix:NClick>
+                        </Sequence>
+                      </ActivityAction>
+                    </uix:NApplicationCard.Body>
+                    <uix:NApplicationCard.TargetApp>
+                      <uix:TargetApp Area="540, 384, 377, 146" ContentHash="C9EnSIebK0anbqAaOZDadA" FilePath="[str_glblPMofficeApplicationPath]" IconBase64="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" InformativeScreenshot="6ed33fbbb305761976648ff4a7069811.png" Reference="J-GH-OIaQEaHiNcjAacQKw/XjbXMydl7k-muXkGQjheYw" Selector="&lt;wnd app='pmoffice.exe' cls='#32770' isremoteapp='1' title='Address Validation' /&gt;" Title="Address Validation" Version="V1" />
+                    </uix:NApplicationCard.TargetApp>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </uix:NApplicationCard>
+                </Sequence>
+              </uix:NCheckState.IfExists>
+              <uix:NCheckState.IfNotExists>
+                <Sequence DisplayName="Target does not appear" sap:VirtualizedContainerService.HintSize="450,91" sap2010:WorkflowViewState.IdRef="Sequence_58">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                </Sequence>
+              </uix:NCheckState.IfNotExists>
+              <uix:NCheckState.Target>
+                <uix:TargetAnchorable CVScreenId="afc20d6e-a9a0-4f89-b5ff-cf1e8976ed2e" ContentHash="6D8sgmbbGEOGHYQUe_4VDQ" CvElementArea="204, 113, 76, 23" CvTextArea="232, 118, 17, 11" CvTextArgument="Yes" CvType="Button" DesignTimeRectangle="204, 112, 75, 23" DesignTimeScaleFactor="1" ElementType="Button" FullSelectorArgument="&lt;wnd aaname='Yes' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='Yes' check:text='&amp;amp;Yes' /&gt;" Guid="98582191-ae91-4e0c-a596-e89cf03c63bc" InformativeScreenshot="82b78c7e97dd99cb64e8af8934ebc79e.png" Reference="J-GH-OIaQEaHiNcjAacQKw/AlHvE_U7NE2x943QxwWyyQ" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' cls='#32770' isremoteapp='1' title='Address*' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive" />
+              </uix:NCheckState.Target>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+            </uix:NCheckState>
+          </Sequence>
+        </ActivityAction>
+      </uix:NApplicationCard.Body>
+      <uix:NApplicationCard.TargetApp>
+        <uix:TargetApp Area="339, 126, 327, 393" ContentHash="mJFFqwwBGU6ZrBRkU7dQ4A" FilePath="[str_glblPMofficeApplicationPath]" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAUiSURBVFhHzZb9T1NnFMf597aIP/jDosYQRTQTNAgIqFMigcxJMHPBCs3I5kymGNeoK/JeKe+g9PZy29IKBXkfAaJABQIFzs733BdKgex2Pyy7ySfnuX255/uct+em/e+umpo+cji6qKrKm8Bbg9YkmhNoSMK9D4fDTTU1bjLcHH3BeShENDSkEwgcTjC4m8C2EArFLYaHN4VgcJM0LcafbYgIw83RF3YMx6q6Td3dq+TxLAhtbXNCa+s0tbRMCE1NUaGhISK8eROi+nqNrSq43e/p9esBEQCqql6lJqCubpju3/dQZWULVVTU0927Liore0Z37jyh27d/pps3HVRU9CPl5/9AeXlldOXKd5SdXUQXL+bS+fPf0rlzZ4VwGFFYZgEuOwLesoAdFrBFT59qLKBJuHfvT0tAaelvVFJSKwKuX39AhYUVIiA3t4RycopZRD6LyKbMzCzKysriVKynLkBRNkREIBAXzDwHg1tCcq7D4XgCmxSJbAmh0Br5/Yv8zE92BbSKgMHBNYPVBAuWLevzfRKwVpTP1r3OgoWizHMElljAC7sCNo0IIHQbFqhoc/e49/u/0MDAPHV2RsjrNQlZtrMzTB0dAXr3bsYQUGdfAJyjJUtLXXTr1mMqKPiJ81vKOS2gM2ey6Pjxr8U5nK2vL9PKyucDxGIrtLgIgVFO44JdAc3W7jyeGavd0GaNjcNsA9JiLle3hN3jCRPRNsXjmwfY2YnTxsYXFjCamgDsHnlV1RUWsio2GRSVoixRb+8kCx7nddRgLGEd5eeEOVIfDQG/2xeA3ZnOzUGCiobFd3COAuvvnzZyHUoiIHR1DXENTLKAebsCGsQJHGMolZQ8p+LiGrp8+XvOfyGdPJnB9yX8G3QBpmSQa2D1H2og/O8EtLdP8vgd4/E7wrUQ4VpA/gd5HZDeRnt5PBrXAEm+k9nd3TFqwBTwxJ4AOEcvq+qSBXJuYjpXlDnq6UGuP3CuRyTfQL83bZBrYJT/N2VXgFvCixyDRBEm6Gk4hwifb5qdzIk18Xr9knvg9Q7y9+OpCcAu4aiioo0Pnj/oxo1f6OrVB3TpUikfLnl0+nQmHTv2lQjRnU5awNnY2KjkPxaL0dTUhERA0yZSE4Awe73jXAdRAf3e2hpihqi5WeFjt5dFIgL7nYPZ2SmpC1woQlPAw4e/2hHwSgQgrHCAUMOCoaH968N2D/r6VLZ6PejrkdQEIPxwDBEAazgzLfD74VS3cGpagLx3dytCR8cAfwYB46kJwC4rK9upvLzeqIPHdO2ag186KqUWLlwoooyMHDp16iylp6fzy4tbRCDck5Pjkv+9GggbAmrtCHCJc+wWh4jOKBORfsYph94HbW2K0NTUJ04weiEAeTevpaUFQ0A0NQFmqFV1RnZm2mRU9aOBfgYg3L29Ph6/GqPKGrMgZQH6w2cETZvlc+AvmWZYo6d7eoIcEZ/kGyDXpk3E6+1lAYhAhAU47QlAhcMJ5gDOgqKiaj4LyvkdL59OnPiGj+Ue3m2I1tZiPPPxLnA4Zg0gGpo2bFdAnewSEcDMB+j7xsYBcfzyZRvnNMKRwXsA8bkfPxKcBagHpCIlAQg72gm53cvzmGWRa/S3ogQkv8Dn0w6lv/89f28KqLYfAb2nUVSwOGiS0QeNDkSYdr8YOIe1LcDheC4FhxrYq3AzAomMMh8SLAgn2GCCDfIzI/TokQ0BTucL/uEzeXnA4WGCKXaQ2iScSVRbwLnTaaMG/tsrLe1vIMxLcm1YF1IAAAAASUVORK5CYII=" InformativeScreenshot="7f7dfa7954307b7e7e20891a54cd8a05.png" Reference="J-GH-OIaQEaHiNcjAacQKw/y-bkU4X6-ku0JqN9sVUqTA" Selector="&lt;wnd app='pmoffice.exe' ctrlname='frmFlexForm' isremoteapp='1' /&gt;" Version="V1" />
+      </uix:NApplicationCard.TargetApp>
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+    </uix:NApplicationCard>
+  </Sequence>
+</Activity>

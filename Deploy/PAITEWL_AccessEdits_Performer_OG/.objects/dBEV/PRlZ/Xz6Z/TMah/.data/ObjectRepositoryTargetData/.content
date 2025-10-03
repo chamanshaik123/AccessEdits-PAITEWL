@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="GMvC5jXXfUWZ4_xiP1guFw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="2e09fd3f-a4bc-403a-ae36-3122d53ae756" CvElementArea="322, 645, 75, 22" CvTextArea="350, 651, 17, 11" CvTextArgument="OK" CvType="Button" DesignTimeRectangle="321, 645, 75, 23" DesignTimeScaleFactor="1" ElementType="Button" FullSelectorArgument="&lt;wnd aaname='OK' cls='Button' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='OK' cls='Button' check:text='OK' /&gt;" Guid="6d7ecb99-8390-4883-98c9-41f2f9bb66d9" ScopeSelectorArgument="&lt;wnd app='accesshim.exe' cls='#32770' isremoteapp='1' title='AccessHIM' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="ee4ec6bc4a6654f1e7c2a425ce8e6943.png" xmlns="">0RH8SjLfB70Sr5wdY-RRntA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

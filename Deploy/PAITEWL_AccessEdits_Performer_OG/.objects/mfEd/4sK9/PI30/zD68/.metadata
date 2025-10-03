@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Patient's RelationshipGT",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "zD685nZbn0WJXmJz8XflQw",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/zD685nZbn0WJXmJz8XflQw",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/PI30576V7kS7j8N3xTHcAw",
+  "Created": "2025-07-12T15:38:48.1594509Z",
+  "Updated": "2025-07-12T17:09:54.0634477Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="g8N_6gcfWkiO0ZD4WDZmWA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="1009, 782, 377, 17" DesignTimeScaleFactor="1" FullSelectorArgument="&lt;wnd aaname='Registration Services' cls='SWT_Window0' /&gt;&lt;wnd aaname='Transaction History' cls='SWT_Window0' /&gt;&lt;wnd aaname='Transaction History' cls='SWT_Window0' /&gt;&lt;wnd aaname='*Person' cls='SWT_Window0' /&gt;&lt;wnd cls='SysListView32' /&gt;&lt;ctrl automationid='NonClientHorizontalScrollBar' /&gt;&lt;ctrl automationid='ScrollbarThumb' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='Registration Services' cls='SWT_Window0' /&gt;&lt;wnd aaname='Transaction History' cls='SWT_Window0' /&gt;&lt;wnd aaname='Transaction History' cls='SWT_Window0' /&gt;&lt;wnd aaname='*Person' cls='SWT_Window0' /&gt;&lt;wnd cls='SysListView32' /&gt;&lt;ctrl automationid='NonClientHorizontalScrollBar' /&gt;&lt;ctrl automationid='ScrollbarThumb' role='indicator' check:text='Position' /&gt;" Guid="48078735-e5bd-4512-a28b-3beb8da67f1b" ScopeSelectorArgument="&lt;wnd app='javaw.exe' cls='SWT_Window0' isremoteapp='1' title='AccessHIM - Registration Services' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="cc6318e099d6e18bddc88ec865de705d.png" xmlns="">0oWbRz6YQpUWT8cA3hvRsZg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">MouseScroll</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

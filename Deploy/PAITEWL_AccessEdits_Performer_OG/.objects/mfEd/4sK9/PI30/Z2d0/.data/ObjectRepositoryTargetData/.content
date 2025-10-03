@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="ioDUJI_D1EavtNmcppCHLA" Reference="J-GH-OIaQEaHiNcjAacQKw/Z2d0ThnB_0KiKMGNnb5EbQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="e0526d82-cceb-4654-a754-3a259f0713b0" DesignTimeRectangle="97, 117, 382, 18" DesignTimeScaleFactor="1" FullSelectorArgument="[&quot;&lt;wnd ctrlname='tlpPlanName' /&gt;&lt;ctrl name='&quot;+in_dictSubscriberBasicDetails(&quot;HealthPlanName&quot;)+&quot;*' role='outline item' /&gt;&quot;]" Guid="754bc0b3-4865-47c7-ac11-571e68a2d3a8" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmHealthPlanSearch' isremoteapp='1' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="09e9a8d4b58272f3927f3f0f9b8f2e28.png" xmlns="">0Xt1ChyZi4EOWmApX2UjNDw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

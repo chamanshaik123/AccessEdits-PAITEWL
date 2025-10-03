@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Person Search Close if any window search open",
+  "Type": "App",
+  "Id": "MpZgAdDQMkSnq_N7JoukWQ",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/MpZgAdDQMkSnq_N7JoukWQ",
+  "Created": "2025-09-09T08:17:15.2899202Z",
+  "Updated": "2025-09-09T08:17:15.2899202Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

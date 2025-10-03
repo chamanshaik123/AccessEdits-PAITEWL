@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Discharge Disposition",
+  "Type": "Element",
+  "TaxonomyType": "Dropdown",
+  "Id": "pk7kMmte2kuBbiI_e2ykVA",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/pk7kMmte2kuBbiI_e2ykVA",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/QkVHpiFG00KBqbs5VvBuFA",
+  "Created": "2025-07-15T20:04:40.9767345Z",
+  "Updated": "2025-07-15T20:04:40.9767345Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

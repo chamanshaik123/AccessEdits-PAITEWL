@@ -1,0 +1,16 @@
+﻿{
+  "Name": "RevElate",
+  "Type": "Screen",
+  "Id": "TZzuknXvlEyULSPLqj0aWQ",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/TZzuknXvlEyULSPLqj0aWQ",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/kxsjbC1RGEu4c5cQfzK8Pw",
+  "Created": "2025-06-23T12:10:19.2656403Z",
+  "Updated": "2025-06-23T12:11:13.4490078Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Click Refresh for PatientHeader not Found",
+  "Type": "Element",
+  "TaxonomyType": "Icon",
+  "Id": "YloNNx4Cf0So7L1QuiWXMA",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/YloNNx4Cf0So7L1QuiWXMA",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/F2XSecHMqkqjCzdplJdEhQ",
+  "Created": "2025-06-25T10:46:19.6956054Z",
+  "Updated": "2025-06-25T10:49:55.6676507Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

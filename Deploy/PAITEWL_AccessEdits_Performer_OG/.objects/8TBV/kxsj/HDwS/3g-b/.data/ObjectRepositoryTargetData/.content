@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="qSn7mlwXR0meRoNFHxFQuw" Reference="J-GH-OIaQEaHiNcjAacQKw/3g-b8hu80UeJKC-h7yxSYA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="bdd51426-914b-4bec-b121-ba37687cbce2" CvElementArea="703, 181, 156, 20" CvType="InputBox" DesignTimeRectangle="704, 182, 138, 18" DesignTimeScaleFactor="1" ElementType="InputBox" FullSelectorArgument="&lt;webctrl tag='INPUT' aaname='Status:' class='IccComboBoxInput' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='INPUT' aaname='Status:' class='IccComboBoxInput' type='text' /&gt;" Guid="e38ec3b3-6f2d-48d8-9c9c-0cb30591313e" IsResponsive="True" ScopeSelectorArgument="&lt;html app='revenuecycle.exe' isremoteapp='1' title='RevElate' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="1">
+          <Target CVScreenId="bdd51426-914b-4bec-b121-ba37687cbce2" CvTextArea="544, 186, 38, 12" CvTextArgument="Status:" CvType="Text" DesignTimeRectangle="545, 186, 155, 14" ElementType="Text" FullSelectorArgument="&lt;webctrl tag='LABEL' id='Label_ctlDisplayStatusListBox' rowName='Status: ' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='LABEL' id='Label_ctlDisplayStatusListBox' rowName='Status: ' type='' class='field-label' aaname='' check:text='Status:' /&gt;" Guid="e0caa7ac-ba9c-4cd5-9b90-01f01616e01c" SearchSteps="Selector, FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="c3e480cb479f0270c6eaf623442b0a3e.png" xmlns="">0Nrb0Nx88BkumjPFPLfEkaQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">SetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="rxBj5dSZTkialj0mtUD9rg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="e43c304c-a546-43fb-88aa-e5419107539e" CvElementArea="882, 755, 203, 26" CvType="InputBox" DesignTimeRectangle="887, 762, 181, 13" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;wnd aaname='Person  Encounter Info' /&gt;&lt;wnd ctrlname='timePanel' /&gt;&lt;wnd ctrlname='tlpTimePanel' /&gt;&lt;wnd ctrlname='timeBoxPanel' /&gt;&lt;wnd ctrlname='timeBox' /&gt;" Guid="41f41428-ac26-4fca-886d-01c50adb38f3" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmConversation' isremoteapp='1' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="e43c304c-a546-43fb-88aa-e5419107539e" CvTextArea="884, 741, 91, 12" CvTextArgument="* Deceased Time:" CvType="Text" DesignTimeRectangle="883, 740, 198, 18" ElementType="Text" FullSelectorArgument="&lt;wnd aaname='Person  Encounter Info' /&gt;&lt;wnd aaname='Deceased Time:' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='Person  Encounter Info' /&gt;&lt;wnd aaname='Deceased Time:' check:text='Deceased Time:' /&gt;" Guid="d7bed6d8-e776-435d-9ac8-90b81f1ca457" SearchSteps="Selector, FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="85a7203740c1305cca7433e1a3352115.png" xmlns="">0SvAMvRLhyUGNNX7HfzkHKQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

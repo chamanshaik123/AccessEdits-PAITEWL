@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="xnoS8FnaFUaA7U_dVjxEmQ" Reference="J-GH-OIaQEaHiNcjAacQKw/SuMYLMvNnEO7FjqbRVMoEw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="a0c5e3a8-532f-46c9-a777-6ac153f2d801" CvElementArea="262, 323, 245, 25" CvType="InputBox" DesignTimeRectangle="263, 324, 243, 24" DesignTimeScaleFactor="1" ElementType="InputBox" FullSelectorArgument="&lt;webctrl parentid='ctlHeaderControlGroup' class='CUI-RequiredTextbox' tag='INPUT' type='text' /&gt;" FuzzySelectorArgument="&lt;webctrl parentid='ctlHeaderControlGroup' class='CUI-RequiredTextbox' aaname='' tag='INPUT' type='text' /&gt;" Guid="07eb326d-6d68-44ab-a78b-159858fd678d" ScopeSelectorArgument="&lt;html app='revenuecycle.exe' isremoteapp='1' title='RevElate' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="a0c5e3a8-532f-46c9-a777-6ac153f2d801" CvTextArea="93, 305, 146, 14" CvTextArgument="Secondary Status Codes:" CvType="Text" DesignTimeRectangle="20, 306, 218, 13" ElementType="Text" FullSelectorArgument="&lt;webctrl aaname='Secondary Status Codes:' parentid='ctlHeaderControlGroup' tag='DIV' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='Secondary Status Codes:' parentid='ctlHeaderControlGroup' type='' class='gwt-Label' tag='DIV' check:text='Secondary Status Codes:' /&gt;" Guid="fc0d7859-a665-4bf9-8334-ef3c5c0f18cb" SearchSteps="Selector, FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="3fa29feaae0840cf097dd176673f9905.png" xmlns="">0VcU02E09ckS5itLN_9pnmQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

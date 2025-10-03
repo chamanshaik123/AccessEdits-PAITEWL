@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Up Splitter",
+  "Type": "Element",
+  "Id": "A9qWM0U53U6vBsuT7uNsHg",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/A9qWM0U53U6vBsuT7uNsHg",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/27peo9Y1H0ysTD0cy3b1ZA",
+  "Created": "2025-06-12T10:40:42.0141673Z",
+  "Updated": "2025-06-12T10:40:42.0141673Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

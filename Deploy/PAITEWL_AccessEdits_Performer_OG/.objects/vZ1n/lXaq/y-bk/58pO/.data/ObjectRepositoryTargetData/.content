@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="xfzibv1_B0qUY2bHPCKiEg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="e5c81a71-9a39-4acb-be62-70cf99c319ea" CvElementArea="22, 316, 276, 23" CvType="InputBox" DesignTimeRectangle="25, 320, 254, 16" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;wnd cls='Edit' /&gt;" Guid="22b63e31-5a4e-4909-b9d9-905568269cc6" ImageBase64="" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmFlexForm' isremoteapp='1' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="e5c81a71-9a39-4acb-be62-70cf99c319ea" CvTextArea="21, 302, 51, 14" CvTextArgument="State (C):" CvType="Text" DesignTimeRectangle="19, 300, 277, 17" ElementType="Text" FullSelectorArgument="&lt;wnd aaname='State*C?:' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='State*C?:' check:text='State (C):' /&gt;" Guid="5a6a900e-05fc-48f0-9da7-92f14a701448" SearchSteps="Selector, FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="495c5fb7caef1b5f13094e60442ec9dd.png" xmlns="">0tagfDkAd1kaUB4L6vtFjfw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

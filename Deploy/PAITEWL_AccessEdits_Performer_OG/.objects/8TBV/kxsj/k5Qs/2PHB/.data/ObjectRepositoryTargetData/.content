@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="4lrioDGP-kqrlMu4hRMnPw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="62014b9e-7774-4947-9a0d-2f6df0d9f165" CvElementArea="136, 68, 445, 19" CvType="InputBox" DesignTimeRectangle="134, 69, 447, 18" DesignTimeScaleFactor="1" ElementType="InputBox" FullSelectorArgument="&lt;webctrl tag='INPUT' aaname='Organization name:' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='INPUT' aaname='Organization name:' type='text' class='IccTextBox' /&gt;" Guid="c1b33d20-1f8f-44d9-8064-04f320ee57b9" IsResponsive="True" ScopeSelectorArgument="&lt;html app='revenuecycle.exe' isremoteapp='1' title='RevElate' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="62014b9e-7774-4947-9a0d-2f6df0d9f165" CvTextArea="19, 72, 106, 14" CvTextArgument="Organization name:" CvType="Text" DesignTimeRectangle="20, 72, 110, 14" ElementType="Text" FullSelectorArgument="&lt;webctrl tag='LABEL' rowName='Organization name: ' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='LABEL' rowName='Organization name: ' type='' class='field-label' aaname='' check:text='Organization name:' /&gt;" Guid="342655a3-f8a2-4035-8c7d-3b4ae1c194de" SearchSteps="Selector, FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="9ffb7ad863ae138babf5a8dcd96c96e4.png" xmlns="">0a6Vn9wWfYEebqfj4DxHRGw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

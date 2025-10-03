@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="ag3qgRSWwk64YqFXGWK4Og" Reference="J-GH-OIaQEaHiNcjAacQKw/beTlFLlIsUGI7wLCq6j5JQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="eb042f18-a278-4aa1-8c4b-e1f11606fa2a" CvElementArea="1240, 805, 94, 30" CvTextArea="1260, 813, 54, 15" CvTextArgument="Complete" CvType="Button" DesignTimeRectangle="1241, 805, 93, 29" DesignTimeScaleFactor="1" ElementType="Button" FullSelectorArgument="&lt;wnd aaname='Complete' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='Complete' check:text='&amp;amp;Complete' /&gt;" Guid="c4a74b7f-9e9c-433f-a1ef-15123f9ba726" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmConversation' isremoteapp='1' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="3a691779283ed2bd83be2f9175c6af23.png" xmlns="">0aguDibvmeUOPHkDjNQ3iGg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

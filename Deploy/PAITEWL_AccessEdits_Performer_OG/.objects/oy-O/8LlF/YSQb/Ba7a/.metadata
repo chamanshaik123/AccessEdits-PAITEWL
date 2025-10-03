@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Home Page Check the Tab",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "Ba7a8-Cfn0KkXA4KlBkqKQ",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/Ba7a8-Cfn0KkXA4KlBkqKQ",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/YSQbROLA2k6s95zrU8L35g",
+  "Created": "2025-07-10T05:34:55.5547563Z",
+  "Updated": "2025-07-10T21:21:23.8685767Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

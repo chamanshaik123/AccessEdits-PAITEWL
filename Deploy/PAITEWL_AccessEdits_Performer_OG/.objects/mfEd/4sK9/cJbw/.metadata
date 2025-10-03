@@ -1,0 +1,16 @@
+﻿{
+  "Name": "PMoffice: Access Management",
+  "Type": "Screen",
+  "Id": "cJbwXtvmtUi0cI95ppzw5w",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/cJbwXtvmtUi0cI95ppzw5w",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/4sK9xLjPq02V3Ja30ctv1Q",
+  "Created": "2025-06-02T15:10:32.9710207Z",
+  "Updated": "2025-06-02T15:13:16.533108Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

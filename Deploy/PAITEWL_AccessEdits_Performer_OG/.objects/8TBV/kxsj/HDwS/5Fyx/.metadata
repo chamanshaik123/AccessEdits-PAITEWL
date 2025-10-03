@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Remove Employer",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "5Fyx97Nc9E2g0CytFdx4Tw",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/5Fyx97Nc9E2g0CytFdx4Tw",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/HDwS_ee9JE2z0zhSqi58Lw",
+  "Created": "2025-06-26T14:58:22.1075199Z",
+  "Updated": "2025-07-09T10:01:33.6840567Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

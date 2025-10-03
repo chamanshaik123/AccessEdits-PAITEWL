@@ -1,0 +1,14 @@
+﻿{
+  "Name": "_Yes, reset Citrix Work…",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "hufIE9vwq0KDyI95t4-w5Q",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/hufIE9vwq0KDyI95t4-w5Q",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/0YP8qSb_rUiw2vw6bJygGA",
+  "Created": "2025-08-11T21:38:39.6537372Z",
+  "Updated": "2025-08-11T21:38:39.6537372Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

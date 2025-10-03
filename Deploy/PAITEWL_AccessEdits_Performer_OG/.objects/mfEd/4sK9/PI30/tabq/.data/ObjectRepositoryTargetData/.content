@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="x1i4oA1fDkKWz_80wNOKGw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="b04e07a2-bbe6-44a2-b094-3c99f996ec11" DesignTimeRectangle="250, 585, 16, 16" DesignTimeScaleFactor="1" FuzzySelectorArgument="&lt;wnd ctrlname='*IMG' /&gt;" Guid="c667c339-2881-4f45-adfb-d555a2777ad4" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmConversation' isremoteapp='1' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="b04e07a2-bbe6-44a2-b094-3c99f996ec11" CvTextArea="251, 565, 115, 12" CvTextArgument="GT Alternate Address:" CvType="Text" DesignTimeRectangle="249, 564, 206, 18" ElementType="Text" FullSelectorArgument="&lt;wnd aaname='Guarantor Information' /&gt;&lt;wnd aaname='GT Alternate Address:' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='Guarantor Information' /&gt;&lt;wnd aaname='GT Alternate Address:' check:text='GT Alternate Address:' /&gt;" Guid="d6ffa2af-e4a2-40de-aa25-f116eb57d604" SearchSteps="Selector, FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="ae305f2dc136a92575dfaa6e8c40adf5.png" xmlns="">0vwfXOIx6qkKqGTV5toiTJw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

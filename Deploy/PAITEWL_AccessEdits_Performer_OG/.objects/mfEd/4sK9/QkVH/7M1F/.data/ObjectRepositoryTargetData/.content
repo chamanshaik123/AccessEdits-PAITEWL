@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="AfDsnfrZoUGnm3s4XmQZWA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="1241, 805, 93, 29" DesignTimeScaleFactor="1" ElementType="Button" FullSelectorArgument="&lt;wnd aaname='*Complete*' cls='*BUTTON.*' title='*Complet*' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='Complete' cls='WindowsForms10.BUTTON.*' title='&amp;amp;Complete' check:text='&amp;amp;Complete' /&gt;" Guid="35205ed2-f07a-4f65-bf18-f0c7e0815417" ImageBase64="" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmConversation' isremoteapp='1' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="64f7e5cf123fcc3bd702ae422cf82724.png" xmlns="">0jr8sGRv1DkGlVZOQQQBIjw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

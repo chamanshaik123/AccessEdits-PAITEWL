@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="vgyNzdpJ5kybcEHjbsRskQ" Reference="J-GH-OIaQEaHiNcjAacQKw/1UZQZDHb9kaTqrFhHkh2GA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="60a750e8-f553-4c35-8231-ed2aab0a0eaf" CvElementArea="1227, 480, 143, 24" CvTextArea="1238, 485, 120, 14" CvTextArgument="Manage Employments" CvType="Button" DesignTimeRectangle="1228, 481, 141, 22" DesignTimeScaleFactor="1" ElementType="Button" FullSelectorArgument="&lt;webctrl tag='BUTTON' aaname='Manage Employments' class='IccButtonGradient' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='BUTTON' aaname='Manage Employments' class='IccButtonGradient' type='button' check:text='Manage Employments' /&gt;" Guid="ccae6512-a034-42ec-ab0b-06198caa6dc2" ScopeSelectorArgument="&lt;html app='revenuecycle.exe' htmlwindowname='saml' isremoteapp='1' title='Cerner Soarian*' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="b4b288ae74468fe71165b9097232c505.png" xmlns="">02kMzdNJsUUKbWyVxKFrSrg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

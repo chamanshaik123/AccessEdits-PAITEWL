@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="PZqDm-xzN0iM-MI87OkJwg" Reference="J-GH-OIaQEaHiNcjAacQKw/QjADsfrdHE2j0pMoir6Qlg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="f1f83fa3-1051-4dcc-a500-9d453016895a" CvElementArea="850, 213, 16, 15" CvType="ArrowButton" DesignTimeRectangle="849, 213, 19, 14" DesignTimeScaleFactor="1" ElementType="Toolbar" FuzzySelectorArgument="&lt;wnd aaname='Registration Services' cls='SWT_Window0' /&gt;&lt;wnd aaname='Transaction History' cls='SWT_Window0' /&gt;&lt;wnd aaname='Transaction History' cls='SWT_Window0' /&gt;&lt;wnd cls='ToolbarWindow32' check:fulltext='Down Splitter' /&gt;" Guid="5603c387-85bd-458d-91d2-b74e7c2ffaf5" ScopeSelectorArgument="&lt;wnd app='javaw.exe' cls='SWT_Window0' isremoteapp='1' title='AccessHIM - Registration Services' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="f1f83fa3-1051-4dcc-a500-9d453016895a" CvTextArea="328, 187, 59, 12" CvTextArgument="Personnel:" CvType="Text" DesignTimeRectangle="328, 186, 58, 15" FullSelectorArgument="&lt;wnd aaname='*Personnel*' cls='SysLink' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='*Personnel*' cls='SysLink' check:text='&amp;lt;a&amp;gt;Personnel:&amp;lt;/a&amp;gt;' /&gt;" Guid="89b215d1-ff34-4c1c-837f-b512f1a8b38c" SearchSteps="Selector, FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="5e60723998360a5a839db7205056349e.png" xmlns="">0TOHWPxVO5kqEZuiUKXVaNw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,17 @@
+﻿{
+  "Name": "HalthPlan Address By Plan Name",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "v4zMr_ZkbkSQrf5a5qG2Kw",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/v4zMr_ZkbkSQrf5a5qG2Kw",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/PI30576V7kS7j8N3xTHcAw",
+  "Created": "2025-06-18T18:46:33.858102Z",
+  "Updated": "2025-06-18T18:47:11.4106479Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Health Plan Financial C…",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "8HjPMlKptEeBKUMHJ5wEvQ",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/8HjPMlKptEeBKUMHJ5wEvQ",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/PI30576V7kS7j8N3xTHcAw",
+  "Created": "2025-06-16T20:12:28.16843Z",
+  "Updated": "2025-06-16T20:12:28.16843Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

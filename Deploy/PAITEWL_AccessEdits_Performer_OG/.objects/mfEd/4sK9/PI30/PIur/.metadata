@@ -1,0 +1,18 @@
+﻿{
+  "Name": "City_EmploymentDetailsCounter",
+  "Description": "Multiple street address due to Employment getting selected thus to avoid we are creating duplication to counter it.",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "PIurj-hTnUaL_TeMItxRGw",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/PIurj-hTnUaL_TeMItxRGw",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/PI30576V7kS7j8N3xTHcAw",
+  "Created": "2025-07-18T16:47:47.9015123Z",
+  "Updated": "2025-07-18T16:48:34.4652197Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

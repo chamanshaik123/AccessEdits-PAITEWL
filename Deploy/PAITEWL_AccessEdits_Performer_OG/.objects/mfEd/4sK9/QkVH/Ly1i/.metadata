@@ -1,0 +1,17 @@
+﻿{
+  "Name": "page tab_PersonEncounterInfo",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "Ly1iXjjQCUO3SymZagGMvA",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/Ly1iXjjQCUO3SymZagGMvA",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/QkVHpiFG00KBqbs5VvBuFA",
+  "Created": "2025-07-15T20:01:14.8867974Z",
+  "Updated": "2025-07-17T23:21:13.1035374Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Registration Services",
+  "Type": "Element",
+  "Id": "kDDnPQhmHEG6A3GmKr8mqg",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/kDDnPQhmHEG6A3GmKr8mqg",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/27peo9Y1H0ysTD0cy3b1ZA",
+  "Created": "2025-06-10T10:10:28.7138422Z",
+  "Updated": "2025-06-10T10:10:28.7138422Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

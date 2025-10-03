@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Health Plan Search",
+  "Type": "Screen",
+  "Id": "gqr9NObqEUCHyUYuQA7bQw",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/gqr9NObqEUCHyUYuQA7bQw",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/4sK9xLjPq02V3Ja30ctv1Q",
+  "Created": "2025-06-17T19:40:37.0875325Z",
+  "Updated": "2025-06-17T19:40:37.0875325Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

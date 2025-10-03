@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Encounter Type",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "xNsps3_opUCPxa7XDrvtHw",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/xNsps3_opUCPxa7XDrvtHw",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/Ve5YkTmd20-rjXMFON9lbw",
+  "Created": "2025-07-08T10:08:07.2641787Z",
+  "Updated": "2025-07-08T10:16:27.3226162Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

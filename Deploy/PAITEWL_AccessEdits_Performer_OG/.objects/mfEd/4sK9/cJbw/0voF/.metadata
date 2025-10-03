@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Groups",
+  "Type": "Element",
+  "Id": "0voFRwrx0EGMcR14wRPN9w",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/0voFRwrx0EGMcR14wRPN9w",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/cJbwXtvmtUi0cI95ppzw5w",
+  "Created": "2025-06-02T16:59:35.0052544Z",
+  "Updated": "2025-06-02T16:59:35.0052544Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

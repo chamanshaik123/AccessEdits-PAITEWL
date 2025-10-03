@@ -1,0 +1,17 @@
+﻿{
+  "Name": "DIV Set as Primary",
+  "Type": "Element",
+  "TaxonomyType": "Icon",
+  "Id": "mvUKvXIv-UW-RP_puDOhSg",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/mvUKvXIv-UW-RP_puDOhSg",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/HDwS_ee9JE2z0zhSqi58Lw",
+  "Created": "2025-06-26T13:34:30.7793535Z",
+  "Updated": "2025-07-09T10:01:47.1597242Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

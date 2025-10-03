@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="M4OWISLKaEuGSr9wiQqZNA" Reference="J-GH-OIaQEaHiNcjAacQKw/46NroAvNwUCtPt3YvtIgMg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="7443c92c-499c-4dae-b124-9de02fc008b9" CvElementArea="703, 225, 118, 19" CvType="InputBox" DesignTimeRectangle="704, 226, 99, 18" DesignTimeScaleFactor="1" ElementType="InputBox" FullSelectorArgument="&lt;webctrl tag='INPUT' aaname='Stop date:' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='INPUT' aaname='Stop date:' type='text' class='IccMaskedEdit' /&gt;" Guid="c13b9a58-b47d-4a79-85c3-bc70ec4ac410" ImageBase64="" ScopeSelectorArgument="&lt;html app='revenuecycle.exe' isremoteapp='1' title='RevElate' /&gt;" SearchSteps="Selector" Version="V4" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="1">
+          <Target CVScreenId="7443c92c-499c-4dae-b124-9de02fc008b9" CvTextArea="544, 230, 55, 14" CvTextArgument="Stop date:" CvType="Text" DesignTimeRectangle="545, 230, 155, 13" ElementType="Text" FullSelectorArgument="&lt;webctrl tag='LABEL' class='field-label' rowName='Stop date*' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='LABEL' class='field-label' rowName='Stop date*' type='' aaname='' check:text='Stop date:' /&gt;" Guid="9bc2f083-536e-4040-a5d1-297c89d2882c" SearchSteps="Selector, FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="8b66ac690810ea8ae83f6c27d630550e.png" xmlns="">0aRV-Mlawr0-Y7chPbSLavg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

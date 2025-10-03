@@ -1,0 +1,14 @@
+﻿{
+  "Name": "You are setting the dec…",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "kuUAA17_8kGjZJJrNBlDDg",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/kuUAA17_8kGjZJJrNBlDDg",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/tEQvo_l0o0mPgQlSf-itnQ",
+  "Created": "2025-07-21T13:01:32.2916892Z",
+  "Updated": "2025-07-21T13:01:32.2916892Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

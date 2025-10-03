@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Sears",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "HxVKvGu3f028xLybaXR-Og",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/HxVKvGu3f028xLybaXR-Og",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/k5QsGJ7ivEm4k2XHiyQELg",
+  "Created": "2025-07-03T04:34:50.0111217Z",
+  "Updated": "2025-07-03T04:34:50.0111217Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

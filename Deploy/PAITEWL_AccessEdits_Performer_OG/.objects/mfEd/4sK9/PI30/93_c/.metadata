@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Search by",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "93_cpel8TEO782GdNsw-AQ",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/93_cpel8TEO782GdNsw-AQ",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/PI30576V7kS7j8N3xTHcAw",
+  "Created": "2025-06-18T18:17:07.2751869Z",
+  "Updated": "2025-06-18T18:17:48.141245Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="9XS3n8ygXUG7q1uNZvMwyA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="1dd2d788-3dfd-4a0d-ae19-043b21f547ad" CvElementArea="211, 311, 107, 25" CvTextArea="217, 317, 97, 15" CvTextArgument="Insurance Primary" CvType="Button" DesignTimeRectangle="212, 313, 107, 20" DesignTimeScaleFactor="1" ElementType="TabPage" FullSelectorArgument="&lt;ctrl name='Insurance Primary' role='page tab' /&gt;" FuzzySelectorArgument="&lt;ctrl name='Insurance Primary' role='page tab' automationid='' check:text='Insurance Primary' /&gt;" Guid="250fabc1-6999-4c50-a142-a7167e46cee2" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmConversation' isremoteapp='1' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="867c1056a86cec4bfca63a5278f7015a.png" xmlns="">0QfQbnP03BE28EDYZ3E_qfA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

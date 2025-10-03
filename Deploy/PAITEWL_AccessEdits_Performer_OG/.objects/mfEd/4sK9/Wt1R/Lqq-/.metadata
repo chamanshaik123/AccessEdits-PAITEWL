@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Select Row Identified",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "Lqq-zlcrhU6OxcKdar7Qnw",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/Lqq-zlcrhU6OxcKdar7Qnw",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/Wt1RftMLq0-7Z0e9M1W7JA",
+  "Created": "2025-06-18T14:39:44.3539108Z",
+  "Updated": "2025-06-18T14:42:58.4663566Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

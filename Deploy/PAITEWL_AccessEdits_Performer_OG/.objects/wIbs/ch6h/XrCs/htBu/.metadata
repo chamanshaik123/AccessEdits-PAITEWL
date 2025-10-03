@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Check App Generic 'OK' ",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "htBuRXO3WkSfU1jXUcnngA",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/htBuRXO3WkSfU1jXUcnngA",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/XrCs5hu6jkmSjOCHcJkj7Q",
+  "Created": "2025-07-22T22:46:11.2189224Z",
+  "Updated": "2025-07-22T22:46:11.2189224Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

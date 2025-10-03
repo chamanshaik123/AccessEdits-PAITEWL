@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="i9BBLtKEdEyNf_b5WwGX7Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="3deb8f3a-5252-4e06-87b6-14fb21891021" CvElementArea="22, 319, 277, 23" CvType="InputBox" DesignTimeRectangle="25, 323, 254, 16" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;wnd cls='Edit' /&gt;" Guid="b7105470-7c6b-4687-9a0c-34f74f74af0b" ImageBase64="" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmFlexForm' isremoteapp='1' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="3deb8f3a-5252-4e06-87b6-14fb21891021" CvTextArea="21, 305, 64, 14" CvTextArgument="Country (C):" CvType="Text" DesignTimeRectangle="19, 303, 277, 17" ElementType="Text" FullSelectorArgument="&lt;wnd aaname='Country*C?:' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='Country*C?:' check:text='Country (C):' /&gt;" Guid="31b517b0-70ba-4390-9a80-2c309332e1f2" SearchSteps="Selector, FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="a61577c2ffc0f3c2643d66e89d7b9fbc.png" xmlns="">0CQ1LXu_kY0Sa5qGlZxuoOQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

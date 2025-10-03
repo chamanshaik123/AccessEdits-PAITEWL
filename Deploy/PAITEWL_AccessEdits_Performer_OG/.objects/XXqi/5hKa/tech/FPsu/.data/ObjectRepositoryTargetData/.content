@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="4iJiAtRdFEqdds-tHMocxg" Reference="J-GH-OIaQEaHiNcjAacQKw/FPsujFdH8EGvaEBVr2laMw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="ad00dac6-45f2-498f-ac45-0d9e127da686" CvElementArea="11, 39, 36, 36" CvType="Icon" DesignTimeRectangle="14, 41, 30, 32" DesignTimeScaleFactor="1" ElementType="Icon" FullSelectorArgument="&lt;webctrl tag='IMG' id='ctlPictureBox_Icon' src='*error.*' /&gt;" Guid="7e7dc42f-c98f-43b1-9727-e004ff002fdf" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAACIAAAAkCAYAAADsHujfAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAHZSURBVFhH7VetcsJAEEYgEAgEAoFAIHgABBLBAyCQCAQCgUAimIEZHgCJQPAQCAQCySPwBOWnpYQGGOgwZZtNr5lL2AyX5o5G8M18Kre7X+5u93ZDEBA8hTjhTcjlAufJBHaNBmzyeVin07CIRGAZi8E6k4FNoQB6qwWfsxkzEIeQkC9NA73dNgO+hEJCXCWTcOj1TPEiuCvkOBjAMh4ng4kQd+08HjNv7nAXYvzJrlYjnXtmOAx6t8sc06CFGCLei0XaqQ9uy2UW4BakELyMlCMZdNuZGyHH4ZB0II3GMWHmOWETgtmxTCRoBxKJqe7MJpsQTFHKUAUP/T6L+gNLyPV08lQn/BLTmoclBM+NMlDJy3zOonNCtGqVXKySfAZZQl6zWXKxSm5LJRadE+LMlo9m00xlmXQWybdcjkXnhPALkOfplH2RB73TscVYpVLsSxCFOI9Gq1RMQ5nEHoaPQR5NYC5rYNL3NBqRi1WSLGhY4hfRKGmggq4lHoG1gzJSQddHD2G2AT76U1HebQMQWAEpY2kUaYx+oTKDhFtFE8a2OYuPDHpunk3gOFGvkw4988/jBAe8M376WP8DFofrfv//I6cNhlN8lW1DuFEEHzaEPwJPIXYAfAMgGdnv9Or8PAAAAABJRU5ErkJggg==" ScopeSelectorArgument="&lt;html app='revenuecycle.exe' isremoteapp='1' title='RevElate' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="97c3b7af445c81c0ce50bab070bc0938.png" xmlns="">0NNj9xMeeLUO3jQCCzFYGew</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

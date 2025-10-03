@@ -1,0 +1,15 @@
+﻿{
+  "Name": "Chrome: Welcome to CernerWorks",
+  "Type": "App",
+  "Id": "x0AmvmWKwUC0U67MD0eZVQ",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/x0AmvmWKwUC0U67MD0eZVQ",
+  "Created": "2025-06-02T10:51:38.8328184Z",
+  "Updated": "2025-06-02T10:53:56.7313264Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

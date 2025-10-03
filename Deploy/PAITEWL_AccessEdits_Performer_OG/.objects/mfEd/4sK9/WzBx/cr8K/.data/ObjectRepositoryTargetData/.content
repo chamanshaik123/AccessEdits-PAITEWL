@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="aDHJIVKVM02AWw3kxQe1Uw" Reference="J-GH-OIaQEaHiNcjAacQKw/cr8KyS85V0CKMDS5IjGe3g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="f36e936a-3c0d-4925-bae5-25d32bac3b3c" DesignTimeRectangle="9, 76, 588, 19" DesignTimeScaleFactor="1" ElementType="ListItem" FullSelectorArgument="[&quot;&lt;ctrl name='Available Relationships:' role='list' /&gt;&lt;ctrl role='list item' virtualname='*&quot;+str_DateMatch+&quot;*' casesensitive:virtualname='false' /&gt;&quot;]" Guid="ec6e1815-29bd-49fc-8143-a435020fdbef" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmMaintReltn' isremoteapp='1' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="d60d6dd2787d1acb8e71aeef49078857.png" xmlns="">0gXtHWeZp2kq2SyJUuPxGKw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,17 @@
+﻿{
+  "Name": "ExtensionEmploymentDetailsCounter",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "c7FPtqzYnUehLaY5TOOBZQ",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/c7FPtqzYnUehLaY5TOOBZQ",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/PI30576V7kS7j8N3xTHcAw",
+  "Created": "2025-08-24T17:59:29.1863963Z",
+  "Updated": "2025-08-24T18:01:20.4678925Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

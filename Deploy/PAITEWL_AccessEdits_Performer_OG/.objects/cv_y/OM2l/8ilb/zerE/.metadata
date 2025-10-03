@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Patient's SSN is not va…",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "zerEAotx3Um0olXhRZdrfQ",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/zerEAotx3Um0olXhRZdrfQ",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/8ilbAIdTqEOp0woxYnyNZA",
+  "Created": "2025-07-12T21:30:40.0734328Z",
+  "Updated": "2025-07-12T21:30:40.0734328Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="7Q8HqF66f0q9p0KgPBsa7A" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="6, 311, 1428, 487" DesignTimeScaleFactor="1" ElementType="TabPageContainer" FullSelectorArgument="&lt;wnd aaname='Preferred Location:' cls='WindowsForms10.SysTabControl*' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='Preferred Location:' cls='WindowsForms10.SysTabControl*' /&gt;" Guid="9e5425ca-01d2-4897-9eb1-aeba052a9aa9" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmConversation' isremoteapp='1' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="554a76ce8966b1ae7a6720c67586e02d.png" xmlns="">0IXQGO1LgdUG1qLpinfsGCg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

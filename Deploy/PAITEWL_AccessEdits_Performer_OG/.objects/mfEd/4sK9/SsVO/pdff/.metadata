@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Facility Text Search box",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "pdffy96CVE-TwOf1_71sSA",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/pdffy96CVE-TwOf1_71sSA",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/SsVOdY0UM0y47p9aKEwSpQ",
+  "Created": "2025-06-02T19:13:25.1901922Z",
+  "Updated": "2025-07-23T04:45:05.3146875Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

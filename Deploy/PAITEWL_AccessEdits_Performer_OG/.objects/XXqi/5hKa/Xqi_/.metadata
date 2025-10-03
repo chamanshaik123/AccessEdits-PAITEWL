@@ -1,0 +1,13 @@
+﻿{
+  "Name": "RevElate -- Webpage Dialog",
+  "Type": "Screen",
+  "Id": "Xqi_XsaGnEeoouGQ40ILfg",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/Xqi_XsaGnEeoouGQ40ILfg",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/5hKaTyZMQEu2cw-0HpMTMA",
+  "Created": "2025-06-30T11:51:23.4927208Z",
+  "Updated": "2025-06-30T11:51:23.4927208Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

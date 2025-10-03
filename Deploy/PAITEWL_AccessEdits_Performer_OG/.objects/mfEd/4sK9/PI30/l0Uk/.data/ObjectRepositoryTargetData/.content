@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="X4Om4ZVCh0W9_ATvRDvN8w" Reference="J-GH-OIaQEaHiNcjAacQKw/l0Uk2-nk9UWDI3_hVvLE2A" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="8490fd4d-2c72-4eb2-9137-9db4e46ef10d" CvElementArea="20, 275, 202, 26" CvType="InputBox" DesignTimeRectangle="24, 281, 166, 13" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;wnd cls='WindowsForms10.Window.*' /&gt;&lt;wnd cls='WindowsForms10.Window.*' /&gt;&lt;wnd ctrlname='tlpCal' /&gt;&lt;wnd ctrlname='datePanel' /&gt;&lt;wnd ctrlname='tlpDatePanel' /&gt;&lt;wnd ctrlname='dateBoxPanel' /&gt;&lt;wnd ctrlname='dateBox' /&gt;" Guid="01fe5947-7d45-49da-8dfd-4d1739911a51" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmConversation' isremoteapp='1' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="8490fd4d-2c72-4eb2-9137-9db4e46ef10d" CvTextArea="20, 260, 64, 12" CvTextArgument="* Birth Date:" CvType="Text" DesignTimeRectangle="20, 259, 198, 18" ElementType="Text" FullSelectorArgument="&lt;wnd aaname='Birth Date:' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='Birth Date:' check:text='Birth Date:' /&gt;" Guid="73d6f9e4-4b3a-4ffd-9893-47edae7872ec" SearchSteps="Selector, FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="4513ac8f528ffe4b951c3d5f3fe6aa3f.png" xmlns="">0QfW_lGpIREOYsfZjPu6UBg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

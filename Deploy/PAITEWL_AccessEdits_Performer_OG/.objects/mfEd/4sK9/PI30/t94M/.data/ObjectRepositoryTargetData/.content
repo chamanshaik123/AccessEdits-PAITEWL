@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="uL3NYBBekUiAYNnGs8SWAw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="2e7c3962-98ff-41d2-8879-78152374d7df" CvElementArea="241, 525, 202, 26" CvType="InputBox" DesignTimeRectangle="242, 526, 200, 23" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;wnd aaname='Guarantor Information' /&gt;&lt;wnd cls='WindowsForms1?.EDIT.*' /&gt;" Guid="8a9c0147-28e4-4445-b2e4-159cf1650d97" ImageBase64="" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmConversation' isremoteapp='1' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="2e7c3962-98ff-41d2-8879-78152374d7df" CvTextArea="243, 510, 183, 14" CvTextArgument="GT Alt Addr - Same (s) or Clear (c):" CvType="Text" DesignTimeRectangle="241, 509, 198, 18" ElementType="Text" FullSelectorArgument="&lt;wnd aaname='Guarantor Information' /&gt;&lt;wnd aaname='GT Alt Addr*Same*or*Clear*:' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='Guarantor Information' /&gt;&lt;wnd aaname='GT Alt Addr*Same*or*Clear*:' check:text='GT Alt Addr - Same (s) or Clear (c):' /&gt;" Guid="df1f2b7b-d091-45b4-96fc-cdfed1d09172" SearchSteps="Selector, FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="496320f2a54794986e80f5eb44c71e95.png" xmlns="">0cbe-Vgnnq0u7xjqIKr1QoQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

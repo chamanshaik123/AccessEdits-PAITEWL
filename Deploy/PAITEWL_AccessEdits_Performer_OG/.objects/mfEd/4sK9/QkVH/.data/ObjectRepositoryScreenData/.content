@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="n082fSCEpEWAi6q9N7Hwcg" Reference="J-GH-OIaQEaHiNcjAacQKw/QkVHpiFG00KBqbs5VvBuFA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="7, 0, 519, 393" ContentHash="dmW1QCqmeEm7DtXywBZlIg" FilePath="[str_glblPMofficeApplicationPath]" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAADASURBVFhH7ZNBDsMgDAR5Ok/jZ00d2WjtmpDUJicGzSGAvJtGLZvN5g8+N1yCFzQzDW/4XcN4Q58YxhvqKtRacT8EDroUgQJhVMhIC++noII8EXOWgh3a9ZDt5Z9gRmstrYQKFmdQAZLvh1DB6AgIJlPAgUqPrDdHVKg4YkUBwg2Xb23le+n8FCBwH1wCR2rojTP/9z71O5y1vFdAlikiBc4SdJYOhuPiIv0XkHvpJTioB9hlz+R5CTL8ys3mEaUcoC9Bm0lbNjYAAAAASUVORK5CYII=" Reference="J-GH-OIaQEaHiNcjAacQKw/QkVHpiFG00KBqbs5VvBuFA" Selector="&lt;wnd app='pmoffice.exe' ctrlname='frmConversation' isremoteapp='1' /&gt;" Title="Add/Modify Person" Version="V1">
+      <imageRef attrName="InformativeScreenshot" originalValue="9f792cd0460460d2541c435b7305d491.png" xmlns="">0l3VSYKHgqEGNn06j7pWEpA</imageRef>
+    </TargetApp>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

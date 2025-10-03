@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="2c4L2mFgzUSCWfAOLW2Efg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="a8ce2f49-8a0f-4a0f-8bd3-2d197d63b90f" CvElementArea="455, 755, 202, 26" CvType="InputBox" DesignTimeRectangle="459, 762, 181, 13" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;wnd aaname='Person  Encounter Info' /&gt;&lt;wnd ctrlname='timeBoxPanel' /&gt;&lt;wnd ctrlname='timeBox' /&gt;" Guid="cd0f64bf-1534-4132-9343-ddd2e8990452" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmConversation' isremoteapp='1' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="a8ce2f49-8a0f-4a0f-8bd3-2d197d63b90f" CvTextArea="457, 741, 86, 15" CvTextArgument="Discharge Time:" CvType="Text" DesignTimeRectangle="455, 740, 198, 18" ElementType="Text" FullSelectorArgument="&lt;wnd aaname='Person  Encounter Info' /&gt;&lt;wnd aaname='Discharge Time:' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='Person  Encounter Info' /&gt;&lt;wnd aaname='Discharge Time:' check:text='Discharge Time:' /&gt;" Guid="22cde15b-7f6c-4734-a2e7-4eec897e3fc5" SearchSteps="Selector, FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="1022500f4573a1e38174d153a039e966.png" xmlns="">03jbqEEqiwEGNQZ5-X1dUrw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

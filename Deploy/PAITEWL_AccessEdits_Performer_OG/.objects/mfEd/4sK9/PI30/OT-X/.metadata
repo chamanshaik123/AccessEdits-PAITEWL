@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Patient Information_Insurance Policy",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "OT-XL5RTNEKAu-M5pjcuPg",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/OT-XL5RTNEKAu-M5pjcuPg",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/PI30576V7kS7j8N3xTHcAw",
+  "Created": "2025-06-16T10:19:29.6843883Z",
+  "Updated": "2025-06-16T10:48:58.7736771Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

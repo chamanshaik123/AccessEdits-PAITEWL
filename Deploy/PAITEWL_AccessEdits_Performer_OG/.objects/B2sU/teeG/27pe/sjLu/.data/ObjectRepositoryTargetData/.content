@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="0xia7Hz4B06rNUs4GSYXZA" Reference="J-GH-OIaQEaHiNcjAacQKw/sjLukYyQ70iOgmP4-DEjBQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="288, -2608, 3181, 19" DesignTimeScaleFactor="1" ElementType="ListItem" FullSelectorArgument="[string.Format(&quot;&lt;wnd cls='SysListView32' idx='{0}' /&gt;&lt;ctrl role='list item' virtualname='*Discharge Encounter*' /&gt;&quot;, int_SysTableIndex)]" FuzzyMatches="10000" Guid="dd8010d7-232e-4fa9-9190-97800698a6fe" ScopeSelectorArgument="&lt;wnd app='javaw.exe' cls='SWT_Window0' isremoteapp='1' title='AccessHIM - Registration Services' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive" />
+    <scg:List x:TypeArguments="ObjectRepositoryVariableData" x:Key="Variables" Capacity="1">
+      <ObjectRepositoryVariableData IsString="False" Name="int_SysTableIndex">
+        <ObjectRepositoryVariableData.DefaultValue>
+          <x:Int32>4</x:Int32>
+        </ObjectRepositoryVariableData.DefaultValue>
+      </ObjectRepositoryVariableData>
+    </scg:List>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

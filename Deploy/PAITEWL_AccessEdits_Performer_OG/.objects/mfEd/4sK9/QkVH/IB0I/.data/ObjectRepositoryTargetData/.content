@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="tHIXSltJjUiHP0dEbvaKJg" Reference="J-GH-OIaQEaHiNcjAacQKw/IB0I0XCKAU-STh9hFLsUeA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="eea67a1f-f164-48fc-80b2-ea836e5923e3" CvElementArea="241, 756, 202, 26" CvType="InputBox" DesignTimeRectangle="245, 762, 166, 13" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;wnd aaname='Person  Encounter Info' /&gt;&lt;wnd ctrlname='dateBoxPanel' /&gt;&lt;wnd ctrlname='dateBox' /&gt;" Guid="aa85ee9a-eaa0-4c53-93da-c7acf64d73e8" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmConversation' isremoteapp='1' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="eea67a1f-f164-48fc-80b2-ea836e5923e3" CvTextArea="243, 741, 83, 15" CvTextArgument="Discharge Date:" CvType="Text" DesignTimeRectangle="241, 740, 198, 18" ElementType="Text" FullSelectorArgument="&lt;wnd aaname='Person  Encounter Info' /&gt;&lt;wnd aaname='Discharge Date:' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='Person  Encounter Info' /&gt;&lt;wnd aaname='Discharge Date:' check:text='Discharge Date:' /&gt;" Guid="672b4e97-72e2-4d36-bab8-213643f3d969" SearchSteps="Selector, FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="e9a5e8a9a5c936aa983e6019a7764df6.png" xmlns="">0528grccRrEilyvFj6iQduA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

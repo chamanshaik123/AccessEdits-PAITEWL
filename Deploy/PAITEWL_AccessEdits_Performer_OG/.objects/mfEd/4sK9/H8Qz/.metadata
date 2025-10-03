@@ -1,0 +1,16 @@
+﻿{
+  "Name": "Patient Accounting_Invalid Guarantor",
+  "Type": "Screen",
+  "Id": "H8QzI75z8Ui9QLI9sTQOsg",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/H8QzI75z8Ui9QLI9sTQOsg",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/4sK9xLjPq02V3Ja30ctv1Q",
+  "Created": "2025-07-01T09:26:11.4882381Z",
+  "Updated": "2025-07-01T09:27:07.6893821Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

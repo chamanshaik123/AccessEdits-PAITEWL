@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="syMqmVteAU2AAAd1mzCAyQ" Reference="J-GH-OIaQEaHiNcjAacQKw/ozFjiFQFiEy_GOJZuZubGw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="87992110-c4a0-480d-9de9-02ba7a02a51a" CvTextArea="1168, 106, 102, 15" CvTextArgument="??? Transaction(s)" CvType="Text" DesignTimeRectangle="1183, 106, 241, 14" DesignTimeScaleFactor="1" ElementType="Text" FullSelectorArgument="&lt;webctrl tag='DIV' class='gwt-Label' parentclass='pageHeader' /&gt;" Guid="f5a07e12-2e89-4231-b546-902ff72939ba" ImageBase64="" ScopeSelectorArgument="&lt;html app='revenuecycle.exe' htmlwindowname='saml' isremoteapp='1' title='Cerner Soarian*' /&gt;" SearchSteps="Selector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="2c8008f01766ad7f95dfc09173451e81.png" xmlns="">09zDXQ6maqkWDQV9du1REYw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetAttributeGeneric</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

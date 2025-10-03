@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Q_BTtTmDl0mBG_4yDcoq1w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="269cf6fe-ddd9-4bfd-b5da-e7ebdfbad056" DesignTimeRectangle="359, 177, 93, 27" DesignTimeScaleFactor="1" ElementType="Button" FullSelectorArgument="&lt;wnd ctrlname='cmdUnLock' aaname='Unlock' /&gt;" Guid="c492167f-3182-468c-964d-6266c45d46dd" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmView' isremoteapp='1' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="5fbc9d7cf5c4fa5172b6d5d7b2a603de.png" xmlns="">0PaUEQoQgfU2G3uPDQGR4Kg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

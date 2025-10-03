@@ -1,0 +1,17 @@
+﻿{
+  "Name": "IMG CancelErrorPictureBox_Icon",
+  "Type": "Element",
+  "TaxonomyType": "Icon",
+  "Id": "FPsujFdH8EGvaEBVr2laMw",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/FPsujFdH8EGvaEBVr2laMw",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/techsSVWyUuX_IxUr7dxpA",
+  "Created": "2025-07-10T13:01:21.396985Z",
+  "Updated": "2025-07-18T06:41:48.2202071Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

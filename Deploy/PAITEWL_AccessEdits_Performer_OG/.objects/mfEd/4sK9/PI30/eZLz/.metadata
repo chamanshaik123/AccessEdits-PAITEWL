@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Sub1 Addr - Same as Pt For PN",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "eZLzJFs9aEyebUBURLCo8w",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/eZLzJFs9aEyebUBURLCo8w",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/PI30576V7kS7j8N3xTHcAw",
+  "Created": "2025-06-17T17:59:41.8843651Z",
+  "Updated": "2025-06-17T18:04:08.6566071Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

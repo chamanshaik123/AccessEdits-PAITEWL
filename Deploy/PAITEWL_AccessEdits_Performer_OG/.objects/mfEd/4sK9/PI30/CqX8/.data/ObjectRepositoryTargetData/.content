@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="a8KvnoZjAkqhAweehn7fSA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="4d60d043-8e33-463d-9cec-fae43b77bc72" CvElementArea="27, 393, 201, 29" CvTextArea="72, 401, 111, 12" CvTextArgument="Search for Guarantor" CvType="Button" DesignTimeRectangle="28, 393, 200, 29" DesignTimeScaleFactor="1" ElementType="Button" FullSelectorArgument="&lt;wnd aaname='Guarantor Information' /&gt;&lt;wnd aaname='Search for Guarantor' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='Guarantor Information' /&gt;&lt;wnd aaname='Search for Guarantor' check:text='Search for Guarantor' /&gt;" Guid="808baf81-7b3f-4302-a54e-59228df6ec10" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmConversation' isremoteapp='1' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="86cee9c02699b95599033d698c0501ed.png" xmlns="">0bVlBTTVHSk-Tm94RxsWfuQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

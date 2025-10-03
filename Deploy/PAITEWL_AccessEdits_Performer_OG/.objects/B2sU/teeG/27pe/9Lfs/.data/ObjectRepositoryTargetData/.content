@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="hYvJ2PGCskOBs-OCcg5Gkg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="35239bb2-6b85-4dda-9b25-fdf96a5dba88" CvElementArea="402, 600, 84, 26" CvTextArea="425, 607, 36, 12" CvTextArgument="Search" CvType="Button" DesignTimeRectangle="402, 601, 83, 25" DesignTimeScaleFactor="1" ElementType="Button" FullSelectorArgument="&lt;wnd cls='Button' title='Search' /&gt;" FuzzySelectorArgument="&lt;wnd cls='Button' title='Search' check:text='Search' /&gt;" Guid="dded8140-0552-44cf-9676-dd8d656ae7d8" ScopeSelectorArgument="&lt;wnd app='javaw.exe' cls='SWT_Window0' isremoteapp='1' title='AccessHIM - Registration Services' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="d6364026c046f1aca79a1693c60627ea.png" xmlns="">0R00MkSDmLkivDrJxIUD44A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

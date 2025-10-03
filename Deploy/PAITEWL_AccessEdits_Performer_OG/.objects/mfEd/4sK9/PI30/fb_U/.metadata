@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Social Security Number GT",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "fb_UwER5l0yxj6aKIzQnqw",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/fb_UwER5l0yxj6aKIzQnqw",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/PI30576V7kS7j8N3xTHcAw",
+  "Created": "2025-07-12T15:52:47.0842406Z",
+  "Updated": "2025-07-13T19:46:53.3039451Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

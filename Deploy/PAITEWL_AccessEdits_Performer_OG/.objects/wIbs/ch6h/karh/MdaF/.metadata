@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Generic OK",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "MdaFAyulB0er7-maeVL6Fw",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/MdaFAyulB0er7-maeVL6Fw",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/karhh6an40yLiAFBFHwgTA",
+  "Created": "2025-07-20T08:59:15.089156Z",
+  "Updated": "2025-07-20T08:59:26.4007457Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

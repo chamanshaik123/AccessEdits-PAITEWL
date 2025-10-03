@@ -1,0 +1,18 @@
+﻿{
+  "Name": "Yes Mailing Address Pop Up",
+  "Description": "Typical Mailing Address Pop Up",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "UaedqwsmxEe9X9J_tJbeNA",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/UaedqwsmxEe9X9J_tJbeNA",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/PI30576V7kS7j8N3xTHcAw",
+  "Created": "2025-06-19T05:18:45.3611707Z",
+  "Updated": "2025-07-11T10:39:49.9166242Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

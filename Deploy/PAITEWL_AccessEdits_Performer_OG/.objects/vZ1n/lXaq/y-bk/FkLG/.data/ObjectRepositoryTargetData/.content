@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="EbuL1nL2g0Kl0adIPWI66A" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="7c272e41-2b40-4529-b842-1f26c1377cc0" CvElementArea="22, 295, 277, 23" CvType="InputBox" DesignTimeRectangle="25, 298, 254, 16" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;wnd cls='Edit' /&gt;" Guid="dbc32994-f795-4d49-8413-5182bdce2854" ImageBase64="" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmFlexForm' isremoteapp='1' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="7c272e41-2b40-4529-b842-1f26c1377cc0" CvTextArea="21, 280, 60, 14" CvTextArgument="County (C):" CvType="Text" DesignTimeRectangle="19, 278, 277, 17" ElementType="Text" FullSelectorArgument="&lt;wnd aaname='County*C?:' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='County*C?:' check:text='County (C):' /&gt;" Guid="53745226-23a5-44ef-b4fa-628549116fdd" SearchSteps="Selector, FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="8910d0c03405fbb7d5b6d3727d391252.png" xmlns="">0y5mEmxhGOkCXfifFWU4VIw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

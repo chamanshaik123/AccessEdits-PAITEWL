@@ -1,0 +1,14 @@
+﻿{
+  "Name": "WindowsForms10.BUTTON.a…",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "_KRN-0gpfEuaxInQ0q_TYQ",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/_KRN-0gpfEuaxInQ0q_TYQ",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/PI30576V7kS7j8N3xTHcAw",
+  "Created": "2025-06-18T17:30:29.8775959Z",
+  "Updated": "2025-06-18T17:30:29.8775959Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "&Add Person",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "WyKxeFslIkmeqaQtt7THow",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/WyKxeFslIkmeqaQtt7THow",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/Wt1RftMLq0-7Z0e9M1W7JA",
+  "Created": "2025-07-13T14:33:34.8492647Z",
+  "Updated": "2025-07-13T14:33:34.8492647Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

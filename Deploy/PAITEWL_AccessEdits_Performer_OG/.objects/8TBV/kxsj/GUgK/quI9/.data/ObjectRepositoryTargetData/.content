@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="1b30Hrk6AUKIx3Bzw3OieQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="1589a8c6-2582-4da2-8524-aae57f21dce4" CvElementArea="18, 461, 16, 16" CvTextArea="38, 462, 100, 12" CvTextArgument="Remain in Soarian" CvType="CheckBox" DesignTimeRectangle="19, 460, 119, 20" DesignTimeScaleFactor="1" ElementType="Text" FullSelectorArgument="&lt;webctrl aria-role='checkbox' tag='SPAN' aaname='Remain in Soarian' /&gt;" FuzzySelectorArgument="&lt;webctrl aria-role='checkbox' tag='SPAN' aaname='Remain in Soarian' type='' class='IccMCUnChecked' check:text='Remain in Soarian' /&gt;" Guid="8ecb916e-a72e-4443-98b1-28ea35f586d3" ScopeSelectorArgument="&lt;html app='revenuecycle.exe' isremoteapp='1' title='RevElate' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="bfbf2db1adc100bdab0cfc97d933c7b5.png" xmlns="">0BAndN_6y8E6ywEzrJ3jW9A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

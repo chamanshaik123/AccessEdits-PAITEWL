@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Deceased Date",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "xr5eYZry7UyMcs6KxxOihQ",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/xr5eYZry7UyMcs6KxxOihQ",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/QkVHpiFG00KBqbs5VvBuFA",
+  "Created": "2025-06-14T12:01:40.3942327Z",
+  "Updated": "2025-06-14T12:01:40.3942327Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

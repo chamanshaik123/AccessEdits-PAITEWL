@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="IpgP-a_zbEyMxNN8IsQQFg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="7d877688-aa5b-4727-a019-836f7241a0e0" CvTextArea="35, 304, 37, 12" CvTextArgument="Cancel" CvType="Text" DesignTimeRectangle="0, 300, 350, 22" DesignTimeScaleFactor="1" FullSelectorArgument="&lt;ctrl name='DropDown' role='popup menu' /&gt;&lt;ctrl name='Cancel' role='menu item' /&gt;" FuzzySelectorArgument="&lt;ctrl name='DropDown' role='popup menu' /&gt;&lt;ctrl name='Cancel' role='menu item' automationid='' check:fulltext='Cancel' /&gt;" Guid="af9c4ce6-3e3a-4b21-98f6-28b7fecd2a5a" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='mnuCOB' isremoteapp='1' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="6cd08779f839118a9939e7b58b901beb.png" xmlns="">09jyMtLuwhEWVft0y2o15IQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

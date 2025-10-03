@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Revenue Cycle - United States Base Experience",
+  "Type": "App",
+  "Id": "Xyh9E17nkUCRbhMycq85Bg",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/Xyh9E17nkUCRbhMycq85Bg",
+  "Created": "2025-07-14T16:35:47.4329761Z",
+  "Updated": "2025-07-14T16:35:47.4329761Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

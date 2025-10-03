@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Please be informed that…",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "OZLjz1ZFn0GB0SGGisWD1Q",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/OZLjz1ZFn0GB0SGGisWD1Q",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/ukgWqz5djUut1BmZOdTYIQ",
+  "Created": "2025-07-17T23:17:59.47978Z",
+  "Updated": "2025-07-17T23:17:59.47978Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="hKuQwlyb5EeQ6QpcU3aiUA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="8241157b-decb-4ba7-8ca3-a5822afa6fd1" CvElementArea="190, 119, 74, 23" CvTextArea="219, 125, 16, 11" CvTextArgument="No" CvType="Button" DesignTimeRectangle="190, 119, 75, 23" DesignTimeScaleFactor="1" ElementType="Button" FullSelectorArgument="&lt;wnd aaname='No' cls='Button' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='No' cls='Button' check:text='&amp;amp;No' /&gt;" Guid="b1f20451-8781-4d25-9a78-88485ab245d6" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' isremoteapp='1' title='Guarantor Age' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="e0b1dc3268b7ddcb8d8698d93bdec933.png" xmlns="">0aW0Y5OByYke3dS5bohpUrQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

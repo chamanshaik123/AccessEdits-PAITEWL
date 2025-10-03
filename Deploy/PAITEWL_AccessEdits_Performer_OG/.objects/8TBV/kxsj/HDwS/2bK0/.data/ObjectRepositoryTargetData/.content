@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="IojYJNK5EkqGWbcKJ0BYKQ" Reference="J-GH-OIaQEaHiNcjAacQKw/2bK0Hg6xUUeP0o59zyKehg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="ccc0ae0d-aa48-46b0-8bc4-9217a5a63794" CvElementArea="703, 291, 62, 23" CvTextArea="715, 296, 40, 14" CvTextArgument="Update" CvType="Button" DesignTimeRectangle="704, 292, 61, 22" DesignTimeScaleFactor="1" ElementType="Button" FullSelectorArgument="&lt;webctrl tag='BUTTON' aaname='Update' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='BUTTON' aaname='Update' type='button' class='IccButtonGradient' check:text='Update' /&gt;" Guid="4bbc69f0-8f94-472e-a200-551945d2287e" ScopeSelectorArgument="&lt;html app='revenuecycle.exe' isremoteapp='1' title='RevElate' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="794cd7d5cf8ae91efe657093714c4394.png" xmlns="">0suUD_ggUbUGy5yPNO7aZJw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

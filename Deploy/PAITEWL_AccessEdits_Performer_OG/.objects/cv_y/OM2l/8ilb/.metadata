@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Invalid SSN - First Three Characters Cannot B",
+  "Type": "Screen",
+  "Id": "8ilbAIdTqEOp0woxYnyNZA",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/8ilbAIdTqEOp0woxYnyNZA",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/OM2lEaJFkkmULSiYF6gpZg",
+  "Created": "2025-07-12T21:28:54.2592493Z",
+  "Updated": "2025-07-12T21:28:54.2592493Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

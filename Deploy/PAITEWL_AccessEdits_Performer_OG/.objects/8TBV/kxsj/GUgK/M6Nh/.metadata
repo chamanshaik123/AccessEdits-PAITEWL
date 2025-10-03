@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Cancel_Soarian",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "M6Nh0PQrFE6rF9lSPYfXZw",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/M6Nh0PQrFE6rF9lSPYfXZw",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/GUgKhyQgBEyqA1n973Jx_A",
+  "Created": "2025-06-26T15:51:02.2026895Z",
+  "Updated": "2025-07-03T02:46:38.2493851Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

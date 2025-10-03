@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Revise Patient",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "k5uDWAvcY0CmpIZdhWgnnw",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/k5uDWAvcY0CmpIZdhWgnnw",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/GUgKhyQgBEyqA1n973Jx_A",
+  "Created": "2025-06-26T16:03:11.9979972Z",
+  "Updated": "2025-06-26T16:03:11.9979972Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

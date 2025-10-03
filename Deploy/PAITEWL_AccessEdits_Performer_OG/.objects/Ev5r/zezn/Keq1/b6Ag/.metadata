@@ -1,0 +1,16 @@
+﻿{
+  "Name": "Remove Expired Plan Unavailable",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "b6Agftj85ECvtiimRsCbCw",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/b6Agftj85ECvtiimRsCbCw",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/Keq1TpBsAkapZv04VLfL5Q",
+  "Created": "2025-07-13T12:46:26.9873958Z",
+  "Updated": "2025-07-13T12:46:44.7632512Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

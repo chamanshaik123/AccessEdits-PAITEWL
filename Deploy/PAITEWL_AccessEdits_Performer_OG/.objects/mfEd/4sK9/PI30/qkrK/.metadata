@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Work Extension Guarantor",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "qkrKwP3DbUGHXxzbg6-fgQ",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/qkrKwP3DbUGHXxzbg6-fgQ",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/PI30576V7kS7j8N3xTHcAw",
+  "Created": "2025-07-12T16:12:23.5861866Z",
+  "Updated": "2025-07-13T15:09:21.562128Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

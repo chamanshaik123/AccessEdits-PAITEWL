@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="sywIYH5fE0C-pFTC3hWcKg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="dd4ae91c-069d-4606-84c1-09fe85de9d93" CvElementArea="21, 166, 278, 25" CvType="InputBox" DesignTimeRectangle="22, 167, 277, 23" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;wnd cls='WindowsForms1?.EDIT.*' /&gt;" Guid="b1c0d57e-c040-46fb-ab60-3b559cc37cb0" ImageBase64="" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmFlexForm' isremoteapp='1' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="dd4ae91c-069d-4606-84c1-09fe85de9d93" CvTextArea="21, 152, 165, 12" CvTextArgument="Street Address2/Appt Number:" CvType="Text" DesignTimeRectangle="19, 150, 277, 17" ElementType="Text" FullSelectorArgument="&lt;wnd aaname='Street Address2?Appt Number:' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='Street Address2?Appt Number:' check:text='Street Address2/Appt Number:' /&gt;" Guid="8b4b8754-4638-47d8-bf02-32db2a324fd6" SearchSteps="Selector, FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="b1c5fa2c5cb1ae9875b644bcfdf81945.png" xmlns="">0ZXVDhVRM5kWFMqxar1SM2A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

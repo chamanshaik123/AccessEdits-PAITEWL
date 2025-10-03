@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="sfHYZ5adn0Sa4gbFLqKr6w" Reference="J-GH-OIaQEaHiNcjAacQKw/YloNNx4Cf0So7L1QuiWXMA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="8c716b05-281c-470b-b4b0-8f405e5d3117" CvElementArea="1408, 179, 21, 19" CvType="Icon" DesignTimeRectangle="1409, 181, 20, 16" DesignTimeScaleFactor="1" ElementType="Icon" FullSelectorArgument="&lt;webctrl tag='IMG' aaname='?efresh' rowName='?hange*iew' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='IMG' aaname='?efresh' rowName='?hange*iew' type='' class='gwt-Image image-normal min-w-20 d-block' /&gt;" Guid="c5aaec17-fe0f-4368-a7fc-7edcccb3b611" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAABgAAAAUCAYAAACXtf2DAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFISURBVEhL5ZShjoNAEIYROAQCgUDgEBX4CgQCgcDxCDieoQKJwFfiKisRTSp4AAQJAoFA4hD4ufyb7Il2OPYuOXE58QmYf+efzMyutm0b/Sb/yGBZFmrbVrCuK6vhODTo+56CICBN0z5xXZemaWL1r3xpcLvdyDAM0nWd0jSlqqroer0KU07PsWswDAOZpkmO49Dz+WQ1KuwaJEki2tE0DRuXoFVFUbAxsGuA6sMwZGMSJPc8TxSS5zmreTNAa7ApOJRlmfjGBr3q8C+KIrIsS2ht26ayLN90bwYQ4YDkfD6zBpLL5SJ0XdexcbZF0uQoOYjjWGwaFwO7M6jr+jA5FgCFYCG4ONg1OAJ3BH3HMozjyGqAssHj8RCbgsGfTidROQZ8v99ZvUTJAOvo+75IKhPjZqs8F99q0TzPym+Q5MczUOWvG2z0AaCSspBMNTmSAAAAAElFTkSuQmCC" ScopeSelectorArgument="&lt;html app='revenuecycle.exe' htmlwindowname='saml' isremoteapp='1' title='Cerner Soarian*' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="5d55b2a97edb7bfc9f1046c73e9ab9be.png" xmlns="">0kpGamtrYsEelVVKX7hE2PQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

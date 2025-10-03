@@ -1,0 +1,17 @@
+﻿{
+  "Name": "RevElate",
+  "Type": "Element",
+  "TaxonomyType": "Checkbox",
+  "Id": "GfbTj6KVGUeyGKtGPIstAg",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/GfbTj6KVGUeyGKtGPIstAg",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/TZzuknXvlEyULSPLqj0aWQ",
+  "Created": "2025-06-23T12:10:19.6183344Z",
+  "Updated": "2025-06-23T12:11:42.0474779Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

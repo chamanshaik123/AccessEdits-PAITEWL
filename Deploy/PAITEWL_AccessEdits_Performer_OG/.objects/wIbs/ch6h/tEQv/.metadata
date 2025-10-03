@@ -1,0 +1,13 @@
+﻿{
+  "Name": "AddModify Person(1)",
+  "Type": "Screen",
+  "Id": "tEQvo_l0o0mPgQlSf-itnQ",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/tEQvo_l0o0mPgQlSf-itnQ",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/ch6haOxmt0WZDMBe3LaGPg",
+  "Created": "2025-07-21T12:58:12.3436053Z",
+  "Updated": "2025-07-21T12:58:12.3436053Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

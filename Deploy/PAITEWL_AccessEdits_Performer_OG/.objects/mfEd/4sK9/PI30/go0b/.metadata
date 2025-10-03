@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Cance_InsuranceSummary",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "go0bMDqUj0qxaEla0dDjgA",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/go0bMDqUj0qxaEla0dDjgA",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/PI30576V7kS7j8N3xTHcAw",
+  "Created": "2025-07-13T12:50:35.5756082Z",
+  "Updated": "2025-07-17T21:31:52.84014Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

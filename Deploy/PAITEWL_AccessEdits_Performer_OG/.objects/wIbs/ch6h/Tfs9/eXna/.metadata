@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Exit",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "eXnagxoPJkCtrQ-wRYlSWA",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/eXnagxoPJkCtrQ-wRYlSWA",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/Tfs9M6WaWUCicECnGQhpRw",
+  "Created": "2025-08-11T20:16:02.3692156Z",
+  "Updated": "2025-08-11T20:16:02.3692156Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

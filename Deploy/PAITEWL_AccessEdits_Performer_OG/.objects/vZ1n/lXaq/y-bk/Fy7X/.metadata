@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Street Address2Appt Nu…",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "Fy7XtcOXLEOe5twVrRIswg",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/Fy7XtcOXLEOe5twVrRIswg",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/y-bkU4X6-ku0JqN9sVUqTA",
+  "Created": "2025-07-13T20:12:55.8675639Z",
+  "Updated": "2025-07-13T20:12:55.8675639Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

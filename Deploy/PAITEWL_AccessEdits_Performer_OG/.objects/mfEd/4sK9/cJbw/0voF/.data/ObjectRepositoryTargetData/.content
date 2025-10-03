@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="hV7dqE-Cv0iWyxkl5ZOZxQ" Reference="J-GH-OIaQEaHiNcjAacQKw/0voFRwrx0EGMcR14wRPN9w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="c6a72322-c9d4-459e-9716-089cd3bb671a" CvTextArea="94, 28, 40, 15" CvTextArgument="Groups" CvType="Text" DesignTimeRectangle="86, 23, 57, 24" DesignTimeScaleFactor="1" FullSelectorArgument="&lt;wnd ctrlname='tbMenu' /&gt;&lt;ctrl name='Groups' role='menu item' /&gt;" FuzzySelectorArgument="&lt;wnd ctrlname='tbMenu' /&gt;&lt;ctrl name='Groups' role='menu item' automationid='' check:fulltext='Groups' /&gt;" Guid="7da13494-e851-46bd-a15a-49c095fd2e6c" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmMain' isremoteapp='1' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="48688c19441795e9a636554260790039.png" xmlns="">0sFXhUxCnZE25QKWe512aEg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

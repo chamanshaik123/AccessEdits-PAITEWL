@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Person Lock",
+  "Type": "Screen",
+  "Id": "eE8-36bkK02wLtJuSNLYEg",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/eE8-36bkK02wLtJuSNLYEg",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/BMQhdBpFNkOqUP3qdD9MxA",
+  "Created": "2025-08-11T20:06:39.4910981Z",
+  "Updated": "2025-08-11T20:06:39.4910981Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

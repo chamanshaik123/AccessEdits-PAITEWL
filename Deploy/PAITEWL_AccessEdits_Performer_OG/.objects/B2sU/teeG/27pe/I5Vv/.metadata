@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Element_Fuzzy",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "I5VvtCb4_kK_96omhq6cNA",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/I5VvtCb4_kK_96omhq6cNA",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/27peo9Y1H0ysTD0cy3b1ZA",
+  "Created": "2025-06-11T21:06:37.8509761Z",
+  "Updated": "2025-06-12T09:14:08.4998596Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

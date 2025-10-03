@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Select",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "1J2XddmgsEmP-kSkOZKX1Q",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/1J2XddmgsEmP-kSkOZKX1Q",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/GUgKhyQgBEyqA1n973Jx_A",
+  "Created": "2025-06-26T18:07:28.9577575Z",
+  "Updated": "2025-06-26T18:07:28.9577575Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

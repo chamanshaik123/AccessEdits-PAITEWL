@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="hQQkp_ekWU-ecYXjSdRH5A" Reference="J-GH-OIaQEaHiNcjAacQKw/Q0rzY-HpdUumt49c06u_hQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="1760ffa1-13fa-43cc-93c9-c5906900e53e" CvElementArea="243, 428, 272, 26" CvType="InputBox" DesignTimeRectangle="244, 429, 270, 24" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl type='text' class='CUI-OptionalTextbox' tag='INPUT' aaname='' /&gt;" Guid="1b765ad9-78ef-44e1-9280-f64486491360" IsResponsive="True" ScopeSelectorArgument="&lt;html app='revenuecycle.exe' isremoteapp='1' title='RevElate' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="1760ffa1-13fa-43cc-93c9-c5906900e53e" CvTextArea="88, 434, 151, 12" CvTextArgument="HL7 Transaction Includes:" CvType="Text" DesignTimeRectangle="20, 434, 218, 14" ElementType="Text" FullSelectorArgument="&lt;webctrl aaname='HL7*Transaction*Includes*' tag='DIV' class='gwt-Label' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='HL7*Transaction*Includes*' tag='DIV' class='gwt-Label' type='' check:text='HL7 Transaction Includes:' /&gt;" Guid="14591e29-b1b6-4276-bf24-0ba2477dd6d3" SearchSteps="Selector, FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="f55cc6ca29294026c95ddabf2817e0c2.png" xmlns="">0IidgBaS4yUKag-l8qVr8bA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

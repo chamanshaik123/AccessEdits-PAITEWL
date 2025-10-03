@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Business Phone Number",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "QuEj9JCQhkez36GRrQKPtw",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/QuEj9JCQhkez36GRrQKPtw",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/PI30576V7kS7j8N3xTHcAw",
+  "Created": "2025-08-24T17:22:41.1237988Z",
+  "Updated": "2025-08-24T17:22:41.1237988Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

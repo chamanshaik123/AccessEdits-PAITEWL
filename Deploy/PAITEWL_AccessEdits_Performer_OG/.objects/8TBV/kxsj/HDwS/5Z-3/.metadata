@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Cancel_RevelateDialogCancel",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "5Z-3AneQbkOtChrO7wm8Wg",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/5Z-3AneQbkOtChrO7wm8Wg",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/HDwS_ee9JE2z0zhSqi58Lw",
+  "Created": "2025-07-16T09:16:21.7170353Z",
+  "Updated": "2025-07-16T09:17:37.032361Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

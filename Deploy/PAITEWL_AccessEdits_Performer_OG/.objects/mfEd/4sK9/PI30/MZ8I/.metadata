@@ -1,0 +1,17 @@
+﻿{
+  "Name": "MobilePager Number Guarantor",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "MZ8IfQXZPkuHvUPpeXD4eg",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/MZ8IfQXZPkuHvUPpeXD4eg",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/PI30576V7kS7j8N3xTHcAw",
+  "Created": "2025-07-12T16:08:56.8097463Z",
+  "Updated": "2025-07-13T19:44:25.6270845Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

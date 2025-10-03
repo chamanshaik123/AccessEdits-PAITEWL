@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="5rTFUFWNCU6nSOQYkhNo1A" Reference="J-GH-OIaQEaHiNcjAacQKw/NK1_wLCl1kWf3fY07UmBvA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="844f653b-c24e-493b-a1c7-9f29871a1064" CvElementArea="502, 109, 252, 26" CvType="InputBox" DesignTimeRectangle="503, 110, 250, 24" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl type='text' class='IccTextBox' tag='INPUT' aaname='ID Number:' /&gt;" Guid="d5dc1b10-5a3e-41bf-a66b-f361fa384ff7" IsResponsive="True" ScopeSelectorArgument="&lt;html app='revenuecycle.exe' isremoteapp='1' title='RevElate' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="844f653b-c24e-493b-a1c7-9f29871a1064" CvTextArea="393, 115, 65, 12" CvTextArgument="ID Number:" CvType="Text" DesignTimeRectangle="394, 115, 105, 14" ElementType="Text" FuzzySelectorArgument="&lt;webctrl id='Label_ctlcmpIDNumber' type='' class='field-label' tag='LABEL' aaname='' check:text='ID Number:' /&gt;" Guid="2c627eac-0991-41a8-8442-3538fc8aa952" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="d4947acb161db7e8aa242aab40fa49e2.png" xmlns="">0ZZ1cwVlNM0mmlYv2Aj56FA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

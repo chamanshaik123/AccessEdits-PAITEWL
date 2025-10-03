@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Address Validation",
+  "Type": "Screen",
+  "Id": "XjbXMydl7k-muXkGQjheYw",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/XjbXMydl7k-muXkGQjheYw",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/6Zg2k1dUrkmLFw9ZmO5nhA",
+  "Created": "2025-07-13T21:02:30.3538378Z",
+  "Updated": "2025-07-13T21:02:30.3538378Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

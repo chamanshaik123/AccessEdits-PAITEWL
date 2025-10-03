@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="W8ygRoeSzUq4Em77IVX05A" Reference="J-GH-OIaQEaHiNcjAacQKw/B1xqvf29kUG7v0XXWD5pWA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="70b7822e-4c16-414e-85aa-27ae7e555053" CvElementArea="224, 257, 17, 17" CvType="CheckBox" DesignTimeRectangle="226, 258, 14, 14" DesignTimeScaleFactor="1" ElementType="CheckBox" FullSelectorArgument="&lt;webctrl tag='INPUT' type='checkbox' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='INPUT' type='checkbox' class='' aaname='' /&gt;" Guid="4a5ca450-4eaf-4164-bc22-55d753c4722e" ScopeSelectorArgument="&lt;html app='revenuecycle.exe' htmlwindowname='saml' isremoteapp='1' title='Cerner Soarian*' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="1">
+          <Target CVScreenId="70b7822e-4c16-414e-85aa-27ae7e555053" CvElementArea="219, 175, 106, 26" CvTextArea="231, 180, 83, 14" CvTextArgument="Mark Complete" CvType="Button" DesignTimeRectangle="221, 177, 103, 24" ElementType="Cell" FullSelectorArgument="&lt;webctrl tag='TD' aaname='Mark Complete' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='TD' aaname='Mark Complete' type='' class='' /&gt;" Guid="9cfa60ca-5057-49a7-9eee-be07c177502f" SearchSteps="Selector, FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="e34140805c153ceadb70b165d0de194f.png" xmlns="">0uSpw83V0OUWjZfoK-g6mdQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Check</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="be64CKX6vkGMzDOk2Xisow" Reference="J-GH-OIaQEaHiNcjAacQKw/Ic9xd4vbC0iGQ2z9pj3S8g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="6fa2f931-ce4f-4d8c-993a-9ed8b4c33883" CvTextArea="664, 75, 151, 12" CvType="AnyWordGroup" DesignTimeRectangle="665, 76, 160, 13" DesignTimeScaleFactor="1" ElementType="Text" FullSelectorArgument="&lt;webctrl tag='LABEL' rowName='Employer:*' id='ctlDisplayEmployer' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='LABEL' rowName='Employer: ' id='ctlDisplayEmployer' type='' class='field truncated-label' /&gt;" Guid="90a73a8a-8547-40f4-8173-c84f9873d81a" ImageBase64="" ScopeSelectorArgument="&lt;html app='revenuecycle.exe' isremoteapp='1' title='RevElate' /&gt;" SearchSteps="Selector" Version="V4" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="1">
+          <Target CVScreenId="6653c37a-1c3b-439e-ab2a-95ff1234331a" CvTextArea="546, 77, 55, 14" CvTextArgument="Employer:" CvType="Text" DesignTimeRectangle="547, 73, 57, 22" ElementType="Text" FullSelectorArgument="&lt;webctrl tag='TD' aaname='Employer:*' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='TD' aaname='Employer: ' type='' class='' check:text='Employer:' /&gt;" Guid="743b2ab9-709f-4a03-87cd-8d55b6b32bb0" ImageBase64="" SearchSteps="Selector, FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="6ee00e2f908321aa17e1e6bab86b5be5.png" xmlns="">09wN5npoFhkehL6p2pt2Rxw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

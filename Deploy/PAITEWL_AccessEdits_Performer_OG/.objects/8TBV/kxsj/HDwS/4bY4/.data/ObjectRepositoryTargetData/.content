@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Ypc_Yy9P90GlLjxpQfZQ3w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="88fc32bb-6569-4a4c-b144-f41a576d43c1" DesignTimeRectangle="662, 257, 195, 18" DesignTimeScaleFactor="1" ElementType="Text" FullSelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl tag='TD' class='IccComboBoxPopupTableCell' parentclass='IccComboBoxPopupTableSelectedRow' /&gt;" Guid="511660be-fb0a-4dc9-bdb2-74e46c5fedf4" ScopeSelectorArgument="&lt;html app='revenuecycle.exe' isremoteapp='1' title='RevElate' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="c6762d4850fb37c95fd410f86057fc73.png" xmlns="">0tP_MtCkO_Ee7W9i1zRhRpg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

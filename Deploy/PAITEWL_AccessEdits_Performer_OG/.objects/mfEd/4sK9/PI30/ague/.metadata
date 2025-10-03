@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Health Plan Type",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "aguecRXT4kKLRepNGcFEEA",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/aguecRXT4kKLRepNGcFEEA",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/PI30576V7kS7j8N3xTHcAw",
+  "Created": "2025-06-16T20:13:47.4751172Z",
+  "Updated": "2025-06-16T20:13:47.4751172Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

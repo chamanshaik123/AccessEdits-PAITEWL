@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="c8DWHBW-AEe4Y3j0CFye8A" Reference="J-GH-OIaQEaHiNcjAacQKw/P_ex_-59uUmi93wZY43SZg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="14, 321, 1395, 469" DesignTimeScaleFactor="1" FullSelectorArgument="&lt;wnd aaname='Insurance Primary' /&gt;&lt;ctrl name='*' role='client' /&gt;" Guid="9f879d5b-6a9e-4fb9-ad0f-f1e2f613d921" ImageBase64="" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmConversation' isremoteapp='1' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="b484b73c039e81b243aafe6120543daf.png" xmlns="">0RUJw_nKEGkerv4mNnMRWLQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TakeScreenshot</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

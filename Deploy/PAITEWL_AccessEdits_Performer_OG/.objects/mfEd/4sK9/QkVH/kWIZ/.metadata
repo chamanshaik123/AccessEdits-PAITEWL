@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Deceased",
+  "Type": "Element",
+  "TaxonomyType": "Dropdown",
+  "Id": "kWIZeeER10e5Ztra3iiabg",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/kWIZeeER10e5Ztra3iiabg",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/QkVHpiFG00KBqbs5VvBuFA",
+  "Created": "2025-06-04T09:46:58.9533742Z",
+  "Updated": "2025-06-04T09:46:58.9533742Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

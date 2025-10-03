@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Remove Expired Plan",
+  "Type": "Element",
+  "Id": "__rLsuE2QUeUnK4JucNjrQ",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/__rLsuE2QUeUnK4JucNjrQ",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/Keq1TpBsAkapZv04VLfL5Q",
+  "Created": "2025-07-03T01:26:23.8487718Z",
+  "Updated": "2025-07-03T01:26:23.8487718Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

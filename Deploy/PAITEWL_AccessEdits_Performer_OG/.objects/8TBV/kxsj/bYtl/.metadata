@@ -1,0 +1,16 @@
+﻿{
+  "Name": "Revenue Cycle - United States Base Experience",
+  "Type": "Screen",
+  "Id": "bYtle0nd80K9uRyek1mdng",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/bYtle0nd80K9uRyek1mdng",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/kxsjbC1RGEu4c5cQfzK8Pw",
+  "Created": "2025-06-23T12:15:33.5296056Z",
+  "Updated": "2025-06-23T20:41:24.8531493Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

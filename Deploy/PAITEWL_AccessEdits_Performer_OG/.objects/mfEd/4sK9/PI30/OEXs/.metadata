@@ -1,0 +1,17 @@
+﻿{
+  "Name": "By Plan Name_WorkAround",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "OEXsvjrzpE6cnXXNiyEaWw",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/OEXsvjrzpE6cnXXNiyEaWw",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/PI30576V7kS7j8N3xTHcAw",
+  "Created": "2025-06-18T17:42:53.2969226Z",
+  "Updated": "2025-06-18T17:43:08.1654795Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

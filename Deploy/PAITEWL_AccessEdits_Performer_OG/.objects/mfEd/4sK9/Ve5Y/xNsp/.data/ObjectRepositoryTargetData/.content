@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="3cKPsGHRZkyfeIqaec-ApA" Reference="J-GH-OIaQEaHiNcjAacQKw/xNsps3_opUCPxa7XDrvtHw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="5b0e4202-f810-4d7f-abcd-59830f02f391" DesignTimeRectangle="265, 314, 955, 19" DesignTimeScaleFactor="1" ElementType="ListItem" FullSelectorArgument="[string.Format(&quot;&lt;wnd ctrlname='lvwEncounterList' /&gt;&lt;ctrl name='{0}' role='list item' /&gt;&quot;, in_strIDnumber)]" FuzzySelectorArgument="[string.Format(&quot;&lt;wnd ctrlname='tlpl_main' /&gt;&lt;wnd ctrlname='tlpl_SubMain' /&gt;&lt;wnd ctrlname='tlpl_searchlist' /&gt;&lt;wnd ctrlname='pnlEnctrMain' /&gt;&lt;wnd ctrlname='pnlEncounter' /&gt;&lt;wnd ctrlname='lvwEncounterList' /&gt;&lt;ctrl name='{0}' role='list item' automationid='' check:text='{0}' /&gt;&quot;, in_strIDnumber)]" Guid="8b6ddfe6-965d-4976-8d21-289aaca587a0" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmMain' isremoteapp='1' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="d0bbb7f2343c8dffe07075400d491018.png" xmlns="">0R5ZBLtAxCUSw-cE2t82KHA</imageRef>
+    </TargetAnchorable>
+    <scg:List x:TypeArguments="ObjectRepositoryVariableData" x:Key="Variables" Capacity="1">
+      <ObjectRepositoryVariableData DefaultValue="82000514804" IsVariable="False" Name="in_strIDnumber" />
+    </scg:List>
+    <x:String x:Key="ActivityType">GetAttributeGeneric</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

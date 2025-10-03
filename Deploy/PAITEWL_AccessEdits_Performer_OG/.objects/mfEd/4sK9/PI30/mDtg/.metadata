@@ -1,0 +1,17 @@
+﻿{
+  "Name": "GT Mailing Address SP",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "mDtgVYWNEkujwK0mVBp4zw",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/mDtgVYWNEkujwK0mVBp4zw",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/PI30576V7kS7j8N3xTHcAw",
+  "Created": "2025-07-13T20:03:25.8126858Z",
+  "Updated": "2025-07-13T21:13:21.0429115Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

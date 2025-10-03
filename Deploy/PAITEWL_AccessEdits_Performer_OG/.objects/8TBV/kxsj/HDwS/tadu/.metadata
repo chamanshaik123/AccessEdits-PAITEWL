@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Close Manage Employment",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "taduvCgpSkmhesVySfLWAQ",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/taduvCgpSkmhesVySfLWAQ",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/HDwS_ee9JE2z0zhSqi58Lw",
+  "Created": "2025-06-26T12:29:10.7764532Z",
+  "Updated": "2025-07-08T21:04:44.1064404Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

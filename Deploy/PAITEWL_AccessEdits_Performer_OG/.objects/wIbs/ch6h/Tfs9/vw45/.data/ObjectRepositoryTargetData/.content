@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="il--QRpfdUSa8598E-E19A" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="297a4ef8-ceec-4aa8-82a5-8b7f99cd7f9d" DesignTimeRectangle="16, 92, 514, 19" DesignTimeScaleFactor="1" ElementType="ListItem" FullSelectorArgument="&lt;wnd ctrlname='lvwLocks' /&gt;&lt;ctrl role='list item' /&gt;" Guid="8d9f853e-eeb5-4d52-8e98-78389442a16a" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmView' isremoteapp='1' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="21bb032189556a8b54d7dbd74e26f14e.png" xmlns="">0mc3HkSVHKESjXD5O-IzZ1w</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

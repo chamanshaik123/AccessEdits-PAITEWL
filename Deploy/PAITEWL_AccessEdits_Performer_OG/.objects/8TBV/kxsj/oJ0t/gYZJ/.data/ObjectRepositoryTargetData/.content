@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="YeWAx7GoyE-cwrNMKY_08Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="eb84fa04-4162-4453-a8e8-4a84aeab50e5" DesignTimeRectangle="105, 355, 38, 14" DesignTimeScaleFactor="1" ElementType="Text" FullSelectorArgument="&lt;webctrl id='ctlNumberOfEnc' tag='LABEL' class='readonly*' /&gt;" FuzzySelectorArgument="&lt;webctrl id='ctlNumberOfEnc' tag='LABEL' class='readonly*' type='' aaname='' /&gt;" Guid="93d15b22-435f-4fa2-8233-1c60ad2c34be" ScopeSelectorArgument="&lt;html app='revenuecycle.exe' isremoteapp='1' title='RevElate' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="3dc67d9faea1ca79798cc75fa62140d3.png" xmlns="">0qTxuQJVS2kqVA96fVjqgVA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetAttributeGeneric</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

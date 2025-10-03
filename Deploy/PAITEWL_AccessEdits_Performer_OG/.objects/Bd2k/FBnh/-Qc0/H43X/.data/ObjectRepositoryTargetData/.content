@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="i7hzu9_CV0eStHPsSWbz-w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="b357abfd-443d-426b-a815-2bd709507996" CvElementArea="171, 119, 74, 22" CvTextArea="200, 125, 17, 11" CvTextArgument="OK" CvType="Button" DesignTimeRectangle="171, 119, 74, 22" DesignTimeScaleFactor="1" ElementType="Button" Guid="253310ec-f75e-492a-b4df-7ab0016d3de5" ScopeSelectorArgument="&lt;wnd app='wfica32.exe' cls='Transparent Windows Client' title='CSC - \\Remote' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="588a04e82f23c8ce4f906114e7060473.png" xmlns="">0NGhWDcAvuEKVq18Adav67w</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

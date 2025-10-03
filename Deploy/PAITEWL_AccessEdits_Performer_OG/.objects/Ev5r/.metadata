@@ -1,0 +1,15 @@
+﻿{
+  "Name": "MenuOptionAfterRightClick",
+  "Type": "App",
+  "Id": "Ev5rrKUkDEmhzK9ESOzN_w",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/Ev5rrKUkDEmhzK9ESOzN_w",
+  "Created": "2025-07-03T01:23:03.2114056Z",
+  "Updated": "2025-07-03T01:23:34.8362213Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

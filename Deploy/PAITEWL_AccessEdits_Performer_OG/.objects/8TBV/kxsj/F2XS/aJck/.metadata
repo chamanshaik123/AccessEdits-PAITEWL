@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Change View Collapse",
+  "Type": "Element",
+  "TaxonomyType": "Icon",
+  "Id": "aJcko_dlwUmdSvqMjRy93Q",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/aJcko_dlwUmdSvqMjRy93Q",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/F2XSecHMqkqjCzdplJdEhQ",
+  "Created": "2025-06-25T10:44:30.6674089Z",
+  "Updated": "2025-06-25T10:45:16.1979082Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

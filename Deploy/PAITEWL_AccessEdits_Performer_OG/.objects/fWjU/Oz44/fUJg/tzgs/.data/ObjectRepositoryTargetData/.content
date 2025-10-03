@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="b1Gxt1E-PUGPEUV3x-IOqA" Reference="J-GH-OIaQEaHiNcjAacQKw/tzgsJ_qCz0WKiwFdIvqe8Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="63, 54, 321, 67" DesignTimeScaleFactor="1" ElementType="Text" FullSelectorArgument="&lt;wnd aaname='*patient*' cls='Static' casesensitive:aaname='false' /&gt;" FuzzySelectorArgument="&lt;wnd cls='Static' casesensitive:aaname='false' /&gt;" Guid="d3e63344-141c-450f-b531-236a872a7d38" ImageBase64="" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' isremoteapp='1' title='Patient Accounting|HIM|Add.*Modify.*' matching:title='regex' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="be5a814deb58b4034b1d53bbe9814e81.png" xmlns="">04WNmqy65vkKg7cWhcvNe_A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

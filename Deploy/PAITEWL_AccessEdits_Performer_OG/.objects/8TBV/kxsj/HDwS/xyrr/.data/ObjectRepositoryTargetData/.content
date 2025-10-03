@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="eucGgKfl8UiQzW-IXa418g" Reference="J-GH-OIaQEaHiNcjAacQKw/xyrrPWJOrUevTi8DCpT7qw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="f4097191-e569-416d-9dc5-89b0f1761841" CvElementArea="246, 307, 17, 15" CvType="RadioButton" DesignTimeRectangle="248, 309, 12, 12" DesignTimeScaleFactor="1" ElementType="RadioButton" FullSelectorArgument="&lt;webctrl tag='INPUT' type='radio' aaname='*ll*odes*' parentclass='gwt-RadioButton' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='INPUT' type='radio' aaname='*ll*odes*' parentclass='gwt-RadioButton' class='' /&gt;" Guid="12abd334-913e-4925-a028-cc8368be91b8" ScopeSelectorArgument="&lt;html app='revenuecycle.exe' isremoteapp='1' title='RevElate' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="1">
+          <Target CVScreenId="f4097191-e569-416d-9dc5-89b0f1761841" CvTextArea="265, 309, 50, 12" CvTextArgument="All Codes" CvType="Text" DesignTimeRectangle="263, 309, 52, 14" ElementType="Text" FullSelectorArgument="&lt;webctrl aaname='*ll*odes*' tag='LABEL' parentclass='gwt-RadioButton' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='*ll*odes*' tag='LABEL' parentclass='gwt-RadioButton' type='' class='' check:text='All Codes' /&gt;" Guid="af156caf-3ae8-4d38-b75a-8f0e2b1e9a84" SearchSteps="Selector, FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="81531e13e806b9c0a794450180d0e2f4.png" xmlns="">06QERAfdrcUGwG_h0KbRTAA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

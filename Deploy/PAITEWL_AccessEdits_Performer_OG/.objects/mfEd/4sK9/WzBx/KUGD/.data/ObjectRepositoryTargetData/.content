@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="f-4YjMfFcEikpVEpX4_sRQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="e21a257f-cd76-4468-86b4-0ec1b710ba3d" CvElementArea="329, 227, 93, 26" CvTextArea="339, 235, 68, 12" CvTextArgument="New Person" CvType="Button" DesignTimeRectangle="328, 227, 93, 27" DesignTimeScaleFactor="1" ElementType="Button" FullSelectorArgument="&lt;wnd ctrlname='cernerStyledTableLayoutPanel1' /&gt;&lt;wnd ctrlname='cmdNewPerson' /&gt;" FuzzySelectorArgument="&lt;wnd ctrlname='cernerStyledTableLayoutPanel1' /&gt;&lt;wnd ctrlname='cmdNewPerson' check:text='&amp;amp;New Person' /&gt;" Guid="a503df88-3d5a-4239-8b62-2299b2369cbf" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmMaintReltn' isremoteapp='1' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="a85c715a0c258357e9ead27937744994.png" xmlns="">0OMJ8xzMy-0WMmI0vNaudeA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

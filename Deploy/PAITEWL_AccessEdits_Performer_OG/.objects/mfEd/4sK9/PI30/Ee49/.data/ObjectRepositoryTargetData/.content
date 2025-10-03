@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="PNZnNL84H0uMadLgZoXrSQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="badc0047-cb1d-4213-a71d-9d75543fdbba" CvElementArea="876, 202, 201, 26" CvType="InputBox" DesignTimeRectangle="877, 204, 200, 23" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;wnd ctrlname='cstlpMain' /&gt;&lt;wnd ctrlname='mskMasked' /&gt;&lt;wnd ctrlname='mskMasked' /&gt;" Guid="d94079be-f318-42bc-94c3-e3d6169b5e00" ImageBase64="" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmConversation' isremoteapp='1' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="badc0047-cb1d-4213-a71d-9d75543fdbba" CvTextArea="877, 188, 134, 12" CvTextArgument="* Social Security Number:" CvType="Text" DesignTimeRectangle="876, 187, 198, 18" ElementType="Text" FullSelectorArgument="&lt;wnd aaname='Social Security Number:' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='Social Security Number:' check:text='Social Security Number:' /&gt;" Guid="578b5dd0-4723-44d8-8153-eeeed9516aca" SearchSteps="Selector, FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="94327b109d06d4f0cb0d02cfb17d2d5f.png" xmlns="">01RVdcbtrIUiOiwShv7pg4g</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

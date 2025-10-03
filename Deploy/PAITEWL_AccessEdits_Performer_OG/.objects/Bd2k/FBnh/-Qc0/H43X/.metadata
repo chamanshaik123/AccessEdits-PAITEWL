@@ -1,0 +1,14 @@
+﻿{
+  "Name": "OK",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "H43Xq1_B20aHvl53vUESpg",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/H43Xq1_B20aHvl53vUESpg",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/-Qc0K7MfPk2RUBsxir8iJA",
+  "Created": "2025-07-15T19:36:17.0837133Z",
+  "Updated": "2025-07-15T19:36:17.0837133Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

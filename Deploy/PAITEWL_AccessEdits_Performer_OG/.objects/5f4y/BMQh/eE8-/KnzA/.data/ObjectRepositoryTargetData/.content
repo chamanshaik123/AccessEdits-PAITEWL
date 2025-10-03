@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="_OdHfI3rQEmvhWNIEDEuZw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="26ee8944-6724-4a95-9381-dad01b182c70" DesignTimeRectangle="279, 141, 93, 27" DesignTimeScaleFactor="1" ElementType="Button" FullSelectorArgument="&lt;wnd ctrlname='cmdViewLocks' aaname='View Locks' /&gt;" Guid="30a08eae-ca2e-424d-a79a-60aa8a256e8e" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='PMLockMessageBox' isremoteapp='1' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="cc46dc7d01f70c03f096110e61977b75.png" xmlns="">0-h_CIEmdV0m-05ZYfpHlfQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

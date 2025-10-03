@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="LpTu_WE_006OIMGl_FItww" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="ac801edd-397d-4442-81fd-b23096c10410" CvTextArea="1099, 402, 146, 12" CvTextArgument="Insured Card Name Middle:" CvType="Text" DesignTimeRectangle="14, 321, 1395, 469" DesignTimeScaleFactor="1" ElementType="Text" FullSelectorArgument="&lt;wnd aaname='Insurance Primary' /&gt;&lt;ctrl name='Previous Person Comments:' role='client' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='Insurance Primary' /&gt;&lt;ctrl name='Previous Person Comments:' role='client' automationid='' check:text='Previous Person Comments:' /&gt;" Guid="55ab1367-b984-4d8a-8263-f404fbfb614c" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmConversation' isremoteapp='1' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="56e17ab6e67573115e308232b56af468.png" xmlns="">0FLlqRkl-FE6obztykqWTwQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TakeScreenshot</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

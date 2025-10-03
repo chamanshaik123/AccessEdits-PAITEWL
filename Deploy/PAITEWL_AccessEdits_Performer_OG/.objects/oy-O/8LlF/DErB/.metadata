@@ -1,0 +1,17 @@
+﻿{
+  "Name": "IE Cerner Soarian View Change Information",
+  "Description": "Manage Employment",
+  "Type": "Screen",
+  "Id": "DErB-ewTu0az1ishZ7W_og",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/DErB-ewTu0az1ishZ7W_og",
+  "ParentRef": "J-GH-OIaQEaHiNcjAacQKw/8LlFqT1YFEif0b1K4aAjfg",
+  "Created": "2025-07-08T12:27:50.8701013Z",
+  "Updated": "2025-07-09T12:14:31.684287Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

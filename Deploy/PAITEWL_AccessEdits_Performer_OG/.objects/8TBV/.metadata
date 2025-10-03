@@ -1,0 +1,15 @@
+﻿{
+  "Name": "RevElate",
+  "Type": "App",
+  "Id": "8TBV8B-pq0KuZUE01gwdvQ",
+  "Reference": "J-GH-OIaQEaHiNcjAacQKw/8TBV8B-pq0KuZUE01gwdvQ",
+  "Created": "2025-06-23T12:10:19.1042465Z",
+  "Updated": "2025-06-23T12:11:00.8194067Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

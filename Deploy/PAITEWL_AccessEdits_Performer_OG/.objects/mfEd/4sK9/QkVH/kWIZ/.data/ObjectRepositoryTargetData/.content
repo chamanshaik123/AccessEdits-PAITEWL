@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="cWDT5MmZY0WBw2P0YXg6mQ" Reference="J-GH-OIaQEaHiNcjAacQKw/kWIZeeER10e5Ztra3iiabg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="be558e39-71d3-4914-8b11-826f9ee4ea14" CvElementArea="27, 761, 202, 26" CvType="InputBox" DesignTimeRectangle="28, 762, 200, 23" DesignTimeScaleFactor="1" ElementType="DropDown" FuzzySelectorArgument="&lt;wnd cls='WindowsForms10.SysTabControl*' /&gt;&lt;wnd cls='WindowsForms10.Window.*' title='Patient Info' /&gt;&lt;wnd cls='WindowsForms10.Window.*' /&gt;&lt;wnd cls='WindowsForms10.Window.*' /&gt;&lt;wnd ctrlname='cstlpCombo' /&gt;&lt;wnd ctrlname='cboCombo' /&gt;&lt;ctrl role='combo box' automationid='' /&gt;" Guid="26be4264-b3e7-4a2c-82f6-1e5b179f1af8" ScopeSelectorArgument="&lt;wnd app='pmoffice.exe' ctrlname='frmConversation' isremoteapp='1' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="1">
+          <Target CVScreenId="be558e39-71d3-4914-8b11-826f9ee4ea14" CvTextArea="29, 746, 59, 12" CvTextArgument="Deceased?:" CvType="Text" DesignTimeRectangle="27, 745, 198, 18" ElementType="Text" FullSelectorArgument="&lt;wnd aaname='*eceased*' /&gt;" FuzzySelectorArgument="&lt;wnd cls='WindowsForms10.SysTabControl*' /&gt;&lt;wnd cls='WindowsForms10.Window.*' title='Patient Info' /&gt;&lt;wnd cls='WindowsForms10.Window.*' /&gt;&lt;wnd cls='WindowsForms10.STATIC.*' title='Deceased?:' check:text='Deceased?:' /&gt;" Guid="9f5b95c8-4b05-4841-b155-755737cd36a9" SearchSteps="Selector, FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="88b5fad8ec3db46a03bbc38881d2a0ef.png" xmlns="">0qWgnMRAWI0GAKwl3-YfLzQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">SelectItem</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
