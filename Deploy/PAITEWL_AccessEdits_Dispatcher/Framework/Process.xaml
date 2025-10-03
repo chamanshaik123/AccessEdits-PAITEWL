@@ -1,0 +1,451 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Process" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:sc="clr-namespace:System.ComponentModel;assembly=System.ComponentModel.TypeConverter" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Data;assembly=System.Data.Common" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <x:Members>
+    <x:Property sap2010:Annotation.AnnotationText="Transaction item to be processed." Name="in_TransactionItem" Type="InArgument(x:String)" />
+    <x:Property sap2010:Annotation.AnnotationText="Dictionary structure to store configuration data of the process (settings, constants and assets)." Name="in_Config" Type="InArgument(scg:Dictionary(x:String, x:Object))" />
+  </x:Members>
+  <VisualBasic.Settings>
+    <x:Null />
+  </VisualBasic.Settings>
+  <sap:VirtualizedContainerService.HintSize>818.4,454.4</sap:VirtualizedContainerService.HintSize>
+  <sap2010:WorkflowViewState.IdRef>ProcessTransaction_1</sap2010:WorkflowViewState.IdRef>
+  <TextExpression.NamespacesForImplementation>
+    <scg:List x:TypeArguments="x:String" Capacity="50">
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Runtime.InteropServices</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>System.Windows.Forms</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Services.RuntimeAnalyze</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>System.Numerics</x:String>
+      <x:String>UiPath.Core.Activities.Orchestrator</x:String>
+    </scg:List>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <scg:List x:TypeArguments="AssemblyReference" Capacity="80">
+      <AssemblyReference>Microsoft.Bcl.AsyncInterfaces</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Composition</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.ValueTuple</AssemblyReference>
+      <AssemblyReference>System.Windows.Forms</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.Excel</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.Workflow</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Testing.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>Microsoft.Extensions.DependencyModel</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>System.Data.SqlClient</AssemblyReference>
+      <AssemblyReference>System.Linq.Async.Queryable</AssemblyReference>
+      <AssemblyReference>System.Linq.Parallel</AssemblyReference>
+      <AssemblyReference>System.Collections.Immutable</AssemblyReference>
+      <AssemblyReference>System.Linq.Queryable</AssemblyReference>
+      <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
+      <AssemblyReference>System.CodeDom</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic.Forms</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic.Core</AssemblyReference>
+    </scg:List>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence sap2010:Annotation.AnnotationText="Invoke major steps of the business process, which are usually implemented by multiple subworkflows.&#xA;&#xA;If a BusinessRuleException is thrown, the transaction is skipped. &#xA;If another kind of exception occurs, the current transaction can be retried. " DisplayName="Process" sap:VirtualizedContainerService.HintSize="764,3267" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="sd:DataTable" Name="dt_PatientTransactionErrors" />
+      <Variable x:TypeArguments="sd:DataTable" Name="dt_CurrentPatientError" />
+      <Variable x:TypeArguments="x:Int32" Name="index">
+        <sap:WorkflowViewStateService.ViewState>
+          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+            <x:String x:Key="SourceIdRef">ForEach`1_1</x:String>
+            <x:String x:Key="SourcePropertyName">CurrentIndex</x:String>
+          </scg:Dictionary>
+        </sap:WorkflowViewStateService.ViewState>
+      </Variable>
+      <Variable x:TypeArguments="scg:Dictionary(x:String, x:String)" Name="dict_ErrorForDuplicateQueue" />
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+        <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <ui:LogMessage DisplayName="Log Message Process Start" sap:VirtualizedContainerService.HintSize="759,173" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="Info" Message="[&quot;Started Process: &quot;+in_TransactionItem]" />
+    <Assign DisplayName="Assign: Dict Error Duplicate" sap:VirtualizedContainerService.HintSize="759,114" sap2010:WorkflowViewState.IdRef="Assign_2">
+      <Assign.To>
+        <OutArgument x:TypeArguments="scg:Dictionary(x:String, x:String)">[dict_ErrorForDuplicateQueue]</OutArgument>
+      </Assign.To>
+      <Assign.Value>
+        <InArgument x:TypeArguments="scg:Dictionary(x:String, x:String)">[New Dictionary(of String, String)]</InArgument>
+      </Assign.Value>
+    </Assign>
+    <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="Cerner_NavigatetoRevElateDialogBox - Invoke Workflow File (ApplicationLayer\Cerner_NavigatetoRevElateDialogBox.xaml)" sap:VirtualizedContainerService.HintSize="759,177" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_2" UnSafe="False" WorkflowFileName="ApplicationLayer\Cerner_NavigatetoRevElateDialogBox.xaml">
+      <ui:InvokeWorkflowFile.Arguments>
+        <InArgument x:TypeArguments="x:String" x:Key="in_strRevenueCycleApplicationPath">[in_Config("RevenueCycleFilePath_"+in_Config("Environment").ToString).ToString]</InArgument>
+        <InArgument x:TypeArguments="x:Int32" x:Key="in_intMaxRetry">[Cint(in_Config("MaxRetryNumber"))]</InArgument>
+        <InArgument x:TypeArguments="x:Int32" x:Key="in_intWaitTime">[Cint(in_Config("MaxWaitTime"))]</InArgument>
+      </ui:InvokeWorkflowFile.Arguments>
+    </ui:InvokeWorkflowFile>
+    <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="RevElate_SetDialogBox - Invoke Workflow File (ApplicationLayer\RevElate_SetDialogBox.xaml)" sap:VirtualizedContainerService.HintSize="759,177" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_3" UnSafe="False" WorkflowFileName="ApplicationLayer\RevElate_SetDialogBox.xaml">
+      <ui:InvokeWorkflowFile.Arguments>
+        <InArgument x:TypeArguments="x:String" x:Key="in_strCleanUpDate">[CDate(in_Config("CleanUpDate").ToString).ToString("MM/dd/yyyy")]</InArgument>
+        <InArgument x:TypeArguments="x:String" x:Key="in_strTransactionItem">[in_TransactionItem]</InArgument>
+        <InArgument x:TypeArguments="x:Int32" x:Key="in_intMaxRetry">[Cint(in_Config("MaxRetryNumber"))]</InArgument>
+        <InArgument x:TypeArguments="x:Int32" x:Key="in_intWaitTime">[CInt(in_Config("MaxWaitTime"))]</InArgument>
+        <InArgument x:TypeArguments="x:String" x:Key="in_strScreenshotpath">[in_Config("ScreenshotPath").ToString]</InArgument>
+      </ui:InvokeWorkflowFile.Arguments>
+    </ui:InvokeWorkflowFile>
+    <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="Cerner_GetPatientErrorTransactions - Invoke Workflow File (ApplicationLayer\Cerner_GetPatientErrorTransactions.xaml)" sap:VirtualizedContainerService.HintSize="759,177" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_1" UnSafe="False" WorkflowFileName="ApplicationLayer\Cerner_GetPatientErrorTransactions.xaml">
+      <ui:InvokeWorkflowFile.Arguments>
+        <OutArgument x:TypeArguments="sd:DataTable" x:Key="out_dtPatientTransactionErrors">[dt_PatientTransactionErrors]</OutArgument>
+        <InArgument x:TypeArguments="x:String" x:Key="in_strRevenueCycleFilePath">[in_Config("RevenueCycleFilePath_"+in_Config("Environment").ToString).ToString]</InArgument>
+        <InArgument x:TypeArguments="x:Int32" x:Key="in_intMaxRetry">[Cint(in_Config("MaxRetryNumber"))]</InArgument>
+        <InArgument x:TypeArguments="x:Int32" x:Key="in_intWaitTime">[Cint(in_Config("MaxWaitTime"))]</InArgument>
+        <InArgument x:TypeArguments="x:String" x:Key="in_strTransactionItem">[in_TransactionItem]</InArgument>
+      </ui:InvokeWorkflowFile.Arguments>
+    </ui:InvokeWorkflowFile>
+    <If Condition="[dt_PatientTransactionErrors is Nothing]" DisplayName="If: Patient Error Transaction Table is Empty" sap:VirtualizedContainerService.HintSize="759,2354" sap2010:WorkflowViewState.IdRef="If_1">
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+      <If.Then>
+        <Sequence DisplayName="Then: No Patient Error Transaction" sap:VirtualizedContainerService.HintSize="416,224" sap2010:WorkflowViewState.IdRef="Sequence_14">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <ui:LogMessage DisplayName="Log Message: Skip the Transaction as there is not data to Process" sap:VirtualizedContainerService.HintSize="382,164" sap2010:WorkflowViewState.IdRef="LogMessage_2" Level="Warn" Message="[&quot;Skip for Transaction: &quot;+in_TransactionItem]" />
+        </Sequence>
+      </If.Then>
+      <If.Else>
+        <Sequence DisplayName="Else: Process Patient Error Transaction" sap:VirtualizedContainerService.HintSize="725,1969" sap2010:WorkflowViewState.IdRef="Sequence_15">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <If Condition="[in_TransactionItem.ToUpper.Contains(&quot;CLEANUPasdf&quot;)]" DisplayName="If: Add Queue Pre Go Live" sap:VirtualizedContainerService.HintSize="691,1909" sap2010:WorkflowViewState.IdRef="If_2">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <If.Then>
+              <Sequence DisplayName="Then: Add Queue Based on Pre Go Live" sap:VirtualizedContainerService.HintSize="416,25" sap2010:WorkflowViewState.IdRef="Sequence_16">
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+                <ui:AddQueueItem ServiceBaseAddress="{x:Null}" TimeoutMS="{x:Null}" DisplayName="Add Queue Item: For each Unqiue Pre GoLive Error" FolderPath="[in_Config(&quot;OrchestratorQueueFolder_&quot;+in_Config(&quot;Environment&quot;).ToString).ToString]" sap:VirtualizedContainerService.HintSize="382,48" sap2010:WorkflowViewState.IdRef="AddQueueItem_2" ItemInformationCollection="[new System.Collections.Generic.Dictionary(Of System.String, System.Object) From { { &quot;TransactionCount&quot;, dt_PatientTransactionErrors.Rows(0)(0).ToString } }]" Priority="Normal" QueueType="[in_Config(&quot;OrchestratorQueueName&quot;).ToString]" Reference="[in_TransactionItem+&quot;_&quot;+dt_PatientTransactionErrors.Rows(0)(0).ToString+&quot;_&quot;+DateTime.Now.ToString(&quot;MMddyyhhmmtt&quot;)]">
+                  <ui:AddQueueItem.ItemInformation>
+                    <scg:Dictionary x:TypeArguments="x:String, InArgument" />
+                  </ui:AddQueueItem.ItemInformation>
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                </ui:AddQueueItem>
+              </Sequence>
+            </If.Then>
+            <If.Else>
+              <Sequence DisplayName="Else: Continue with Other Patient Errors " sap:VirtualizedContainerService.HintSize="657,1723" sap2010:WorkflowViewState.IdRef="Sequence_17">
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+                <ui:ForEach x:TypeArguments="x:String" CurrentIndex="[index]" DisplayName="For Each currentPN" sap:VirtualizedContainerService.HintSize="623,1663" sap2010:WorkflowViewState.IdRef="ForEach`1_1" Values="[dt_PatientTransactionErrors.AsEnumerable.Select(function(rowitem) rowitem(&quot;ID Type / ID / Issuer_1&quot;).ToString).Distinct]">
+                  <ui:ForEach.Body>
+                    <ActivityAction x:TypeArguments="x:String">
+                      <ActivityAction.Argument>
+                        <DelegateInArgument x:TypeArguments="x:String" Name="currentPN" />
+                      </ActivityAction.Argument>
+                      <Sequence DisplayName="Body: each PN add the data into the Queue" sap:VirtualizedContainerService.HintSize="589,1526" sap2010:WorkflowViewState.IdRef="Sequence_13">
+                        <Sequence.Variables>
+                          <Variable x:TypeArguments="scg:IEnumerable(ui:QueueItem)" Name="enum_QueueItems" />
+                        </Sequence.Variables>
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                        <Assign DisplayName="Assign: CurrentPatientError with current Filter Data" sap:VirtualizedContainerService.HintSize="555,57" sap2010:WorkflowViewState.IdRef="Assign_1">
+                          <Assign.To>
+                            <OutArgument x:TypeArguments="sd:DataTable">[dt_CurrentPatientError]</OutArgument>
+                          </Assign.To>
+                          <Assign.Value>
+                            <InArgument x:TypeArguments="sd:DataTable">[dt_PatientTransactionErrors.AsEnumerable.Where(function(rowItem) rowItem("ID Type / ID / Issuer_1").ToString.Equals(currentPN)).CopyToDataTable]</InArgument>
+                          </Assign.Value>
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                        </Assign>
+                        <ui:GetQueueItems Duration="{x:Null}" From="{x:Null}" Priority="{x:Null}" Skip="{x:Null}" TimeoutMS="{x:Null}" To="{x:Null}" Top="{x:Null}" DisplayName="Get Queue Items: Get Failed_Abandon_Retried CurrentCases" FilterStrategy="StartsWith" FolderPath="[in_Config(&quot;OrchestratorQueueFolder_&quot;+in_Config(&quot;Environment&quot;).ToString).ToString]" sap:VirtualizedContainerService.HintSize="555,175" sap2010:WorkflowViewState.IdRef="GetQueueItems_1" QueueItemStates="Failed, Successful, Abandoned, Retried" QueueName="[in_Config(&quot;OrchestratorQueueName&quot;).ToString]" Reference="[in_TransactionItem+&quot;_&quot;+dt_CurrentPatientError.Rows(0)(&quot;TransactionId&quot;).ToString+&quot;_&quot;+CDate(dt_CurrentPatientError.Rows(0)(&quot;QualifyDate_Time&quot;).ToString.Replace(&quot;;&quot;,&quot; &quot;)).ToString(&quot;MMddyyhhmm&quot;)+If(dt_CurrentPatientError.Rows(0)(&quot;QualifyDate_Time&quot;).ToString.ToUpper.Contains(&quot;AM&quot;),&quot;AM&quot;,&quot;PM&quot;)]" Result="[enum_QueueItems]">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                        </ui:GetQueueItems>
+                        <ui:IfElseIfV2 Condition="[enum_QueueItems.Count=0]" DisplayName="Else If: Check New" sap:VirtualizedContainerService.HintSize="555,1234" sap2010:WorkflowViewState.IdRef="IfElseIfV2_1">
+                          <ui:IfElseIfV2.Else>
+                            <Sequence DisplayName="Else: Duplicate Error Update" sap:VirtualizedContainerService.HintSize="416,25" sap2010:WorkflowViewState.IdRef="Sequence_19">
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                              <Assign DisplayName="Assign: Update Dict Duplicate Max Error " sap:VirtualizedContainerService.HintSize="382,57" sap2010:WorkflowViewState.IdRef="Assign_3">
+                                <Assign.To>
+                                  <OutArgument x:TypeArguments="x:String">[dict_ErrorForDuplicateQueue(in_TransactionItem+"_"+dt_CurrentPatientError.Rows(0)("TransactionId").ToString+"_"+CDate(dt_CurrentPatientError.Rows(0)("QualifyDate_Time").ToString.Replace(";"," ")).ToString("MMddyyhhmm")+If(dt_CurrentPatientError.Rows(0)("QualifyDate_Time").ToString.ToUpper.Contains("AM"),"AM","PM"))]</OutArgument>
+                                </Assign.To>
+                                <Assign.Value>
+                                  <InArgument x:TypeArguments="x:String">["Max ReRun Limit has been reached by Bot."+vbCrLf+"Request user to please look into this error code."]</InArgument>
+                                </Assign.Value>
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                              </Assign>
+                              <ui:LogMessage DisplayName="Log Message: Duplicate ReRun Limit Reached" sap:VirtualizedContainerService.HintSize="382,57" sap2010:WorkflowViewState.IdRef="LogMessage_3" Level="Warn" Message="[&quot;Duplicate ReRun Limit reached for &quot;+in_TransactionItem+&quot;_&quot;+dt_CurrentPatientError.Rows(0)(&quot;TransactionId&quot;).ToString+&quot;_&quot;+CDate(dt_CurrentPatientError.Rows(0)(&quot;QualifyDate_Time&quot;).ToString.Replace(&quot;;&quot;,&quot; &quot;)).ToString(&quot;MMddyyhhmm&quot;)+If(dt_CurrentPatientError.Rows(0)(&quot;QualifyDate_Time&quot;).ToString.ToUpper.Contains(&quot;AM&quot;),&quot;AM&quot;,&quot;PM&quot;)]">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                              </ui:LogMessage>
+                              <ui:CommentOut DisplayName="Comment Out: Send Exception Mail If Required" sap:VirtualizedContainerService.HintSize="382,48" sap2010:WorkflowViewState.IdRef="CommentOut_1">
+                                <ui:CommentOut.Body>
+                                  <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="416,228" sap2010:WorkflowViewState.IdRef="Sequence_23">
+                                    <sap:WorkflowViewStateService.ViewState>
+                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                      </scg:Dictionary>
+                                    </sap:WorkflowViewStateService.ViewState>
+                                    <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="SendOutlookMail - Invoke Workflow Send Outlook Mail: Business Exception" sap:VirtualizedContainerService.HintSize="382,168" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_4" UnSafe="False" WorkflowFileName="ReusableModule\SendOutlookMail.xaml">
+                                      <ui:InvokeWorkflowFile.Arguments>
+                                        <InArgument x:TypeArguments="x:String" x:Key="in_strMailTo">[in_Config("MailTo").ToString]</InArgument>
+                                        <InArgument x:TypeArguments="x:String" x:Key="in_strMailFrom">[in_Config("MailFrom").ToString]</InArgument>
+                                        <InArgument x:TypeArguments="x:String" x:Key="in_strMailCc">[in_Config("MailCc").ToString]</InArgument>
+                                        <InArgument x:TypeArguments="x:String" x:Key="in_strMailSubject">[in_Config("MailSubject").ToString+"_Application Exception"]</InArgument>
+                                        <InArgument x:TypeArguments="x:String" x:Key="in_strMailBody" xml:space="preserve">[in_Config("MailBody").ToString.Replace("(@Details)",vbCrLf+"Exception For Patient Error Code: "+in_TransactionItem+"_"+dt_CurrentPatientError.Rows(0)("TransactionId").ToString+"_"+CDate(dt_CurrentPatientError.Rows(0)("QualifyDate_Time").ToString.Replace(";"," ")).ToString("MMddyyhhmm")+If(dt_CurrentPatientError.Rows(0)("QualifyDate_Time").ToString.ToUpper.Contains("AM"),"AM","PM")+
+vbCrLf+"Exception Message: Max ReRun Limit has been reached by Bot. Request user to please look into this error code."+vbCrLf+"Exception Source: NA")]</InArgument>
+                                        <InArgument x:TypeArguments="x:String" x:Key="in_strAttchmentPath">[String.Empty]</InArgument>
+                                      </ui:InvokeWorkflowFile.Arguments>
+                                    </ui:InvokeWorkflowFile>
+                                  </Sequence>
+                                </ui:CommentOut.Body>
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                              </ui:CommentOut>
+                            </Sequence>
+                          </ui:IfElseIfV2.Else>
+                          <ui:IfElseIfV2.ElseIfs>
+                            <sc:BindingList x:TypeArguments="ui:IfElseIfBlock" AllowEdit="True" AllowNew="True" AllowRemove="True" RaiseListChangedEvents="True">
+                              <ui:IfElseIfBlock BlockType="ElseIf" Condition="[enum_QueueItems.Count&lt;=Cint(in_Config(&quot;MaxReAdditionLimit&quot;))]" DisplayName="If else if block" sap2010:WorkflowViewState.IdRef="IfElseIfBlock_1">
+                                <ui:IfElseIfBlock.Then>
+                                  <Sequence DisplayName="Body: Add Queue Item with Counter" sap:VirtualizedContainerService.HintSize="484,668" sap2010:WorkflowViewState.IdRef="Sequence_20">
+                                    <sap:WorkflowViewStateService.ViewState>
+                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                      </scg:Dictionary>
+                                    </sap:WorkflowViewStateService.ViewState>
+                                    <ui:Comment sap:VirtualizedContainerService.HintSize="450,145" sap2010:WorkflowViewState.IdRef="Comment_1" Text="Not enum_QueueItems.Any(function(itemQueue) Cbool(itemQueue.StartTransactionTime&gt;DateTime.Now.Date.AddDays(-7)))" />
+                                    <If Condition="True" DisplayName="If: Already Counter run Happened in this Week" sap:VirtualizedContainerService.HintSize="450,463" sap2010:WorkflowViewState.IdRef="If_3">
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                      <If.Then>
+                                        <Sequence DisplayName="Then: Create New Counter Queue" sap:VirtualizedContainerService.HintSize="416,277" sap2010:WorkflowViewState.IdRef="Sequence_21">
+                                          <sap:WorkflowViewStateService.ViewState>
+                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                            </scg:Dictionary>
+                                          </sap:WorkflowViewStateService.ViewState>
+                                          <ui:AddQueueItem ServiceBaseAddress="{x:Null}" TimeoutMS="{x:Null}" ContinueOnError="True" DisplayName="Add Queue Item: For each Unqiue Patient Error" FolderPath="[in_Config(&quot;OrchestratorQueueFolder_&quot;+in_Config(&quot;Environment&quot;).ToString).ToString]" sap:VirtualizedContainerService.HintSize="382,217" sap2010:WorkflowViewState.IdRef="AddQueueItem_3" ItemInformationCollection="[new System.Collections.Generic.Dictionary(Of System.String, System.Object) From { { &quot;Entity&quot;, If(dt_CurrentPatientError.Columns.Contains(&quot;Entity&quot;),&quot;&lt;&quot;+&#xA;String.Join(&quot;&gt;&lt;&quot;,dt_CurrentPatientError.AsEnumerable.Select(Function(rowItem) rowItem(&quot;Entity&quot;).ToString))+&#xA;&quot;&gt;&quot;,&quot;NA&quot;) },{ &quot;Source&quot;, If(dt_CurrentPatientError.Columns.Contains(&quot;Source&quot;),&#xA;&quot;&lt;&quot;+&#xA;String.Join(&quot;&gt;&lt;&quot;,dt_CurrentPatientError.AsEnumerable.Select(Function(rowItem) rowItem(&quot;Source&quot;).ToString))+&#xA;&quot;&gt;&quot;,&quot;NA&quot;) },{ &quot;InbndConnection&quot;, If(dt_CurrentPatientError.Columns.Contains(&quot;InbndConnection&quot;),&#xA;&quot;&lt;&quot;+&#xA;String.Join(&quot;&gt;&lt;&quot;,dt_CurrentPatientError.AsEnumerable.Select(Function(rowItem) rowItem(&quot;InbndConnection&quot;).ToString))+&#xA;&quot;&gt;&quot;,&quot;NA&quot;) },{ &quot;HL7_EventCode&quot;, If(dt_CurrentPatientError.Columns.Contains(&quot;HL7_EventCode&quot;),&#xA;&quot;&lt;&quot;+&#xA;String.Join(&quot;&gt;&lt;&quot;,dt_CurrentPatientError.AsEnumerable.Select(Function(rowItem) rowItem(&quot;HL7_EventCode&quot;).ToString))+&#xA;&quot;&gt;&quot;,&quot;NA&quot;) },{ &quot;Status&quot;, If(dt_CurrentPatientError.Columns.Contains(&quot;Status&quot;),&#xA;&quot;&lt;&quot;+&#xA;String.Join(&quot;&gt;&lt;&quot;,dt_CurrentPatientError.AsEnumerable.Select(Function(rowItem) rowItem(&quot;Status&quot;).ToString))+&#xA;&quot;&gt;&quot;,&quot;NA&quot;) },{ &quot;Codes&quot;, If(dt_CurrentPatientError.Columns.Contains(&quot;Codes&quot;),&#xA;&quot;&lt;&quot;+&#xA;String.Join(&quot;&gt;&lt;&quot;,dt_CurrentPatientError.AsEnumerable.Select(Function(rowItem) rowItem(&quot;Codes&quot;).ToString))+&#xA;&quot;&gt;&quot;,&quot;NA&quot;) },{ &quot;TransactionId&quot;, If(dt_CurrentPatientError.Columns.Contains(&quot;TransactionId&quot;),&#xA;&quot;&lt;&quot;+&#xA;String.Join(&quot;&gt;&lt;&quot;,dt_CurrentPatientError.AsEnumerable.Select(Function(rowItem) rowItem(&quot;TransactionId&quot;).ToString))+&#xA;&quot;&gt;&quot;,&quot;NA&quot;) },{ &quot;SubEncBegin&quot;, If(dt_CurrentPatientError.Columns.Contains(&quot;SubEncBegin&quot;),&#xA;&quot;&lt;&quot;+&#xA;String.Join(&quot;&gt;&lt;&quot;,dt_CurrentPatientError.AsEnumerable.Select(Function(rowItem) rowItem(&quot;SubEncBegin&quot;).ToString))+&#xA;&quot;&gt;&quot;,&quot;NA&quot;) },{ &quot;QualifyDateTime&quot;, If(dt_CurrentPatientError.Columns.Contains(&quot;QualifyDate_Time&quot;),&#xA;&quot;&lt;&quot;+&#xA;String.Join(&quot;&gt;&lt;&quot;,dt_CurrentPatientError.AsEnumerable.Select(Function(rowItem) rowItem(&quot;QualifyDate_Time&quot;).ToString))+&#xA;&quot;&gt;&quot;,&quot;NA&quot;) },{ &quot;PatientName&quot;, If(dt_CurrentPatientError.Columns.Contains(&quot;Patient Name_0&quot;),&#xA;&quot;&lt;&quot;+&#xA;String.Join(&quot;&gt;&lt;&quot;,dt_CurrentPatientError.AsEnumerable.Select(Function(rowItem) rowItem(&quot;Patient Name_0&quot;).ToString))+&#xA;&quot;&gt;&quot;,&quot;NA&quot;) },{ &quot;PN_IdType_Id_Issuer&quot;, If(dt_CurrentPatientError.Columns.Contains(&quot;ID Type / ID / Issuer_1&quot;),&#xA;&quot;&lt;&quot;+&#xA;String.Join(&quot;&gt;&lt;&quot;,dt_CurrentPatientError.AsEnumerable.Select(Function(rowItem) rowItem(&quot;ID Type / ID / Issuer_1&quot;).ToString))+&#xA;&quot;&gt;&quot;,&quot;NA&quot;) },{ &quot;VCD_IdType_Id_Issuer&quot;, If(dt_CurrentPatientError.Columns.Contains(&quot;ID Type / ID / Issuer_2&quot;),&#xA;&quot;&lt;&quot;+&#xA;String.Join(&quot;&gt;&lt;&quot;,dt_CurrentPatientError.AsEnumerable.Select(Function(rowItem) rowItem(&quot;ID Type / ID / Issuer_2&quot;).ToString))+&#xA;&quot;&gt;&quot;,&quot;NA&quot;) },{ &quot;ErrorCode&quot;, If(dt_CurrentPatientError.Columns.Contains(&quot;Code&quot;),&#xA;&quot;&lt;&quot;+&#xA;String.Join(&quot;&gt;&lt;&quot;,dt_CurrentPatientError.AsEnumerable.Select(Function(rowItem) rowItem(&quot;Code&quot;).ToString))+&#xA;&quot;&gt;&quot;,&quot;NA&quot;) },{ &quot;Description&quot;, If(dt_CurrentPatientError.Columns.Contains(&quot;Description&quot;),&#xA;&quot;&lt;&quot;+&#xA;String.Join(&quot;&gt;&lt;&quot;,dt_CurrentPatientError.AsEnumerable.Select(Function(rowItem) rowItem(&quot;Description&quot;).ToString))+&#xA;&quot;&gt;&quot;,&quot;NA&quot;) } }]" Priority="Low" QueueType="[in_Config(&quot;OrchestratorQueueName&quot;).ToString]" Reference="[in_TransactionItem+&quot;_&quot;+dt_CurrentPatientError.Rows(0)(&quot;TransactionId&quot;).ToString+&quot;_&quot;+CDate(dt_CurrentPatientError.Rows(0)(&quot;QualifyDate_Time&quot;).ToString.Replace(&quot;;&quot;,&quot; &quot;)).ToString(&quot;MMddyyhhmm&quot;)+If(dt_CurrentPatientError.Rows(0)(&quot;QualifyDate_Time&quot;).ToString.ToUpper.Contains(&quot;AM&quot;),&quot;AM&quot;,&quot;PM&quot;)+&quot;_&quot;+enum_QueueItems.Count.ToString]">
+                                            <ui:AddQueueItem.ItemInformation>
+                                              <scg:Dictionary x:TypeArguments="x:String, InArgument" />
+                                            </ui:AddQueueItem.ItemInformation>
+                                            <sap:WorkflowViewStateService.ViewState>
+                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                              </scg:Dictionary>
+                                            </sap:WorkflowViewStateService.ViewState>
+                                          </ui:AddQueueItem>
+                                        </Sequence>
+                                      </If.Then>
+                                      <If.Else>
+                                        <Sequence DisplayName="Else: Skip reference Id as it was already ran this week" sap:VirtualizedContainerService.HintSize="416,25" sap2010:WorkflowViewState.IdRef="Sequence_22">
+                                          <sap:WorkflowViewStateService.ViewState>
+                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                              <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                            </scg:Dictionary>
+                                          </sap:WorkflowViewStateService.ViewState>
+                                          <ui:LogMessage DisplayName="Log Message: Skip Reference Id" sap:VirtualizedContainerService.HintSize="382,164" sap2010:WorkflowViewState.IdRef="LogMessage_4" Level="Warn" Message="[&quot;Skip item with reference: &quot;+in_TransactionItem+&quot;_&quot;+dt_CurrentPatientError.Rows(0)(&quot;TransactionId&quot;).ToString+&quot;_&quot;+CDate(dt_CurrentPatientError.Rows(0)(&quot;QualifyDate_Time&quot;).ToString.Replace(&quot;;&quot;,&quot; &quot;)).ToString(&quot;MMddyyhhmm&quot;)+If(dt_CurrentPatientError.Rows(0)(&quot;QualifyDate_Time&quot;).ToString.ToUpper.Contains(&quot;AM&quot;),&quot;AM&quot;,&quot;PM&quot;)+&quot;as it has already ran this week&quot;]" />
+                                        </Sequence>
+                                      </If.Else>
+                                    </If>
+                                  </Sequence>
+                                </ui:IfElseIfBlock.Then>
+                              </ui:IfElseIfBlock>
+                            </sc:BindingList>
+                          </ui:IfElseIfV2.ElseIfs>
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <ui:IfElseIfV2.Then>
+                            <Sequence DisplayName="Then: Add QueueItem As it is" sap:VirtualizedContainerService.HintSize="416,277" sap2010:WorkflowViewState.IdRef="Sequence_18">
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                              <ui:AddQueueItem ServiceBaseAddress="{x:Null}" TimeoutMS="{x:Null}" ContinueOnError="True" DisplayName="Add Queue Item: For each Unqiue Patient Error New" FolderPath="[in_Config(&quot;OrchestratorQueueFolder_&quot;+in_Config(&quot;Environment&quot;).ToString).ToString]" sap:VirtualizedContainerService.HintSize="382,217" sap2010:WorkflowViewState.IdRef="AddQueueItem_1" ItemInformationCollection="[new System.Collections.Generic.Dictionary(Of System.String, System.Object) From { { &quot;Entity&quot;, If(dt_CurrentPatientError.Columns.Contains(&quot;Entity&quot;),&quot;&lt;&quot;+&#xA;String.Join(&quot;&gt;&lt;&quot;,dt_CurrentPatientError.AsEnumerable.Select(Function(rowItem) rowItem(&quot;Entity&quot;).ToString))+&#xA;&quot;&gt;&quot;,&quot;NA&quot;) },{ &quot;Source&quot;, If(dt_CurrentPatientError.Columns.Contains(&quot;Source&quot;),&#xA;&quot;&lt;&quot;+&#xA;String.Join(&quot;&gt;&lt;&quot;,dt_CurrentPatientError.AsEnumerable.Select(Function(rowItem) rowItem(&quot;Source&quot;).ToString))+&#xA;&quot;&gt;&quot;,&quot;NA&quot;) },{ &quot;InbndConnection&quot;, If(dt_CurrentPatientError.Columns.Contains(&quot;InbndConnection&quot;),&#xA;&quot;&lt;&quot;+&#xA;String.Join(&quot;&gt;&lt;&quot;,dt_CurrentPatientError.AsEnumerable.Select(Function(rowItem) rowItem(&quot;InbndConnection&quot;).ToString))+&#xA;&quot;&gt;&quot;,&quot;NA&quot;) },{ &quot;HL7_EventCode&quot;, If(dt_CurrentPatientError.Columns.Contains(&quot;HL7_EventCode&quot;),&#xA;&quot;&lt;&quot;+&#xA;String.Join(&quot;&gt;&lt;&quot;,dt_CurrentPatientError.AsEnumerable.Select(Function(rowItem) rowItem(&quot;HL7_EventCode&quot;).ToString))+&#xA;&quot;&gt;&quot;,&quot;NA&quot;) },{ &quot;Status&quot;, If(dt_CurrentPatientError.Columns.Contains(&quot;Status&quot;),&#xA;&quot;&lt;&quot;+&#xA;String.Join(&quot;&gt;&lt;&quot;,dt_CurrentPatientError.AsEnumerable.Select(Function(rowItem) rowItem(&quot;Status&quot;).ToString))+&#xA;&quot;&gt;&quot;,&quot;NA&quot;) },{ &quot;Codes&quot;, If(dt_CurrentPatientError.Columns.Contains(&quot;Codes&quot;),&#xA;&quot;&lt;&quot;+&#xA;String.Join(&quot;&gt;&lt;&quot;,dt_CurrentPatientError.AsEnumerable.Select(Function(rowItem) rowItem(&quot;Codes&quot;).ToString))+&#xA;&quot;&gt;&quot;,&quot;NA&quot;) },{ &quot;TransactionId&quot;, If(dt_CurrentPatientError.Columns.Contains(&quot;TransactionId&quot;),&#xA;&quot;&lt;&quot;+&#xA;String.Join(&quot;&gt;&lt;&quot;,dt_CurrentPatientError.AsEnumerable.Select(Function(rowItem) rowItem(&quot;TransactionId&quot;).ToString))+&#xA;&quot;&gt;&quot;,&quot;NA&quot;) },{ &quot;SubEncBegin&quot;, If(dt_CurrentPatientError.Columns.Contains(&quot;SubEncBegin&quot;),&#xA;&quot;&lt;&quot;+&#xA;String.Join(&quot;&gt;&lt;&quot;,dt_CurrentPatientError.AsEnumerable.Select(Function(rowItem) rowItem(&quot;SubEncBegin&quot;).ToString))+&#xA;&quot;&gt;&quot;,&quot;NA&quot;) },{ &quot;QualifyDateTime&quot;, If(dt_CurrentPatientError.Columns.Contains(&quot;QualifyDate_Time&quot;),&#xA;&quot;&lt;&quot;+&#xA;String.Join(&quot;&gt;&lt;&quot;,dt_CurrentPatientError.AsEnumerable.Select(Function(rowItem) rowItem(&quot;QualifyDate_Time&quot;).ToString))+&#xA;&quot;&gt;&quot;,&quot;NA&quot;) },{ &quot;PatientName&quot;, If(dt_CurrentPatientError.Columns.Contains(&quot;Patient Name_0&quot;),&#xA;&quot;&lt;&quot;+&#xA;String.Join(&quot;&gt;&lt;&quot;,dt_CurrentPatientError.AsEnumerable.Select(Function(rowItem) rowItem(&quot;Patient Name_0&quot;).ToString))+&#xA;&quot;&gt;&quot;,&quot;NA&quot;) },{ &quot;PN_IdType_Id_Issuer&quot;, If(dt_CurrentPatientError.Columns.Contains(&quot;ID Type / ID / Issuer_1&quot;),&#xA;&quot;&lt;&quot;+&#xA;String.Join(&quot;&gt;&lt;&quot;,dt_CurrentPatientError.AsEnumerable.Select(Function(rowItem) rowItem(&quot;ID Type / ID / Issuer_1&quot;).ToString))+&#xA;&quot;&gt;&quot;,&quot;NA&quot;) },{ &quot;VCD_IdType_Id_Issuer&quot;, If(dt_CurrentPatientError.Columns.Contains(&quot;ID Type / ID / Issuer_2&quot;),&#xA;&quot;&lt;&quot;+&#xA;String.Join(&quot;&gt;&lt;&quot;,dt_CurrentPatientError.AsEnumerable.Select(Function(rowItem) rowItem(&quot;ID Type / ID / Issuer_2&quot;).ToString))+&#xA;&quot;&gt;&quot;,&quot;NA&quot;) },{ &quot;ErrorCode&quot;, If(dt_CurrentPatientError.Columns.Contains(&quot;Code&quot;),&#xA;&quot;&lt;&quot;+&#xA;String.Join(&quot;&gt;&lt;&quot;,dt_CurrentPatientError.AsEnumerable.Select(Function(rowItem) rowItem(&quot;Code&quot;).ToString))+&#xA;&quot;&gt;&quot;,&quot;NA&quot;) },{ &quot;Description&quot;, If(dt_CurrentPatientError.Columns.Contains(&quot;Description&quot;),&#xA;&quot;&lt;&quot;+&#xA;String.Join(&quot;&gt;&lt;&quot;,dt_CurrentPatientError.AsEnumerable.Select(Function(rowItem) rowItem(&quot;Description&quot;).ToString))+&#xA;&quot;&gt;&quot;,&quot;NA&quot;) } }]" Priority="Normal" QueueType="[in_Config(&quot;OrchestratorQueueName&quot;).ToString]" Reference="[in_TransactionItem+&quot;_&quot;+dt_CurrentPatientError.Rows(0)(&quot;TransactionId&quot;).ToString+&quot;_&quot;+CDate(dt_CurrentPatientError.Rows(0)(&quot;QualifyDate_Time&quot;).ToString.Replace(&quot;;&quot;,&quot; &quot;)).ToString(&quot;MMddyyhhmm&quot;)+If(dt_CurrentPatientError.Rows(0)(&quot;QualifyDate_Time&quot;).ToString.ToUpper.Contains(&quot;AM&quot;),&quot;AM&quot;,&quot;PM&quot;)]">
+                                <ui:AddQueueItem.ItemInformation>
+                                  <scg:Dictionary x:TypeArguments="x:String, InArgument" />
+                                </ui:AddQueueItem.ItemInformation>
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                              </ui:AddQueueItem>
+                            </Sequence>
+                          </ui:IfElseIfV2.Then>
+                        </ui:IfElseIfV2>
+                      </Sequence>
+                    </ActivityAction>
+                  </ui:ForEach.Body>
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                </ui:ForEach>
+              </Sequence>
+            </If.Else>
+          </If>
+        </Sequence>
+      </If.Else>
+    </If>
+  </Sequence>
+</Activity>

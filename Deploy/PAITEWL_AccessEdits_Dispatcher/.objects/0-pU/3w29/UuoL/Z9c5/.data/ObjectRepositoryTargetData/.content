@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="_QYYrFf4ZE6xaQcIfX0slA" Reference="BIPb7NZ-MEG1ZOZ9L35Dqw/Z9c5l4s8IUyyUD8FXXvKnw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="bc52c72c-8919-48b0-a469-ff4fb72cf38e" DesignTimeRectangle="217, 308, 1199, 26" DesignTimeScaleFactor="1" ElementType="Text" FullSelectorArgument="[&quot;&lt;webctrl tag='TABLE' class='clickable*' parentclass='header' &quot;+str_PatientHeaderIndex+&quot;/&gt;&quot;]" Guid="f8a2758c-110d-4442-b2b5-d77e72aae834" ImageBase64="" ScopeSelectorArgument="&lt;html app='revenuecycle.exe' htmlwindowname='saml' isremoteapp='1' title='Cerner Soarian*' /&gt;" SearchSteps="Selector" Version="V4" WaitForReadyArgument="Complete">
+      <imageRef attrName="InformativeScreenshot" originalValue="e6a60bcd7d7b0931b68c4457a0171c4e.png" xmlns="">0GaJg-L4Il02i8wb1aj18Ug</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

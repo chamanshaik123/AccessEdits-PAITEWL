@@ -1,0 +1,17 @@
+﻿{
+  "Name": "TABLE",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "TJ2kfExFSk-x2mnGl91GQA",
+  "Reference": "BIPb7NZ-MEG1ZOZ9L35Dqw/TJ2kfExFSk-x2mnGl91GQA",
+  "ParentRef": "BIPb7NZ-MEG1ZOZ9L35Dqw/UuoLvoKrCkGQO20eMEUJfQ",
+  "Created": "2025-05-21T10:02:37.7788871Z",
+  "Updated": "2025-05-21T10:03:00.388764Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

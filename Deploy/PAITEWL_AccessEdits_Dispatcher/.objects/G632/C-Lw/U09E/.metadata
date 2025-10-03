@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Millennium Logon",
+  "Type": "Screen",
+  "Id": "U09ENeO2XUqYueRoRqdn9g",
+  "Reference": "BIPb7NZ-MEG1ZOZ9L35Dqw/U09ENeO2XUqYueRoRqdn9g",
+  "ParentRef": "BIPb7NZ-MEG1ZOZ9L35Dqw/C-Lw9vhwXUyjZ8Fi_4TYKQ",
+  "Created": "2025-05-07T11:36:06.2376753Z",
+  "Updated": "2025-05-07T11:36:06.2376753Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

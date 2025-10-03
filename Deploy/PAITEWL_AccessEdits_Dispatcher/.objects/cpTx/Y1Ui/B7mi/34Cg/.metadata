@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Log off",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "34CgcS__f0y3f-uLgdg7FA",
+  "Reference": "BIPb7NZ-MEG1ZOZ9L35Dqw/34CgcS__f0y3f-uLgdg7FA",
+  "ParentRef": "BIPb7NZ-MEG1ZOZ9L35Dqw/B7mi-5Uv8ECRn-Zip8UNwg",
+  "Created": "2025-05-15T12:14:58.3478472Z",
+  "Updated": "2025-05-15T12:14:58.3478472Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

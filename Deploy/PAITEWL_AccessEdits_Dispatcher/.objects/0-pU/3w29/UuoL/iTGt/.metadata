@@ -1,0 +1,14 @@
+﻿{
+  "Name": "C0NA",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "iTGtcCmvmEuxJ2aQzOPUuQ",
+  "Reference": "BIPb7NZ-MEG1ZOZ9L35Dqw/iTGtcCmvmEuxJ2aQzOPUuQ",
+  "ParentRef": "BIPb7NZ-MEG1ZOZ9L35Dqw/UuoLvoKrCkGQO20eMEUJfQ",
+  "Created": "2025-05-14T04:26:26.9773437Z",
+  "Updated": "2025-05-14T04:26:26.9773437Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

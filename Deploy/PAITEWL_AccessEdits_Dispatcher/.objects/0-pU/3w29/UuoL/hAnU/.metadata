@@ -1,0 +1,14 @@
+﻿{
+  "Name": "No transactions matchin…",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "hAnU839jwUajIXqnbiyS2g",
+  "Reference": "BIPb7NZ-MEG1ZOZ9L35Dqw/hAnU839jwUajIXqnbiyS2g",
+  "ParentRef": "BIPb7NZ-MEG1ZOZ9L35Dqw/UuoLvoKrCkGQO20eMEUJfQ",
+  "Created": "2025-05-20T09:16:12.6971821Z",
+  "Updated": "2025-05-20T09:16:12.6971821Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

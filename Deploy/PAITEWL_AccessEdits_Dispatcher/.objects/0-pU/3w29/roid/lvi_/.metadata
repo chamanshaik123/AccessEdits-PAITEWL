@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Secondary Status Codes",
+  "Type": "Element",
+  "TaxonomyType": "RadioButton",
+  "Id": "lvi_mrllaU28hlVJYfOETA",
+  "Reference": "BIPb7NZ-MEG1ZOZ9L35Dqw/lvi_mrllaU28hlVJYfOETA",
+  "ParentRef": "BIPb7NZ-MEG1ZOZ9L35Dqw/roid4lsvDkK4A8JmCtY1NA",
+  "Created": "2025-05-13T05:46:54.9930151Z",
+  "Updated": "2025-05-16T20:37:49.6735755Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

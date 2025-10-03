@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="GPQM71jkkEGgg3MemvFHeg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="camcwvctx.cernerworkswan.com/Citrix/MOCKweb" CVScreenId="541737a2-e495-48d3-b253-c44b56e26efb" CvElementArea="584, 489, 289, 47" CvTextArea="701, 505, 53, 17" CvTextArgument="Log On" CvType="Button" DesignTimeRectangle="585, 491, 287, 44" DesignTimeScaleFactor="1" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='A' type='' class='logon-button default button' aaname='Log On' check:innerText='Log On' /&gt;" Guid="05de221b-5cee-48ae-8e07-4d2259b7d411" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Welcome to CernerWorks!' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="e4175c64fd2c0289a83728d3066d0ce6.png" xmlns="">0FvJ72xXjMECa6KUs8izJNQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,26 @@
+[
+  {
+    "Constant": false,
+    "Name": "gv_blnSendAlertMail",
+    "TypeFullyQualifiedName": "System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e",
+    "UnresolvedTypeFullyQualifiedName": null,
+    "Expression": "False",
+    "IsLiteral": true
+  },
+  {
+    "Constant": false,
+    "Name": "gv_strMailExceptionMessage",
+    "TypeFullyQualifiedName": "System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e",
+    "UnresolvedTypeFullyQualifiedName": null,
+    "Expression": "Nothing",
+    "IsLiteral": false
+  },
+  {
+    "Constant": false,
+    "Name": "gv_strMailExceptionSubject",
+    "TypeFullyQualifiedName": "System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e",
+    "UnresolvedTypeFullyQualifiedName": null,
+    "Expression": "Nothing",
+    "IsLiteral": false
+  }
+]

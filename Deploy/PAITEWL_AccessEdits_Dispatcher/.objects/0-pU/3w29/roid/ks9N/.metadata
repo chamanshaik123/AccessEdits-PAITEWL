@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Select at least one Sou…",
+  "Type": "Element",
+  "TaxonomyType": "Checkbox",
+  "Id": "ks9NLtE0SkCi34M7fPSb7Q",
+  "Reference": "BIPb7NZ-MEG1ZOZ9L35Dqw/ks9NLtE0SkCi34M7fPSb7Q",
+  "ParentRef": "BIPb7NZ-MEG1ZOZ9L35Dqw/roid4lsvDkK4A8JmCtY1NA",
+  "Created": "2025-05-12T05:48:47.0273305Z",
+  "Updated": "2025-07-16T08:53:47.8092158Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

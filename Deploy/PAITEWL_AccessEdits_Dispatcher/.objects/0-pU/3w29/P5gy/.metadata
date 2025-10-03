@@ -1,0 +1,13 @@
+﻿{
+  "Name": "IE RevElate(1)",
+  "Type": "Screen",
+  "Id": "P5gyyRrm4Uqxit0ji1lP1A",
+  "Reference": "BIPb7NZ-MEG1ZOZ9L35Dqw/P5gyyRrm4Uqxit0ji1lP1A",
+  "ParentRef": "BIPb7NZ-MEG1ZOZ9L35Dqw/3w29CBayMke4_WTn-ANsig",
+  "Created": "2025-05-16T14:38:52.5765625Z",
+  "Updated": "2025-05-16T14:38:52.5765625Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

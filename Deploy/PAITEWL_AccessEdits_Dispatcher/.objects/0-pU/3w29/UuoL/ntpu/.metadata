@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Extract Table Data Patient Code",
+  "Type": "Element",
+  "TaxonomyType": "Table",
+  "Id": "ntpuBkX0l0GpK0Zaju2pPA",
+  "Reference": "BIPb7NZ-MEG1ZOZ9L35Dqw/ntpuBkX0l0GpK0Zaju2pPA",
+  "ParentRef": "BIPb7NZ-MEG1ZOZ9L35Dqw/UuoLvoKrCkGQO20eMEUJfQ",
+  "Created": "2025-05-16T08:07:30.5421016Z",
+  "Updated": "2025-05-16T08:07:30.5421016Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

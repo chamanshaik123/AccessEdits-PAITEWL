@@ -1,0 +1,16 @@
+﻿{
+  "Name": "IE Cerner Soarian  Home",
+  "Type": "Screen",
+  "Id": "iaMtsKG4lkqjDtfe4z4rQQ",
+  "Reference": "BIPb7NZ-MEG1ZOZ9L35Dqw/iaMtsKG4lkqjDtfe4z4rQQ",
+  "ParentRef": "BIPb7NZ-MEG1ZOZ9L35Dqw/3w29CBayMke4_WTn-ANsig",
+  "Created": "2025-05-16T14:31:32.7782997Z",
+  "Updated": "2025-07-11T11:44:11.0782957Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

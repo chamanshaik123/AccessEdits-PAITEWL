@@ -1,0 +1,13 @@
+﻿{
+  "Name": "M0570 Revenue Cycle",
+  "Type": "Element",
+  "Id": "sWdD1FS3uk-yDZfj9uAXmQ",
+  "Reference": "BIPb7NZ-MEG1ZOZ9L35Dqw/sWdD1FS3uk-yDZfj9uAXmQ",
+  "ParentRef": "BIPb7NZ-MEG1ZOZ9L35Dqw/Nhe6Kh73N0OjDnzfKwF7xA",
+  "Created": "2025-05-07T11:36:13.3846361Z",
+  "Updated": "2025-05-07T11:36:13.3846361Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="CurfpwM1n0-lkGZDCjei-w" Reference="BIPb7NZ-MEG1ZOZ9L35Dqw/6Lo34meV1kqtzj4qTA6HIw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="d4eee1f2-fd74-4177-8181-bcbd2bcb54dc" CvElementArea="16, 707, 113, 26" CvTextArea="27, 713, 90, 12" CvTextArgument="Restore Defaults" CvType="Button" DesignTimeRectangle="17, 708, 111, 24" DesignTimeScaleFactor="1" ElementType="Button" FullSelectorArgument="&lt;webctrl id='*RestoreDefault*' tag='BUTTON' aaname='*Restore*Default*' /&gt;" FuzzySelectorArgument="&lt;webctrl id='*RestoreDefault*' tag='BUTTON' aaname='*Restore*Default*' type='button' class='IccButtonGradient' check:text='Restore Defaults' /&gt;" Guid="3ccbe5d3-45a8-4456-923f-7b450083ec4f" ScopeSelectorArgument="&lt;html app='revenuecycle.exe' isremoteapp='1' title='RevElate' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive" WaitForReadyArgument="Complete">
+      <imageRef attrName="InformativeScreenshot" originalValue="3b8a1afc545daf10cf255d5f3801432d.png" xmlns="">0dfhxnKSdhEiU5_4SxIvGHg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

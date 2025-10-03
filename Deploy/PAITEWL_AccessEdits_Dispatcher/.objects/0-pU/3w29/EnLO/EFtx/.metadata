@@ -1,0 +1,13 @@
+﻿{
+  "Name": "View",
+  "Type": "Element",
+  "Id": "EFtxh0MCxUuGPjiA54VvuQ",
+  "Reference": "BIPb7NZ-MEG1ZOZ9L35Dqw/EFtxh0MCxUuGPjiA54VvuQ",
+  "ParentRef": "BIPb7NZ-MEG1ZOZ9L35Dqw/EnLO9Xs41EmI4c4fPs8DWg",
+  "Created": "2025-05-15T12:00:57.5849231Z",
+  "Updated": "2025-05-15T12:00:57.5849231Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Welcome to CernerWorks!(4)",
+  "Type": "Screen",
+  "Id": "B7mi-5Uv8ECRn-Zip8UNwg",
+  "Reference": "BIPb7NZ-MEG1ZOZ9L35Dqw/B7mi-5Uv8ECRn-Zip8UNwg",
+  "ParentRef": "BIPb7NZ-MEG1ZOZ9L35Dqw/Y1Ui34nZ20q8AoILvnI5nA",
+  "Created": "2025-05-15T12:13:29.5549811Z",
+  "Updated": "2025-05-15T12:13:29.5549811Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

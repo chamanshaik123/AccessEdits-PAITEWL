@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Change View",
+  "Type": "Element",
+  "TaxonomyType": "Icon",
+  "Id": "MpkQwOU5ckKDuOgiogNcww",
+  "Reference": "BIPb7NZ-MEG1ZOZ9L35Dqw/MpkQwOU5ckKDuOgiogNcww",
+  "ParentRef": "BIPb7NZ-MEG1ZOZ9L35Dqw/UuoLvoKrCkGQO20eMEUJfQ",
+  "Created": "2025-05-14T11:57:37.7557333Z",
+  "Updated": "2025-05-14T11:57:37.7557333Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

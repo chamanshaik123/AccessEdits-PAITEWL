@@ -1,0 +1,14 @@
+﻿{
+  "Name": "IE: Cerner Soarian app",
+  "Type": "App",
+  "Id": "0-pUjNvOh0-2iXT6LllmzQ",
+  "Reference": "BIPb7NZ-MEG1ZOZ9L35Dqw/0-pUjNvOh0-2iXT6LllmzQ",
+  "Created": "2025-05-06T11:34:24.0978574Z",
+  "Updated": "2025-07-11T11:45:14.4200493Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="9zprIOgGZUeOZ9QEVatHtg" Reference="BIPb7NZ-MEG1ZOZ9L35Dqw/ks9NLtE0SkCi34M7fPSb7Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="20c5e7a7-895a-41aa-a29a-736e3afba420" CvElementArea="249, 142, 16, 17" CvType="CheckBox" DesignTimeRectangle="250, 143, 14, 14" DesignTimeScaleFactor="1" ElementType="CheckBox" FullSelectorArgument="&lt;webctrl aaname='Select All' tag='INPUT' type='checkbox' /&gt;" FuzzySelectorArgument="&lt;webctrl class='' aaname='Select All' tag='INPUT' type='checkbox' /&gt;" Guid="d7637659-ee3a-4667-ade9-6a40ebf23236" ScopeSelectorArgument="&lt;html app='revenuecycle.exe' isremoteapp='1' title='RevElate' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="42a75791-d40e-4968-a8e9-bf00ef01a617" CvTextArea="34, 138, 205, 14" CvTextArgument="Select at least one Source (MSH_3):" CvType="Text" DesignTimeRectangle="20, 139, 218, 13" ElementType="Text" FullSelectorArgument="&lt;webctrl aaname='Select at least one Source*' tag='DIV' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='Select at least one Source (MSH_3):' type='' class='required-field-label' tag='DIV' check:text='Select at least one Source (MSH_3):' /&gt;" Guid="44f44f88-a0e5-4de3-b3f0-0ba889724501" SearchSteps="Selector, FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="265e06a5a5e1a42693b865c5801baf0c.png" xmlns="">02hHO8yFNQESkvG9OL_4_ZA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

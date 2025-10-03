@@ -1,0 +1,15 @@
+﻿{
+  "Name": "1.0.0",
+  "Type": "AppVersion",
+  "Id": "msh_3XwxUU2GHhmbV-XPYg",
+  "Reference": "BIPb7NZ-MEG1ZOZ9L35Dqw/msh_3XwxUU2GHhmbV-XPYg",
+  "ParentRef": "BIPb7NZ-MEG1ZOZ9L35Dqw/9Uniba2An0eDHd8qnX0tzQ",
+  "Created": "2025-05-05T06:54:32.8214026Z",
+  "Updated": "2025-05-05T06:54:41.021088Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

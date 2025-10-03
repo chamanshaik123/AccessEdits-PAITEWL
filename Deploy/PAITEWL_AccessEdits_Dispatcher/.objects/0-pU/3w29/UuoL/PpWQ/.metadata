@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Extract Table Data",
+  "Type": "Element",
+  "TaxonomyType": "Table",
+  "Id": "PpWQ2S-Bt02eSvR5ZNFdDA",
+  "Reference": "BIPb7NZ-MEG1ZOZ9L35Dqw/PpWQ2S-Bt02eSvR5ZNFdDA",
+  "ParentRef": "BIPb7NZ-MEG1ZOZ9L35Dqw/UuoLvoKrCkGQO20eMEUJfQ",
+  "Created": "2025-05-14T15:30:57.7189761Z",
+  "Updated": "2025-05-14T15:30:57.7189761Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

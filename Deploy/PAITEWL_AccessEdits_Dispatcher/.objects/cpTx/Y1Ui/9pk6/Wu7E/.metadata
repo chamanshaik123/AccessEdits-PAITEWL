@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Check App State --'Application Icon",
+  "Type": "Element",
+  "Id": "Wu7E69EN_0arPZLRoAb1Xg",
+  "Reference": "BIPb7NZ-MEG1ZOZ9L35Dqw/Wu7E69EN_0arPZLRoAb1Xg",
+  "ParentRef": "BIPb7NZ-MEG1ZOZ9L35Dqw/9pk6zgEVfkKxupA9nco6pA",
+  "Created": "2025-05-07T11:36:11.1577419Z",
+  "Updated": "2025-05-07T11:36:11.1577419Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

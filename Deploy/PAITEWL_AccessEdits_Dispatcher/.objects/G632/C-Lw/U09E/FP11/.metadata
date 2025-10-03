@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Check App State- Millennium login page",
+  "Type": "Element",
+  "TaxonomyType": "Icon",
+  "Id": "FP11tWb04EKPnTB3l-uItA",
+  "Reference": "BIPb7NZ-MEG1ZOZ9L35Dqw/FP11tWb04EKPnTB3l-uItA",
+  "ParentRef": "BIPb7NZ-MEG1ZOZ9L35Dqw/U09ENeO2XUqYueRoRqdn9g",
+  "Created": "2025-05-07T11:36:07.1916955Z",
+  "Updated": "2025-05-07T11:36:07.1916955Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

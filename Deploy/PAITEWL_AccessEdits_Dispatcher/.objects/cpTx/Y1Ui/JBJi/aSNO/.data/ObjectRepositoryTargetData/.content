@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="oSY2HzNcmkmJgPnW6wNYdw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="camcwvctx.cernerworkswan.com/Citrix/MOCKweb" DesignTimeRectangle="1391, 115, 32, 25" DesignTimeScaleFactor="1" FuzzySelectorArgument="&lt;webctrl parentid='userMenuBtn' tag='DIV' type='' class='embedded-settings-icon-svg' aaname='' /&gt;" Guid="43cd1d06-1e41-4fb3-9fbb-d72299cc6d88" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Welcome to CernerWorks!' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="719904eb7e81bc33555bfaba7302a119.png" xmlns="">03GNE2no97Eyx3IXB-T6B_A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

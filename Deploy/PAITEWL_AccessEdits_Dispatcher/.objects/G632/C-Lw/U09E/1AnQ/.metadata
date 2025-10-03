@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Domain",
+  "Type": "Element",
+  "TaxonomyType": "Dropdown",
+  "Id": "1AnQWlOnOkOf7zCtSTN3RQ",
+  "Reference": "BIPb7NZ-MEG1ZOZ9L35Dqw/1AnQWlOnOkOf7zCtSTN3RQ",
+  "ParentRef": "BIPb7NZ-MEG1ZOZ9L35Dqw/U09ENeO2XUqYueRoRqdn9g",
+  "Created": "2025-05-07T11:36:13.8758788Z",
+  "Updated": "2025-05-07T11:36:13.8758788Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

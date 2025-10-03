@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Log On(2)",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "bhZkw9cNgESgmB9Rsz03-g",
+  "Reference": "BIPb7NZ-MEG1ZOZ9L35Dqw/bhZkw9cNgESgmB9Rsz03-g",
+  "ParentRef": "BIPb7NZ-MEG1ZOZ9L35Dqw/JBJiHBoeZ0OHTDnNNH2aEA",
+  "Created": "2025-05-19T12:57:05.8771246Z",
+  "Updated": "2025-05-19T12:57:05.8771246Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

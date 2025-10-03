@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Click- All",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "JZJl4eJsOkKOrme8cdrnXA",
+  "Reference": "BIPb7NZ-MEG1ZOZ9L35Dqw/JZJl4eJsOkKOrme8cdrnXA",
+  "ParentRef": "BIPb7NZ-MEG1ZOZ9L35Dqw/9pk6zgEVfkKxupA9nco6pA",
+  "Created": "2025-05-07T11:36:10.9080646Z",
+  "Updated": "2025-05-07T11:36:10.9080646Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

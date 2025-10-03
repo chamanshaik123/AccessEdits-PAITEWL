@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Home Page",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "kpfh_TMK4UC7T5TW3WbdGg",
+  "Reference": "BIPb7NZ-MEG1ZOZ9L35Dqw/kpfh_TMK4UC7T5TW3WbdGg",
+  "ParentRef": "BIPb7NZ-MEG1ZOZ9L35Dqw/wvWHKZdbT0-38CtptJm5IQ",
+  "Created": "2025-05-12T18:47:00.8351084Z",
+  "Updated": "2025-05-12T18:47:00.8351084Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

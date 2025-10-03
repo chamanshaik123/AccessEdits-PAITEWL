@@ -1,0 +1,16 @@
+﻿{
+  "Name": "IE: Cerner Soarian Hme Page",
+  "Type": "Screen",
+  "Id": "wlAcsdNEskSwW7ydj2EIiw",
+  "Reference": "BIPb7NZ-MEG1ZOZ9L35Dqw/wlAcsdNEskSwW7ydj2EIiw",
+  "ParentRef": "BIPb7NZ-MEG1ZOZ9L35Dqw/3w29CBayMke4_WTn-ANsig",
+  "Created": "2025-05-06T11:34:24.2894049Z",
+  "Updated": "2025-07-11T11:44:31.322113Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

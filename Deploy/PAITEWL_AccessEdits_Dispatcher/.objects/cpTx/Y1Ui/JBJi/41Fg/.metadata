@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Check App State - Logon",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "41FgZh4sxk6m5BflniEL1g",
+  "Reference": "BIPb7NZ-MEG1ZOZ9L35Dqw/41FgZh4sxk6m5BflniEL1g",
+  "ParentRef": "BIPb7NZ-MEG1ZOZ9L35Dqw/JBJiHBoeZ0OHTDnNNH2aEA",
+  "Created": "2025-05-07T11:36:08.6148804Z",
+  "Updated": "2025-05-07T11:36:08.6148804Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

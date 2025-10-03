@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Millennium Logon",
+  "Type": "App",
+  "Id": "G632go9CvEyg58lQWZj3Sw",
+  "Reference": "BIPb7NZ-MEG1ZOZ9L35Dqw/G632go9CvEyg58lQWZj3Sw",
+  "Created": "2025-05-07T11:36:06.083022Z",
+  "Updated": "2025-05-07T11:36:06.083022Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "NavigationToWorklist",
+  "Type": "App",
+  "Id": "9Uniba2An0eDHd8qnX0tzQ",
+  "Reference": "BIPb7NZ-MEG1ZOZ9L35Dqw/9Uniba2An0eDHd8qnX0tzQ",
+  "Created": "2025-05-05T06:54:32.3124296Z",
+  "Updated": "2025-05-05T06:54:40.6810589Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
