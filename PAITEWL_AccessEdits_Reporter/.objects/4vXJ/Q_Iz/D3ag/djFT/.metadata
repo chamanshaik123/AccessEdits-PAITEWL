@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Click LogOut Option from 'File'",
+  "Type": "Element",
+  "Id": "djFTYc_RAky8USRI0lficA",
+  "Reference": "qSeaqdYDI0ObmNFD9IfjpQ/djFTYc_RAky8USRI0lficA",
+  "ParentRef": "qSeaqdYDI0ObmNFD9IfjpQ/D3agK4lQUUSLqeDbdPyK3g",
+  "Created": "2025-09-30T20:17:26.7684444Z",
+  "Updated": "2025-09-30T20:17:26.7684444Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

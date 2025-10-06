@@ -1,0 +1,15 @@
+{
+  "Value": {
+    "ApplicationLayer/RevElate_NavigateToChargeViewer.xaml": [
+      {
+        "IsEnabled": true,
+        "Annotation": null,
+        "Id": "75d7fe48-811a-465e-9cd3-bf2e14d48cd2",
+        "ActivityIdRef": "Sequence_7",
+        "ActivityId": "1.147",
+        "ActivityName": "Target does not appear",
+        "IsTransient": false
+      }
+    ]
+  }
+}

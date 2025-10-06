@@ -1,0 +1,16 @@
+﻿{
+  "Name": "Filter Options",
+  "Type": "Screen",
+  "Id": "xDLF4d5wm0-VoBkhwifnVA",
+  "Reference": "qSeaqdYDI0ObmNFD9IfjpQ/xDLF4d5wm0-VoBkhwifnVA",
+  "ParentRef": "qSeaqdYDI0ObmNFD9IfjpQ/Q_IzZfBJ30uD92Jl9j1kRQ",
+  "Created": "2025-09-30T14:42:45.4126713Z",
+  "Updated": "2025-09-30T14:43:32.3182236Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

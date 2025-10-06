@@ -1,0 +1,16 @@
+﻿{
+  "Name": "ChargeViewer",
+  "Type": "Screen",
+  "Id": "D3agK4lQUUSLqeDbdPyK3g",
+  "Reference": "qSeaqdYDI0ObmNFD9IfjpQ/D3agK4lQUUSLqeDbdPyK3g",
+  "ParentRef": "qSeaqdYDI0ObmNFD9IfjpQ/Q_IzZfBJ30uD92Jl9j1kRQ",
+  "Created": "2025-09-30T14:21:56.9232117Z",
+  "Updated": "2025-09-30T14:22:25.3877474Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

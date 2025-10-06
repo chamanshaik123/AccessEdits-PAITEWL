@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="wnEXf8gelkCHTpKT3MWMaw" Reference="qSeaqdYDI0ObmNFD9IfjpQ/NfLdsPcVnkWe9Gz6kwx0lA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="2c4207a6-cafb-4f60-8b26-2d455d93567d" CvElementArea="14, 368, 93, 27" CvTextArea="39, 376, 40, 12" CvTextArgument="Search" CvType="Button" DesignTimeRectangle="14, 368, 93, 27" DesignTimeScaleFactor="1" ElementType="Button" FullSelectorArgument="&lt;wnd ctrlname='cmdSearch' aaname='Search' /&gt;" FuzzySelectorArgument="&lt;wnd ctrlname='cmdSearch' aaname='Search' check:text='&amp;amp;Search' /&gt;" Guid="32564bca-5a91-414a-8e6c-f6df2f55e4e9" ScopeSelectorArgument="&lt;wnd app='cschargeviewer.exe' ctrlname='frmMain' isremoteapp='1' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="4b358864cc922091bc39d58ea5660a3a.png" xmlns="">0G0uVYQS18U6wqdKzQiUZRg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

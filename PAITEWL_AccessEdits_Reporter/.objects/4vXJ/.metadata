@@ -1,0 +1,15 @@
+﻿{
+  "Name": "ChargeViewer",
+  "Type": "App",
+  "Id": "4vXJMO5E40mqEdJStlkrSA",
+  "Reference": "qSeaqdYDI0ObmNFD9IfjpQ/4vXJMO5E40mqEdJStlkrSA",
+  "Created": "2025-09-30T14:21:56.7946176Z",
+  "Updated": "2025-09-30T14:22:17.2909985Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

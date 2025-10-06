@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Charge Viewer",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "KKRC5NdsfkGH0-6JEW1lRA",
+  "Reference": "qSeaqdYDI0ObmNFD9IfjpQ/KKRC5NdsfkGH0-6JEW1lRA",
+  "ParentRef": "qSeaqdYDI0ObmNFD9IfjpQ/pMWGBpmB3UiBLsbBeNQN4A",
+  "Created": "2025-09-30T14:26:02.8352504Z",
+  "Updated": "2025-09-30T14:27:53.2864143Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

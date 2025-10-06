@@ -1,0 +1,16 @@
+﻿{
+  "Name": "ChargeViewerFormBox",
+  "Type": "Screen",
+  "Id": "-4rx5GjS2Uai07Gx6lhUWg",
+  "Reference": "qSeaqdYDI0ObmNFD9IfjpQ/-4rx5GjS2Uai07Gx6lhUWg",
+  "ParentRef": "qSeaqdYDI0ObmNFD9IfjpQ/Q_IzZfBJ30uD92Jl9j1kRQ",
+  "Created": "2025-09-30T14:30:04.2813725Z",
+  "Updated": "2025-09-30T14:38:48.1834542Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,16 @@
+﻿{
+  "Name": "IE Cerner Soarian RevElate",
+  "Type": "Screen",
+  "Id": "pMWGBpmB3UiBLsbBeNQN4A",
+  "Reference": "qSeaqdYDI0ObmNFD9IfjpQ/pMWGBpmB3UiBLsbBeNQN4A",
+  "ParentRef": "qSeaqdYDI0ObmNFD9IfjpQ/vNVBu57FmkO0fM2-HIUhxQ",
+  "Created": "2025-09-30T12:13:14.2611483Z",
+  "Updated": "2025-09-30T14:25:24.6789736Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

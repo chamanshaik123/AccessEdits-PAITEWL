@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="UfWc_e7lr0uzt0RwtEw2Fw" Reference="qSeaqdYDI0ObmNFD9IfjpQ/D3agK4lQUUSLqeDbdPyK3g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="0, 0, 0, 0" ContentHash="WLrNqlTF_kmgrYrw28KSGA" FilePath="[str_glblChargeViewerApplicationPath]" Reference="qSeaqdYDI0ObmNFD9IfjpQ/D3agK4lQUUSLqeDbdPyK3g" Selector="&lt;wnd app='cschargeviewer.exe' ctrlname='frmApplication' isremoteapp='1' /&gt;" />
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

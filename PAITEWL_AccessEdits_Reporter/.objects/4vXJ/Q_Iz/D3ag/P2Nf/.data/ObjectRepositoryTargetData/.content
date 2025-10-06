@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="2ZcD-B2kOEeQjlxRJj7S7w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="b3a20b2c-e65d-4afe-b6e3-d7a88186a6a1" DesignTimeRectangle="1179, 221, 231, 24" DesignTimeScaleFactor="1" ElementType="Text" FullSelectorArgument="&lt;wnd ctrlname='stlpPersonDetails' /&gt;&lt;wnd aaname='Total:*' /&gt;" FuzzySelectorArgument="&lt;wnd ctrlname='stlpPersonDetails' /&gt;&lt;wnd aaname='Total:*' /&gt;" Guid="42e10218-f551-41c1-be72-454fbc084d4a" ScopeSelectorArgument="&lt;wnd app='cschargeviewer.exe' ctrlname='frmApplication' isremoteapp='1' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="b3a20b2c-e65d-4afe-b6e3-d7a88186a6a1" DesignTimeRectangle="948, 221, 231, 24" ElementType="Text" FullSelectorArgument="&lt;wnd ctrlname='stlpMain' /&gt;&lt;wnd ctrlname='stlpPersonDetails' /&gt;&lt;wnd aaname='Total:' aastate='read only' /&gt;" FuzzySelectorArgument="&lt;wnd ctrlname='stlpMain' /&gt;&lt;wnd ctrlname='stlpPersonDetails' /&gt;&lt;wnd aaname='Total:' aastate='read only' check:text='Total:' /&gt;" Guid="8a7b5507-79de-4210-ab32-6e07cb3427ee" SearchSteps="Selector, FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="69d8620e6cc387291c0303f0f59a6275.png" xmlns="">0u_Po2khomkmJd-xMhzb6NA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

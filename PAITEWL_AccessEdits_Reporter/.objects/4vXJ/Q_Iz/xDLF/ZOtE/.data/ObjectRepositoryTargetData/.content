@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="WK_9J42fBkK5OFEnmuOtgQ" Reference="qSeaqdYDI0ObmNFD9IfjpQ/ZOtEurxGLk68p7NrM4ucAw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="60c7db67-ba8c-4f0b-8b29-460602a82894" CvElementArea="401, 453, 92, 27" CvTextArea="437, 461, 19, 12" CvTextArgument="OK" CvType="Button" DesignTimeRectangle="401, 453, 93, 27" DesignTimeScaleFactor="1" ElementType="Button" FullSelectorArgument="&lt;wnd ctrlname='stlpMain' /&gt;&lt;wnd ctrlname='stlpApplyOK' /&gt;&lt;wnd ctrlname='cmdOk' /&gt;" FuzzySelectorArgument="&lt;wnd ctrlname='stlpMain' /&gt;&lt;wnd ctrlname='stlpApplyOK' /&gt;&lt;wnd ctrlname='cmdOk' check:text='&amp;amp;OK' /&gt;" Guid="9459d89b-d373-479b-a8aa-3465653c9180" ScopeSelectorArgument="&lt;wnd app='cschargeviewer.exe' ctrlname='frmFilterOptions' isremoteapp='1' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="8a36f277cc4cf83eaa26ce0c048f3df9.png" xmlns="">0rinx1PIoz0Gffkc-bOFNHg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="40Dxmz_nU0aMS_LXGT2e4A" Reference="qSeaqdYDI0ObmNFD9IfjpQ/LRLziftiJk2NViip2js5Yg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="acb75743-7f95-445e-a50f-a02021125ddd" CvTextArea="76, 26, 26, 12" CvTextArgument="Task" CvType="Text" DesignTimeRectangle="71, 23, 37, 19" DesignTimeScaleFactor="1" FullSelectorArgument="&lt;ctrl automationid='MenuBar' name='Application' role='menu bar' /&gt;&lt;ctrl name='Task' role='menu item' /&gt;" FuzzySelectorArgument="&lt;ctrl automationid='MenuBar' name='Application' role='menu bar' /&gt;&lt;ctrl name='Task' role='menu item' automationid='' check:text='Task' /&gt;" Guid="b339e90b-b8b5-4d09-8947-1f43292214a8" ScopeSelectorArgument="&lt;wnd app='revenuecycle.exe' cls='SWT_Window0' isremoteapp='1' title='Revenue Cycle*' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V4" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="5b2bb65a44560bb01e0d754c111cd99a.png" xmlns="">02mMKIiXcx0GF6ClTVXXkzQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

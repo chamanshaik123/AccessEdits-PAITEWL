@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Accounting",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "qOQJMJfRVkmxKRd22dUaLA",
+  "Reference": "qSeaqdYDI0ObmNFD9IfjpQ/qOQJMJfRVkmxKRd22dUaLA",
+  "ParentRef": "qSeaqdYDI0ObmNFD9IfjpQ/pMWGBpmB3UiBLsbBeNQN4A",
+  "Created": "2025-09-30T14:25:51.7422853Z",
+  "Updated": "2025-09-30T14:26:51.8168976Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.11.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
